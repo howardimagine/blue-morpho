@@ -1,104 +1,89 @@
 {
-  "as_of": "2026-08-14",
+  "as_of": "2026-11-16",
   "n_whales": 19,
-  "generated_at": "2026-11-02T00:35:43+00:00",
+  "generated_at": "2026-11-30T00:38:21+00:00",
   "stocks": [
     {
-      "symbol": "EXAS",
-      "name": "EXAS",
-      "theme": "Healthcare AI / Digital Health",
-      "signal": "split",
-      "holders": 2,
-      "increased": 0,
-      "reduced": 1,
-      "new_pos": 1,
-      "closed_pos": 0,
-      "total_held_usd": 2535086,
-      "total_held_fmt": "$3M",
-      "whales_fmt": "索羅斯 Soros $2M 新進 · 達利歐 Dalio <$1M 減碼",
-      "ownership_pct": null,
-      "ownership_delta_pt": null,
-      "holders_delta": null,
-      "whales": [
-        {
-          "name": "索羅斯 Soros",
-          "value_usd": 1979185,
-          "action": "new"
-        },
-        {
-          "name": "達利歐 Dalio",
-          "value_usd": 555901,
-          "action": "trim"
-        }
-      ]
-    },
-    {
-      "symbol": "EW",
-      "name": "Edwards Lifesciences Corporatio",
-      "theme": "Medical Devices",
-      "signal": "split",
-      "holders": 4,
-      "increased": 2,
-      "reduced": 2,
+      "symbol": "AMGN",
+      "name": "Amgen Inc.",
+      "theme": "Biotech — Obesity / GLP-1",
+      "signal": "buy",
+      "holders": 1,
+      "increased": 1,
+      "reduced": 0,
       "new_pos": 0,
       "closed_pos": 0,
-      "total_held_usd": 264635527,
-      "total_held_fmt": "$265M",
-      "whales_fmt": "Andreas Halvorsen $227M 減碼 · 達利歐 Dalio $23M 加碼 · 索羅斯 Soros $14M 加碼 · 木頭姐 Cathie Wood <$1M 減碼",
+      "total_held_usd": 48328229,
+      "total_held_fmt": "$48M",
+      "whales_fmt": "達利歐 Dalio $48M 加碼",
       "ownership_pct": null,
       "ownership_delta_pt": null,
       "holders_delta": null,
       "whales": [
         {
-          "name": "Andreas Halvorsen",
-          "value_usd": 227429748,
-          "action": "trim"
-        },
-        {
           "name": "達利歐 Dalio",
-          "value_usd": 22654674,
+          "value_usd": 48328229,
           "action": "add"
-        },
-        {
-          "name": "索羅斯 Soros",
-          "value_usd": 14455117,
-          "action": "add"
-        },
-        {
-          "name": "木頭姐 Cathie Wood",
-          "value_usd": 95988,
-          "action": "trim"
         }
       ]
     },
     {
-      "symbol": "COST",
-      "name": "Costco Wholesale Corporation",
-      "theme": "Defensive Compounders",
+      "symbol": "EXEL",
+      "name": "Exelixis, Inc.",
+      "theme": "Biotech — Oncology",
       "signal": "sell",
       "holders": 1,
       "increased": 0,
       "reduced": 1,
       "new_pos": 0,
       "closed_pos": 0,
-      "total_held_usd": 24792761,
-      "total_held_fmt": "$25M",
-      "whales_fmt": "達利歐 Dalio $25M 減碼",
+      "total_held_usd": 19192825,
+      "total_held_fmt": "$19M",
+      "whales_fmt": "達利歐 Dalio $19M 減碼",
       "ownership_pct": null,
       "ownership_delta_pt": null,
       "holders_delta": null,
       "whales": [
         {
           "name": "達利歐 Dalio",
-          "value_usd": 24792761,
+          "value_usd": 19192825,
           "action": "trim"
         }
       ]
     },
     {
-      "symbol": "AFRM",
-      "name": "Affirm Holdings, Inc.",
-      "theme": "Payments / FinTech",
+      "symbol": "DXCM",
+      "name": "DexCom, Inc.",
+      "theme": "Medical Devices",
+      "signal": "sell",
+      "holders": 1,
+      "increased": 0,
+      "reduced": 1,
+      "new_pos": 0,
+      "closed_pos": 1,
+      "total_held_usd": 29467000,
+      "total_held_fmt": "$29M",
+      "whales_fmt": "索羅斯 Soros — 清倉 · 達利歐 Dalio $29M 減碼",
+      "ownership_pct": null,
+      "ownership_delta_pt": null,
+      "holders_delta": null,
+      "whales": [
+        {
+          "name": "索羅斯 Soros",
+          "value_usd": 0,
+          "action": "exit"
+        },
+        {
+          "name": "達利歐 Dalio",
+          "value_usd": 29467000,
+          "action": "trim"
+        }
+      ]
+    },
+    {
+      "symbol": "CCI",
+      "name": "Crown Castle Inc.",
+      "theme": "REIT / Real Estate",
       "signal": "split",
       "holders": 0,
       "increased": 0,
@@ -114,36 +99,65 @@
       "whales": []
     },
     {
-      "symbol": "EQIX",
-      "name": "Equinix, Inc.",
-      "theme": "Cloud Infrastructure",
-      "signal": "buy",
+      "symbol": "BMRN",
+      "name": "BioMarin Pharmaceutical Inc.",
+      "theme": "Biotech — Oncology",
+      "signal": "sell",
       "holders": 3,
       "increased": 1,
-      "reduced": 1,
-      "new_pos": 1,
-      "closed_pos": 0,
-      "total_held_usd": 1337909078,
-      "total_held_fmt": "$1.3B",
-      "whales_fmt": "Philippe Laffont $1.3B 加碼 · 達利歐 Dalio $10M 減碼 · 德魯肯米勒 Druckenmiller <$1M 新進",
+      "reduced": 2,
+      "new_pos": 0,
+      "closed_pos": 1,
+      "total_held_usd": 908187157,
+      "total_held_fmt": "$908M",
+      "whales_fmt": "德魯肯米勒 Druckenmiller — 清倉 · Brad Gerstner $463M 減碼 · Andreas Halvorsen $430M 減碼 · 達利歐 Dalio $15M 加碼",
       "ownership_pct": null,
       "ownership_delta_pt": null,
       "holders_delta": null,
       "whales": [
         {
-          "name": "Philippe Laffont",
-          "value_usd": 1327501387,
-          "action": "add"
+          "name": "德魯肯米勒 Druckenmiller",
+          "value_usd": 0,
+          "action": "exit"
         },
         {
-          "name": "達利歐 Dalio",
-          "value_usd": 10388459,
+          "name": "Brad Gerstner",
+          "value_usd": 462659145,
           "action": "trim"
         },
         {
-          "name": "德魯肯米勒 Druckenmiller",
-          "value_usd": 19232,
-          "action": "new"
+          "name": "Andreas Halvorsen",
+          "value_usd": 430390380,
+          "action": "trim"
+        },
+        {
+          "name": "達利歐 Dalio",
+          "value_usd": 15137632,
+          "action": "add"
+        }
+      ]
+    },
+    {
+      "symbol": "AMT",
+      "name": "美國電塔",
+      "theme": "REIT / Real Estate",
+      "signal": "sell",
+      "holders": 1,
+      "increased": 0,
+      "reduced": 1,
+      "new_pos": 0,
+      "closed_pos": 0,
+      "total_held_usd": 3279857,
+      "total_held_fmt": "$3M",
+      "whales_fmt": "達利歐 Dalio $3M 減碼",
+      "ownership_pct": null,
+      "ownership_delta_pt": null,
+      "holders_delta": null,
+      "whales": [
+        {
+          "name": "達利歐 Dalio",
+          "value_usd": 3279857,
+          "action": "trim"
         }
       ]
     }

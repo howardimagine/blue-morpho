@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-30",
+  "headline": "那斯達克單日強彈,恐慌指標退潮,週線失土仍未補回",
+  "theme": "Gaming",
+  "regime": "neutral",
+  "picks": [
+    {
+      "symbol": "AMGN",
+      "name": "Amgen Inc.",
+      "tier": "enter",
+      "theme": "Biotech — Obesity / GLP-1",
+      "rsi": 61.3,
+      "ma_stack": "bullish",
+      "price": null,
+      "business": "Amgen Inc. discovers, develops, manufactures, and delivers human therapeutics worldwide. The company's principal products include Enbrel for the treatment of rheumatoid arthritis, plaque psoriasis, and psoriatic arthritis; Otezla for the t…",
+      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 近期出現高 confidence 的多方催化新聞，是觸發追蹤的重要因素。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。 技術面呈現「uptrend, near highs」，MA 結構為 <strong>bullish</strong>，RSI 59.6。",
+      "rr": null
+    },
+    {
+      "symbol": "EXEL",
+      "name": "Exelixis, Inc.",
+      "tier": "ready",
+      "theme": "Biotech — Oncology",
+      "rsi": 52.8,
+      "ma_stack": "bullish",
+      "price": null,
+      "business": "Exelixis, Inc., an oncology company, focuses on the discovery, development, and commercialization of new medicines for difficult-to-treat cancers in the United States. The company offers CABOMETYX tablets for the treatment of patients with…",
+      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。",
+      "rr": null
+    },
+    {
+      "symbol": "DXCM",
+      "name": "DexCom, Inc.",
+      "tier": "ready",
+      "theme": "Medical Devices",
+      "rsi": 56.0,
+      "ma_stack": "bullish",
+      "price": null,
+      "business": "DexCom, Inc., a medical device company, focuses on the design, development, and commercialization of continuous glucose monitoring (CGM) systems for the management of diabetes and metabolic health in the United States and internationally.…",
+      "why": "主題面，Gaming 本週相對 SPY 的 1 個月強度排名靠前，市場資金持續流入。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。",
+      "rr": null
+    },
+    {
+      "symbol": "CCI",
+      "name": "Crown Castle Inc.",
+      "tier": "ready",
+      "theme": "REIT / Real Estate",
+      "rsi": 49.9,
+      "ma_stack": "mixed",
+      "price": null,
+      "business": "Crown Castle owns, operates and leases approximately 40,000 cell towers across the U.S. This nationwide portfolio serves as the foundation of wireless connectivity that provides cities and communities access to essential data, technology a…",
+      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 基本面通過半數以上 Screener 條件。",
+      "rr": null
+    },
+    {
+      "symbol": "BMRN",
+      "name": "BioMarin Pharmaceutical Inc.",
+      "tier": "ready",
+      "theme": "Biotech — Oncology",
+      "rsi": 72.7,
+      "ma_stack": "mixed",
+      "price": null,
+      "business": "BioMarin Pharmaceutical Inc., a biotechnology company, engages in the development and commercialization of therapies for life-threatening rare diseases and medical conditions in the United States, Europe, Latin America, the Middle East, th…",
+      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。",
+      "rr": null
+    },
+    {
+      "symbol": "AMT",
+      "name": "美國電塔",
+      "tier": "ready",
+      "theme": "REIT / Real Estate",
+      "rsi": 50.7,
+      "ma_stack": "bullish",
+      "price": null,
+      "business": "全球通訊基地台 REIT;5G 部署 + 資料中心連網受惠。",
+      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 基本面通過半數以上 Screener 條件。",
+      "rr": null
+    }
+  ],
+  "sell_signals": {},
+  "policy": [
+    {
+      "topic": "川普 × 個股機會",
+      "title": "NVIDIA's Credit Watch and Trump's Capped Tariffs: How Policy Became the Only Thing Moving Markets",
+      "summary_zh": "報導指出,信用市場對人工智慧相關資本支出的關注,加上關稅設上限的政策轉折,讓政策面成為近期驅動股價的主要力量。這類環境下,訂單能見度長、與關稅無關的醫療與收租型資產相對單純。",
+      "source": "BigGo Finance"
+    },
+    {
+      "topic": "川普 × 個股機會",
+      "title": "US stocks surge and recover half of last week’s plunge after Jensen Huang returns to Nvidia",
+      "summary_zh": "美股在相關人事消息後大幅反彈,補回前波跌勢的一部分。要留意的是反彈的導火線是消息面而非基本面,指數整週仍落在水面下。",
+      "source": "KWCH"
+    },
+    {
+      "topic": "聯準會 / 利率",
+      "title": "US stock market outlook: Citadel warns of a repeat of the 2018 selloff",
+      "summary_zh": "Citadel 示警市場可能重演前幾年那種波動驟升、流動性快速抽離的賣壓情境。這與恐慌指標水位仍偏高的現象一致,反彈期間不宜一次把部位加滿。",
+      "source": "www.equiti.com"
+    },
+    {
+      "topic": "地緣 / 國際 / 能源",
+      "title": "Nvidia vs. TSMC: With Jensen Huang Back, Which AI Stock Is the Better Buy for 2027?",
+      "summary_zh": "市場開始比較輝達與台積電在下一階段人工智慧投資週期中的位置,焦點從需求有多強,轉向誰能把需求實際變成獲利。",
+      "source": "The Motley Fool"
+    },
+    {
+      "topic": "地緣 / 國際 / 能源",
+      "title": "TSMC Stock Faces China Fallout, but Wall Street Sees a Bigger Story",
+      "summary_zh": "台積電面臨中國相關的政策餘波,但賣方認為更大的故事在先進製程的訂單結構。對本期精選而言,這提醒地緣風險仍集中在半導體供應鏈,而非醫療與不動產信託。",
+      "source": "Yahoo Finance"
+    }
+  ],
+  "themes": [],
+  "stats": {
+    "n_picks": 6,
+    "n_themes": 0,
+    "journal_total": 639
+  },
+  "_note": "命中率/超額待回測樣本成熟;entry/alpha/vol 未提供(歷史不足)。"
+}

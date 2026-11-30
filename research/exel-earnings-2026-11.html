@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="../theme.js"></script>
+<title>EXEL:共識 1.04 的最後 10%,來自費用槓桿還是線下項目 — Blue Morpho 財報深研</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+  :root{ --bg:#02020a; --panel:#0b0b1a; --panel2:#0a0e17; --line:#1a2238;
+    --cy:#00f3ff; --gr:#00ff9d; --rd:#ff5d5d; --am:#ffd000; --pp:#7a5cff;
+    --tx:#e0f7fa; --tx2:#cfe3ee; --mut:#8895a8;
+    --mono:"JetBrains Mono","SF Mono","Menlo","Consolas",monospace;
+    --sans:-apple-system,"PingFang TC","Noto Sans TC",sans-serif; }
+  *{box-sizing:border-box}
+  html,body{margin:0;overflow-x:hidden;max-width:100%}
+  body{background:var(--bg);color:var(--tx2);font-family:var(--sans);line-height:1.8;
+    background-image:radial-gradient(1200px 600px at 70% -10%,rgba(0,243,255,.06),transparent 60%);}
+  .wrap{max-width:860px;margin:0 auto;padding:32px 20px 80px}
+  .kick{font-family:var(--mono);font-size:12px;letter-spacing:.22em;color:var(--cy);text-transform:uppercase}
+  h1{font-family:var(--mono);font-size:clamp(1.5rem,4.5vw,2.2rem);line-height:1.25;color:var(--tx);
+    font-weight:700;margin:6px 0 14px;letter-spacing:.01em}
+  h2{font-family:var(--mono);font-size:1.05rem;color:var(--cy);margin:36px 0 10px;letter-spacing:.04em}
+  h2::before{content:"▎ ";color:var(--cy)}
+  h3{font-size:1rem;color:var(--tx);margin:20px 0 6px}
+  p{margin:10px 0}
+  b,strong{color:var(--tx)}
+  a{color:var(--cy);text-decoration:none;border-bottom:1px solid rgba(0,243,255,.3)}
+  .tldr{background:linear-gradient(180deg,rgba(0,243,255,.06),transparent);border:1px solid var(--line);
+    border-radius:8px;padding:16px 18px;margin:14px 0;font-size:.95rem}
+  .warn{background:rgba(255,208,0,.05);border:1px solid rgba(255,208,0,.3);
+    border-radius:8px;padding:14px 16px;margin:14px 0;font-size:.9rem;color:var(--am)}
+  .steel{background:rgba(122,92,255,.06);border:1px solid rgba(122,92,255,.4);
+    border-radius:8px;padding:16px 18px;margin:16px 0}
+  .steel h3{color:var(--pp);margin-top:0}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+  .cardhd{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--cy);margin-bottom:6px;text-transform:uppercase}
+  .chart{width:100%;height:420px}
+  .chart.sm{height:340px}
+  .leg{display:flex;gap:16px;justify-content:center;margin-top:8px;font-size:11px;font-family:var(--mono)}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.86rem}
+  th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right}
+  th:first-child,td:first-child{text-align:left}
+  thead th{color:var(--cy);font-family:var(--mono);font-size:11px;letter-spacing:.06em;
+    text-transform:uppercase;border-bottom:1px solid var(--cy)}
+  tbody tr:hover{background:rgba(0,243,255,.03)}
+  .pos{color:var(--gr)} .neg{color:var(--rd)} .mut{color:var(--mut)}
+  .pill{display:inline-block;font-family:var(--mono);font-size:10px;padding:2px 8px;border-radius:4px;
+    border:1px solid var(--line);color:var(--mut)}
+  hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+  .foot{color:var(--mut);font-size:.78rem;margin-top:30px;line-height:1.7}
+  ul{padding-left:20px} li{margin:6px 0}
+  .topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;
+    font-family:var(--mono);font-size:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .topbar a{border:0}
+  .topbar .brand{color:var(--cy);letter-spacing:.2em;font-weight:700}
+  .topbar .nav a{color:var(--mut);margin-left:16px}
+  .topbar .nav a:hover{color:var(--cy)}
+
+  :root:not([data-theme="dark"]){ --bg:#ffffff; --panel:#f6f8fb; --panel2:#edf1f6; --line:#dce3ec;
+    --cy:#0891b2; --gr:#ea580c; --rd:#1d4ed8; --am:#f59e0b; --pp:#0ea5e9; --tx:#0b1220; --tx2:#334155; --mut:#64748b; }
+  .theme-btn{font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;color:var(--mut);background:transparent;border:1px solid var(--line);border-radius:4px;padding:4px 8px;cursor:pointer;margin-left:10px}
+</style>
+</head><body><div class="wrap">
+  <div class="topbar"><a href="/" class="brand">◆ BLUE MORPHO</a>
+    <div class="nav"><a href="/industries.html">產業</a><a href="/stocks.html">個股</a><a href="/weekly.html">週報</a></div></div>
+  <div class="kick">Blue Morpho · 財報深研 · EXEL · 資料截至 2026-11-30</div>
+  <h1>EXEL:共識 1.04 的最後 10%,來自費用槓桿還是線下項目</h1>
+  <div class="tldr"><b>一句話論點</b>:現價 $67.61 高於所有賣方目標價(中值 52.5、高標 65),但這次財報能改寫的全年 EPS 大約只有 ±5%,因為三季已經鎖住。更值得看的是共識 1.04 的組成:以 Q3 營收持平、營益率 40.8% 外推只到約 0.95,多出的一成必須靠營益率擴到 44% 附近或營業利益以下的項目——去年同季就是這樣過關的。我們給 17x,對應 $63(以 3.71)到 $72(以 4.21),現價剛好夾在中間。<br><br><span class="pill">切角</span> 市場把 EXEL 的分歧講成「貴不貴」,但資料顯示分歧其實有兩層,而且兩層都能對帳。第一層是口徑:程式給的「下一財年共識 3.71」對應的會計年度結束於 2027-01-02,其中三季已入帳(共識口徑 0.87+0.91+0.94=2.72),所以這次財報對該年 EPS 的擺動空間在算術上只有大約 ±5%,真正在被定價的是 4.21 那一年。第二層更具體:2027-02-09 的共識是營收 $0.66B(與 Q3 持平)、EPS 1.04,但用 Q3 的營收與 40.8% 營益率直接外推只到約 0.95,多出的約 10% 必須來自營益率擴到 44% 附近、股數再縮,或營業利益以下的項目——而去年同季正好出現過一次(營收持平、毛利率與營益率都沒變好,稀釋 EPS 卻 +26%)。我們的非共識判斷是:這次的 beat/miss 多半是「線下項目之爭」,不是生意好壞之爭;賣方中值 52.5(約 14.1x)低估的是費用槓桿加年化約市值 7.6% 回購的續航,而不是今年的 EPS。</div>
+  <div class="warn"><b>時效</b>:這是 2026-11-30 的快照,下次財報 2027-02-09(共識 EPS 1.04)。情境 EPS 為本文估算(base = 賣方下一財年共識),假設列於表內;不是公司或賣方數字。</div>
+
+  <h2>公司在做什麼</h2>
+  <p>Exelixis 是一家美國生技公司,專做癌症用藥。核心產品 CABOMETYX(用於曾接受抗血管新生治療的晚期腎細胞癌)與 COMETRIQ(進展性、轉移性甲狀腺髓質癌)同源於一個分子 cabozantinib,抑制 MET、AXL、RET 與 VEGF 受體等多種酪胺酸激酶;另有 COTELLIC(MEK 抑制劑,用於晚期黑色素瘤的合併療法)與 MINNEBRO(口服非類固醇選擇性礦物皮質素受體阻斷劑,用於高血壓)。生意型態接近純處方藥商:近八季毛利率都在 95.6%~96.9% 之間,近四季自由現金流 $1.2B、不配股利、全部拿去回購。</p>
+  <div class="card"><div class="cardhd">近 8 季 · 營收 $B 與毛利率</div><div id="qchart" class="chart sm"></div></div>
+  <table><thead><tr><th>季</th><th>營收</th><th>毛利率</th><th>營益率</th><th>稀釋 EPS</th><th>營收 YoY</th></tr></thead><tbody><tr><td>2024Q4<span class='mut'> 2024-12</span></td><td>$0.57B</td><td>96.5%</td><td>28.8%</td><td>0.47</td><td class='neg'>—</td></tr><tr><td>2025Q1<span class='mut'> 2025-04</span></td><td>$0.56B</td><td>96.5%</td><td>33.6%</td><td>0.55</td><td class='neg'>—</td></tr><tr><td>2025Q2<span class='mut'> 2025-07</span></td><td>$0.57B</td><td>96.6%</td><td>37.6%</td><td>0.65</td><td class='neg'>—</td></tr><tr><td>2025Q3<span class='mut'> 2025-10</span></td><td>$0.60B</td><td>96.9%</td><td>39.6%</td><td>0.7</td><td class='neg'>—</td></tr><tr><td>2025Q4<span class='mut'> 2026-01</span></td><td>$0.60B</td><td>95.6%</td><td>39.3%</td><td>0.88</td><td class='pos'>+6%</td></tr><tr><td>2026Q1<span class='mut'> 2026-04</span></td><td>$0.61B</td><td>96.7%</td><td>41.1%</td><td>0.79</td><td class='pos'>+10%</td></tr><tr><td>2026Q2<span class='mut'> 2026-07</span></td><td>$0.63B</td><td>96.7%</td><td>39.5%</td><td>0.82</td><td class='pos'>+11%</td></tr><tr><td>2026Q3<span class='mut'> 2026-10</span></td><td>$0.66B</td><td>96.0%</td><td>40.8%</td><td>0.85</td><td class='pos'>+10%</td></tr></tbody></table>
+  <p class="mut" style="font-size:.85rem">TTM:EPS 3.34 · 本益比 19.6× · EV/Sales 6.7× · FCF 殖利率 6.8% · ROIC 40% · 近 4 季 FCF $1.2B、回購 $1.3B、股利 $0.0B</p>
+
+  <h2>共識 1.04 的最後 10%,不在營收也不在毛利</h2><p>這次財報要對的是共識 1.04 的組成,不是它會不會被超過。Q3 的事實是:營收 $0.66B、營益率 40.8%、共識口徑 EPS 0.94;2027-02-09 的共識則是營收 $0.66B(QoQ 持平)、EPS 1.04。營收不動,毛利率又長年卡在 96% 上下沒有空間,把 Q3 的營運比例直接外推,Q4 大約只到 0.95。多出來的約一成,只能來自三個地方:營益率再往上(按比例大約要 44% 附近)、股數再縮,或營業利益以下的項目(稅率、利息收入)。</p><p>去年同一季演過一次,而且來源可以反推。2025Q4 營收與前季同為 $0.60B,毛利率反而從 96.9% 掉到 95.6%、營益率從 39.6% 微降到 39.3%,但稀釋 EPS 從 0.70 跳到 0.88(+26%),當季共識口徑還超標 22.1%。既然毛利率和營益率都沒有變好,這個跳升就不可能是本業槓桿貢獻的,只能落在營業利益以下或股數。我們看不到稅率與股數明細,所以這是推論不是結論;但它至少說明「Q4 跳升」有前例,也說明它不必然代表生意變好。</p><p>這會改寫 beat/miss 的意義。如果 Q4 營收守住 $0.66B、營益率維持在 40% 上下,而 EPS 落在 0.95 附近、低於共識,那是共識把線下項目算進去了,不是本業轉壞;反過來,如果營益率真的站上 44%,我們就得承認費用槓桿還有空間,整篇要往上修。這是我們最想在財報當天對帳的一件事。</p><h2>引擎拆解:毛利率沒動、營益率兩年加 12 個百分點、回購吃掉 108% 的自由現金流</h2><p>過去兩年的 EPS 成長主要不是營收給的,是費用槓桿給的。八季營收從 $0.57B 走到 $0.66B,近四季 YoY 分別是 +6%、+10%、+11%、+10%;毛利率幾乎是一條直線(95.6%~96.9%);真正變動的是營益率,從 2024Q4 的 28.8% 升到 2026Q3 的 40.8%,整整 12 個百分點。這種來源有物理上限——費用率不可能無限壓縮——所以同樣的貢獻很難再給兩年,這也是我們不願用成長股倍數的理由之一。</p><p>第二台引擎是回購,規模大到值得單獨看。近四季自由現金流 $1.2B、回購 $1.3B、股利 0:回購用掉 108% 的自由現金流,約當市值的 7.6%。扣掉股權激勵的稀釋後,實際股數縮減會明顯低於 7.6%,但即使淨利零成長,這一塊也能貢獻中個位數的 EPS 成長。共識 FY2027 的 4.21(較 3.71 +13.5%)有一部分不需要新藥、新適應症就能拿到,這是我們認為 14.1x 偏保守的主要算術理由。</p><p>同一組數字有兩種讀法,而我們沒有資料可以仲裁。把超過 100% 的自由現金流買回自己的股票,可以解讀為管理層認為沒有比自家股票更好的資本去處,也可以解讀為在一個終會到期的資產上加槓桿——公司的現金流高度集中在 cabozantinib 系列(CABOMETYX 與 COMETRIQ 同源)。資料裡沒有專利或學名藥時點,我們不假裝有答案;但「回購是否轉向對外併購」會是未來幾季最有訊息量的管理層行為。</p><h2>情境:今年擺不動,真正的分歧在 4.21 那一年</h2><p>先把口徑講清楚,因為它決定本益比怎麼算。程式給的「下一財年共識 3.71」對應會計年度結束於 2027-01-02,其中三季已入帳(共識口徑 0.87、0.91、0.94,合計 2.72),再加 Q4 共識 1.04 等於 3.76,與 3.71 幾乎吻合——所以這不是明年,是只剩一季的今年,真正的前瞻是 4.21。現價 $67.61 對應 18.2x(以 3.71)與 16.1x(以 4.21);賣方中值 52.5 約 14.1x,連高標 65 都比現價低約 4%。</p><p>因為 2.72 已經鎖住,這次財報對全年 EPS 的擺動空間很小,我們的情境也因此刻意收斂。Bear 設 -5%:Q4 營收 $0.64B(較共識低 3%、YoY +7%)、毛利率 95.3%、營益率從 40.8% 回落到 36%、回購降到 $200M 級距、沒有線下項目助攻,依比例推得 Q4 EPS 約 0.80,全年約 3.52。Bull 設 +4%:營收 $0.68B(較共識高 3%、YoY +13%)、毛利率回到 96.5%、營益率 43%,並重演去年同季的線下項目與股數效應,Q4 EPS 約 1.14,全年約 3.86。兩條路徑的全年 EPS 只差 $0.34。</p><p>所以關鍵不是這一季的數字,而是它怎麼改寫 4.21。若 bear 的組合(營收 YoY 回到個位數前段、營益率退到 36%)延續,FY2027 比較像 3.7~3.9,給 15~16x 就是 $56~62,往賣方中值的方向走;若 bull 的組合成立,FY2027 有機會到 4.3~4.4,給 17~18x 是 $73~79。我們自己給 17x,對應 $63(以 3.71)到 $72(以 4.21),剛好把現價夾在中間——我們的結論是現價相對合理,不是便宜。</p><h2>Steelman:兩邊最強的反論</h2><p>空方最強的版本不是「太貴」,而是「這是年金,不是成長股」。公司的現金流幾乎都來自同一個分子,96% 毛利率加 40% 營益率的組合,在學名藥進入時通常不是慢慢下滑而是階梯式下墜。近期六份評等裡有四份中性(Morgan Stanley Equal Weight、Barclays Equal Weight、Leerink Market Perform、Truist Hold),兩份 Buy(HC Wainwright、TD Cowen);給 14x 的人不是看不懂這家公司,而是在對一個有到期日的現金流做終值折現,而公司用 108% 的自由現金流回購,等於把現金留在同一個資產上。這一點我們打不倒:資料裡沒有專利到期時點,我們無法量化,只能承認這是本篇最大的未知,並用「回購是否轉向 BD/併購」當追蹤訊號。</p><p>多方最強的版本是:連八季超標、營益率兩年加 12 個百分點、FCF 殖利率 6.8%、年回購約當市值 7.6%,賣方目標價只是落後現實。我們同意方向,但不接受用 beat 率外推。超標幅度從 +73.1%、+22.1% 收斂到最近兩季的 +6.7%、+6.0%(中間並非單調,2026-02 還出現過 +22.1%),顯示模型已經追上公司;加上近 14 天沒有公司特定事件(只有一則 Citi 會議 replay,以及一則談「股價可能以折價交易」的評論文章),現在推價格的不是催化劑。未來的超額報酬得來自倍數重評或營收加速,而不是再一次「又超標了」。</p><h2>我們可能錯在哪</h2><p>第一,口徑我們認為已大致排除,但仍留殘餘風險。共識口徑的實際值(0.94、0.87、0.91、0.94)比同期季表稀釋 EPS(0.88、0.79、0.82、0.85)固定高約一成,且四季合計 3.76 與 3.71 接近,所以 3.71 幾乎確定是調整後口徑;若其實混用了 GAAP,現價的前瞻本益比會明顯高於 18.2x,整篇的相對結論要往偏貴修正。</p><p>第二,資料盲區很大,而我們的核心推論正好押在盲區邊上。我們沒有專利與學名藥時點、沒有管線進度、沒有 FY2027 指引,也沒有 Q4 的稅率與股數明細——而「1.04 多出的一成來自線下項目」正是靠反推得到的。賣方的 52.5 可能在折現我們看不到的東西,把「沒看到」當成「不存在」是我們最容易犯的錯。</p><p>第三,資料本身有一處矛盾要揭露:程式給的下次財報日是 2027-02-09,但 11/26 的一則新聞標題寫「下週公布」。我們以程式資料為準,若實際更早,對帳節奏要跟著調整。第四,回購超過 100% 的自由現金流在定義上不可持續,一旦自然放緩,EPS 裡那塊「免費」的成長會先消失——而那正是我們不接受 14x 的主要理由之一,它若失效,我們的估值框架要降一檔。</p>
+
+  <h2>情境 EPS 與對應本益比</h2>
+  <div class="card"><div class="cardhd">下一財年 EPS · bear / base / bull(本文估算)</div><div id="scen" class="chart sm"></div></div>
+  <table><thead><tr><th>情境</th><th>EPS</th><th>現價 $67.61 對應本益比</th><th>17× 合理價</th><th style="text-align:left">假設</th></tr></thead><tbody>
+    <tr><td>Bear</td><td>$3.53</td><td>19×</td><td>$60</td><td style="text-align:left">Q4 營收 $0.64B(較共識 $0.66B 低 3%、YoY +7%),毛利率滑到 95.3%,營益率從 40.8% 回落到 36%(費用前置,且沒有去年同季的線下項目助攻),回購降到 $200M 級距。依 Q3(營收 $0.66B、OM 40.8%、EPS 0.94)的比例推得 Q4 EPS 約 0.80,加上已入帳的 2.72,全年約 3.52。擺動幅度小是算術結果;真正的下修會落在 FY2027——營收 YoY 回到 +5%、營益率 36% 的組合大約對應 3.7~3.9,而非共識 4.21。</td></tr>
+    <tr><td><b>Base</b>(賣方共識)</td><td><b>$3.71</b></td><td>18×</td><td>$63</td><td style="text-align:left">下一財年共識 EPS</td></tr>
+    <tr><td>Bull</td><td>$3.86</td><td>18×</td><td>$66</td><td style="text-align:left">Q4 營收 $0.68B(較共識高 3%、YoY +13%),毛利率回到 96.5%,營益率推到 43%(較 Q3 +2.2pt,本業貢獻約 +9% 營業利益),再加上去年同季出現過的營業利益以下效應(2025Q4 在毛利率與營益率都沒變好的情況下,稀釋 EPS 仍 +26%)與股數續減,Q4 EPS 約 1.14(超標約 10%),全年約 3.86。這條路徑不需要新事件,但需要線下項目重演一次;若成立,FY2027 可能落在 4.3~4.4。</td></tr>
+  </tbody></table>
+  <p class="mut" style="font-size:.85rem">合理本益比 17× 的理由:賣方中值 52.5 隱含約 14.1x(以 3.71),資料給的 TTM 本益比是 19.6x,我們取中間的 17x。往上的理由:96% 毛利率、40% ROIC、6.8% FCF 殖利率、年回購約當市值 7.6%,這些撐得住高於 14x 的倍數;往下的理由:現金流集中在同一個分子,而我們沒有專利到期時點的資料,不願給 20x 以上。17x 對應 $63(以 3.71)與 $72(以 4.21),現價 $67.61 剛好在中間——我們的結論是相對合理,不是便宜。。賣方目標價 中值 $52.5(高 $65 / 低 $49)。</p>
+
+  <h2>財報 vs 共識(EPS)</h2>
+  <table><thead><tr><th>公布日</th><th>共識</th><th>實際</th><th>差距</th></tr></thead><tbody><tr><td>2026-10-29</td><td>0.887</td><td>0.94</td><td class='pos'>+6.0%</td></tr><tr><td>2026-08-05</td><td>0.853</td><td>0.91</td><td class='pos'>+6.7%</td></tr><tr><td>2026-05-05</td><td>0.765</td><td>0.87</td><td class='pos'>+13.7%</td></tr><tr><td>2026-02-10</td><td>0.77</td><td>0.94</td><td class='pos'>+22.1%</td></tr><tr><td>2025-11-04</td><td>0.685</td><td>0.78</td><td class='pos'>+13.9%</td></tr><tr><td>2025-07-28</td><td>0.65</td><td>0.75</td><td class='pos'>+15.4%</td></tr><tr><td>2025-05-13</td><td>0.3581</td><td>0.62</td><td class='pos'>+73.1%</td></tr><tr><td>2025-02-11</td><td>0.51</td><td>0.55</td><td class='pos'>+7.8%</td></tr></tbody></table>
+
+  <h2>要盯什麼(可對帳)</h2>
+  <table><thead><tr><th>訊號</th><th>門檻</th><th style="text-align:left">意義</th></tr></thead><tbody><tr><td>Q4 營收與 YoY</td><td>≥ $0.66B 且 YoY ≥ +10%</td><td style='text-align:left'>守住近四季 +10~11% 的節奏;若 &lt; $0.64B(YoY &lt; +7%),減速論成立,14x 的折價就有道理</td></tr><tr><td>Q4 營益率</td><td>營收持平下,要自然推出共識 1.04 大約需要 44%;40~41% 屬於現狀延續</td><td style='text-align:left'>若營益率只有 40~41% 而 EPS 仍達 1.04,代表靠稅率、利息或股數,品質打折;若 &lt; 38%,兩年的費用槓桿開始反轉,bull 情境失效</td></tr><tr><td>營業利益以下項目與稀釋股數</td><td>稀釋股數 QoQ 下降 ≥ 1%,並確認稅率/利息是否再次貢獻</td><td style='text-align:left'>去年同季毛利率、營益率都沒變好但 EPS +26%,來源只能在線下;這次是否重演,決定 1.04 的達成品質</td></tr><tr><td>單季回購金額</td><td>≥ $300M(近四季合計 $1.3B)</td><td style='text-align:left'>維持節奏,FY2027 的 4.21 才有那塊不靠新藥的 EPS 貢獻;若 &lt; $200M 轉為囤現金,通常是在準備 BD,估值框架要換</td></tr><tr><td>毛利率是否二度明顯走弱</td><td>&lt; 95.5%(2025Q4 為 95.6%、2026Q3 為 96.0%)</td><td style='text-align:left'>連續下滑代表折讓或產品結構在變,不只是季節性,會直接削掉 bull 情境的營益率假設</td></tr><tr><td>賣方目標價中值修正</td><td>財報後四週內由 52.5 上修至 &gt; 58</td><td style='text-align:left'>驗證「賣方落後」的判斷;反之若股價向 52.5 收斂而 EPS 沒掉,就是純倍數壓縮,代表我們低估了終值折價</td></tr></tbody></table>
+  <div class="steel"><h3>可證偽的論點</h3><p>我們認為市場與賣方的差距在終值與口徑,不在這季的生意:以 Q3 的營收與 40.8% 營益率外推,Q4 EPS 約 0.95,共識 1.04 多出的約一成必須來自營益率擴到 44% 附近或營業利益以下的項目。如果 Q4 營收 ≥ $0.66B、營益率 ≥ 40%,而 EPS 仍低於 1.04,我們的框架成立;如果營益率真的站上 44%,或營收 &lt; $0.64B、營益率 &lt; 38%、單季回購 &lt; $200M,我們就錯了。</p></div>
+
+  <div class="foot">資料來源:FMP(季報表、現金流、TTM 指標、共識目標價與評等、財報 vs 共識、年度 EPS 共識,2026-11-30);公司簡介 FMP profile;新聞 Google News(近 14 天):<a href='https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUy1WT2w0cEVjVGd1MDZMa0VDel9lVEVvWndtQWMwYmpUT2QzVWhWSU5veWJoTGlCbDNfaU9GaWxQLWVEZkhyM2JVcmxlU1ItelBUdHhWN1ZEOFBNbWRVTkhBR2JoalhoRnB4MjVIc3lPNjhnMTJVOEFxWEhJeFppdHdrLUNMVzBncHRZeWxkOXRKSUZsTTRqUVNRb21UdTZCamxiSGNlc2dhNEJnNTdsSEpKYVBpR3VIMmNvWmp3OExiZWpTM0RuUjM5ak5iQmFib1Nuem5vQVgwZ9IB3wFBVV95cUxNR3YtbFlFUDJuYjVmdGtrTEIxV1Q1dmRqMm0xb1Fmb3YyWUFmS1I5RmVVaF94a3dDZVBOeENZMVBkbUlJRDZQaDNQR3pXcXpGa0pVUVY5OHpha0lSU0YzemhMOVpJSHVIZ09YcFNLaUhWMGJOVVI0SDZ2NW45dzFsYXpZdWoxeU9pcEIyQzI2VW82cF9UUmlVYXc3MkdmeC1VRmpDOFJzeWY4NVBWZnR2Ny1IbkhOa2w0UmJSZVdZVlJuY19MU0F6V21yUW5SRkh3MFh6ZzhwLXh0Ni1Gbkww?oc=5'>Exelixis (EXEL) Stock May Trade At A Discount As Earnings Ho</a>(Simply Wall St 11-29) · <a href='https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HODE5WGswdVVQbmRqZ0JSLURQdGNBZ0dhemFja29QSzBTV3hWeU5jNnUwTU9sU1NaUDdBTm9SZE1VZ1NtZF9xckFjX3pIT2oxR0hsOHBPbklkbFV1RlZmd0RqNDJlZw?oc=5'>EXEL Dec 2026 33.000 call (EXEL261218C00033000) Stock Price,</a>(Yahoo! Finance Canada 11-28) · <a href='https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWVdOLWxLTC14Zk5FRk1VVjdQOTlzRHd0b2hLQ0V4cGpUemh3Q2xVaHR0N2Z6SjJyMkpiLU9UX0J0R2NEVWxPUGVoVWZ6Z0xfR242ZExGUG9JckFVN3l3SkFUZFJJdUg1ZkVZOV8yZlNYOVhncjdLelNidWdRSDhHSUhocEJOeWI4SmlRVWVQbnBucDhDN2RicWpERDFjTG1YbG5LeGJ5RjYyM0U1Z1hrMkNQSnhkSXlRc3dHbE1xcDNVWEM1TnRCWDVGLW93NEVjMVZsXzVWeGoxVTcxMUFScHBaSkJEVVMwemg0b25rUlFFWkox?oc=5'>Exelixis (EXEL) Earnings Expected to Grow: What to Know Ahea</a>(Eastern Progress 11-26) · <a href='https://news.google.com/rss/articles/CBMijwFBVV95cUxQZzlGc3pNZTFhUHBVc29WQ2NKSHlpREUwQzlscGxfWUY0WGhUZGQzaVJ1bXFlYmtHNEtvcDJENmVSYmMydW1sRnlSQVo2a0JyVE9EMjNJWHBIeEhmZmdsQjFFU0JtZ2lielNxc2lfa3JfVlQwYW9sNEtBV2hUdlVsR2FRX3lsdW5OTTlfaktsUQ?oc=5'>Exelixis, Inc. (EXEL) Stock Forecasts</a>(Yahoo Finance 11-26) · <a href='https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXdjb3ZOMDNQS1puMll0TV9wM2NIUzhjai1zb3pNREh3bEk0a2pMTVBBdklIUWpfd2tLOFJoNFlud3dtMWFnck93cktwQVU1QzRiTTk1V2x4UjZrVnJLSXN3SzJ0NVNNSXpscU1kWEQ1RG54bHZUaDlkWk5mMTR2b1hEY2oxeDUzaE5WYnFZNUNYeF82TF85Q0NJcmk3cXF1NmRGMUxKcjE2RnBHWXpQenUwSQ?oc=5'>A replay of Exelixis&#x27; Citi conference chat will be available</a>(Stock Titan 11-24) · <a href='https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qeDNKTTNuNlFZSmdfWDVicVVRRUJISjk2QmNvaFRoRVNQZnhldXBfVmVFdDJVWHU1ZFptd1prYXlMeWlJMERhQ0tzM0RXZTNSRlF3V3JuOTRRYi1XNHdJSERPckhidw?oc=5'>EXEL Dec 2026 55.000 put (EXEL261218P00055000) Stock Price, </a>(Yahoo! Finance Canada 11-23)。
+    文字由 Blue Morpho 研究引擎(Claude)依上列資料撰寫,經第二輪對抗審稿(修正 12 處);情境與合理本益比為估計。非投資建議。</div>
+</div>
+<script>
+const V=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const MONO='"JetBrains Mono","SF Mono",monospace';
+const TIP={backgroundColor:V('--panel'),borderColor:V('--line'),textStyle:{color:V('--tx2'),fontFamily:MONO,fontSize:11}};
+function mk(id){const c=echarts.init(document.getElementById(id),null,{renderer:'canvas'});window.addEventListener('resize',()=>c.resize());return c;}
+mk('qchart').setOption({backgroundColor:'transparent',grid:{left:44,right:44,top:20,bottom:30},tooltip:Object.assign({trigger:'axis'},TIP),
+  xAxis:{type:'category',data:["2024Q4", "2025Q1", "2025Q2", "2025Q3", "2025Q4", "2026Q1", "2026Q2", "2026Q3"],axisLabel:{color:V('--mut'),fontFamily:MONO,fontSize:10},axisLine:{lineStyle:{color:V('--line')}}},
+  yAxis:[{type:'value',name:'$B',axisLabel:{color:V('--mut'),fontFamily:MONO,fontSize:9},splitLine:{lineStyle:{color:V('--panel')}}},
+         {type:'value',name:'GM%',min:30,max:70,axisLabel:{color:V('--mut'),fontFamily:MONO,fontSize:9,formatter:'{value}%'},splitLine:{show:false}}],
+  series:[{name:'營收 $B',type:'bar',data:[0.57, 0.56, 0.57, 0.6, 0.6, 0.61, 0.63, 0.66],itemStyle:{color:V('--cy'),borderRadius:[3,3,0,0]},barWidth:18},
+          {name:'毛利率',type:'line',yAxisIndex:1,data:[96.5, 96.5, 96.6, 96.9, 95.6, 96.7, 96.7, 96.0],itemStyle:{color:V('--gr')},lineStyle:{width:2},symbol:'circle'}]});
+mk('scen').setOption({backgroundColor:'transparent',grid:{left:44,right:14,top:16,bottom:28},tooltip:Object.assign({trigger:'axis',valueFormatter:v=>'$'+v},TIP),
+  xAxis:{type:'category',data:['Bear','Base','Bull'],axisLabel:{color:V('--tx2'),fontFamily:MONO,fontSize:11},axisLine:{lineStyle:{color:V('--line')}}},
+  yAxis:{type:'value',axisLabel:{color:V('--mut'),fontFamily:MONO,fontSize:9,formatter:'${value}'},splitLine:{lineStyle:{color:V('--panel')}}},
+  series:[{type:'bar',data:[{value:3.53,itemStyle:{color:V('--rd')}},{value:3.71,itemStyle:{color:V('--cy')}},{value:3.86,itemStyle:{color:V('--gr')}}],
+           barWidth:36,itemStyle:{borderRadius:[3,3,0,0]},label:{show:true,position:'top',color:V('--tx2'),fontFamily:MONO,fontSize:11,formatter:p=>'$'+p.value}}]});
+</script></body></html>
