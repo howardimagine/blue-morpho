@@ -2,3 +2,5 @@
 *.log
 _給設計師*.md
 .env
+# 舊雷達資料路徑（已搬到 /radar/data/，此處在 Cloudflare Access 保護外、前台不讀）
+/data/radar/
