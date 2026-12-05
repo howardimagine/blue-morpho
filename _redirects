@@ -1,0 +1,5 @@
+# 舊公開雷達資料(/data/radar/)不在 Cloudflare Access 保護範圍內 → 擋掉。
+# 現行雷達資料在 /radar/data/(受 Access 保護),網站不讀 /data/radar/。
+# Pages _redirects 不支援 404,改 302 回首頁(302 非 301,退回後瀏覽器不會殘留快取)。
+/data/radar /  302
+/data/radar/* /  302
