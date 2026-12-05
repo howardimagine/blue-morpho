@@ -251,7 +251,6 @@
           <div class="stock-name" id="hdr-name">—</div>
           <div class="stock-business" id="hdr-business"></div>
           <div class="stock-badges">
-            <span id="hdr-tier"></span>
             <span id="hdr-regime"></span>
             <span class="theme-tag" id="hdr-theme">AI Compute / Data Center</span>
           </div>
@@ -319,7 +318,6 @@
                   <th>日期</th>
                   <th>期號</th>
                   <th>主題</th>
-                  <th>Tier</th>
                   <th>上榜時價</th>
                   <th>4W 超額 vs SPY</th>
                 </tr>
@@ -458,9 +456,8 @@
 </footer>
 
 <script>
-const tierConfig = { enter:{label:'進場',cls:'tier-enter'}, ready:{label:'準備',cls:'tier-ready'}, watch:{label:'追蹤',cls:'tier-watch'} };
+// tier 徽章已自公開頁移除（M6）；JSON 的 tier 欄位保留不讀。
 const regimeConfig = { 'risk-on':{label:'RISK-ON',cls:'regime-risk-on'}, 'neutral':{label:'NEUTRAL',cls:'regime-neutral'}, 'risk-off':{label:'RISK-OFF',cls:'regime-risk-off'} };
-const tierBadge = t => { const c = tierConfig[t]||tierConfig.watch; return `<span class="tier-badge ${c.cls}">${c.label}</span>`; };
 const regimeBadge = r => { const c = regimeConfig[r]||regimeConfig.neutral; return `<span class="regime-badge ${c.cls}">${c.label}</span>`; };
 const $ = id => document.getElementById(id);
 const hide = el => { if (el) el.style.display = 'none'; };
@@ -502,7 +499,6 @@ const fmt = (n,d=2) => (n==null||isNaN(n)) ? '—' : Number(n).toLocaleString('e
   $('hdr-ticker').textContent = s.symbol;
   $('hdr-name').textContent = s.name;
   $('hdr-business').textContent = s.business || '';
-  $('hdr-tier').innerHTML = tierBadge(s.tier);
   $('hdr-regime').innerHTML = regimeBadge(s.regime);
   $('hdr-theme').textContent = s.theme || '—';
 
@@ -549,11 +545,10 @@ const fmt = (n,d=2) => (n==null||isNaN(n)) ? '—' : Number(n).toLocaleString('e
   $('stat-positive').textContent = '—';
   $('stat-avg-alpha').textContent = '累積中';
   $('stat-hitrate').textContent = '累積中';
-  document.querySelector('#tracking-table thead tr').innerHTML = `<th>入選日期</th><th>當時主題</th><th>當時評級</th>`;
-  $('tracking-tbody').innerHTML = tr.length ? tr.map(r => {
-    const c = tierConfig[r.tier]||tierConfig.watch;
-    return `<tr><td class="mono-cell">${r.date}</td><td>${r.theme}</td><td><span class="tier-badge ${c.cls}" style="font-size:.58rem;">${c.label}</span></td></tr>`;
-  }).join('') : `<tr><td colspan="3" class="mono-xs text-dim" style="padding:var(--space-4);">尚無記錄</td></tr>`;
+  document.querySelector('#tracking-table thead tr').innerHTML = `<th>入選日期</th><th>當時主題</th>`;
+  $('tracking-tbody').innerHTML = tr.length ? tr.map(r =>
+    `<tr><td class="mono-cell">${r.date}</td><td>${r.theme}</td></tr>`
+  ).join('') : `<tr><td colspan="2" class="mono-xs text-dim" style="padding:var(--space-4);">尚無記錄</td></tr>`;
 
   // 外部資源
   $('ext-links').innerHTML = (s.links||[]).map(l =>
@@ -563,7 +558,7 @@ const fmt = (n,d=2) => (n==null||isNaN(n)) ? '—' : Number(n).toLocaleString('e
   // 同主題
   const peers = s.peers || [];
   $('related-stocks').innerHTML = peers.length
-    ? peers.map(r => { const c = tierConfig[r.tier]||tierConfig.watch; return `<a href="stock.html?t=${r.symbol}" class="related-card"><div><div class="related-ticker">${r.symbol}</div><div class="related-name">${r.name}</div></div><span class="tier-badge ${c.cls}" style="font-size:.58rem;">${c.label}</span></a>`; }).join('')
+    ? peers.map(r => `<a href="stock.html?t=${r.symbol}" class="related-card"><div><div class="related-ticker">${r.symbol}</div><div class="related-name">${r.name}</div></div></a>`).join('')
     : `<div class="mono-xs text-dim">同主題暫無其他標的</div>`;
 
   // ── 深度分析(研究庫 dossier)──

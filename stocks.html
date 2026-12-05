@@ -113,10 +113,10 @@
   try { writtenList = await (await fetch('/data/stocks/index.json')).json(); writtenList.forEach(x => written.add(x.symbol)); } catch {}
   // 個股標籤雲(排名上方):點標籤直接到深度分析頁
   if (writtenList.length) {
-    const tierCls = { enter: 'sc-enter', ready: 'sc-ready', watch: 'sc-watch' };
+    // 不再用顏色暗示 tier（M6），一律中性色
     document.getElementById('stock-cloud').innerHTML = writtenList
       .slice().sort((a, b) => a.symbol.localeCompare(b.symbol))
-      .map(x => `<a class="sc-tag ${tierCls[x.tier] || 'sc-watch'}" href="stock.html?t=${x.symbol}" title="${x.name || ''}${x.theme ? ' · ' + x.theme : ''}">${x.symbol}</a>`)
+      .map(x => `<a class="sc-tag sc-watch" href="stock.html?t=${x.symbol}" title="${x.name || ''}${x.theme ? ' · ' + x.theme : ''}">${x.symbol}</a>`)
       .join('');
     document.getElementById('stock-cloud-wrap').style.display = '';
   }

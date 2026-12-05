@@ -566,19 +566,11 @@ const regimeConfig = {
   'neutral':  { label: 'NEUTRAL',  cls: 'regime-neutral'  },
   'risk-off': { label: 'RISK-OFF', cls: 'regime-risk-off' }
 };
-const tierConfig = {
-  enter: { label: '進場', cls: 'tier-enter' },
-  ready: { label: '準備', cls: 'tier-ready' },
-  watch: { label: '追蹤', cls: 'tier-watch' }
-};
+// tier 徽章已自公開頁移除（M6：六因子 + v2 順風閘未過回測）；JSON 的 tier 欄位保留不讀。
 
 function regimeBadge(r) {
   const cfg = regimeConfig[r] || regimeConfig.neutral;
   return `<span class="regime-badge ${cfg.cls}">${cfg.label}</span>`;
-}
-function tierBadge(t) {
-  const cfg = tierConfig[t] || tierConfig.watch;
-  return `<span class="tier-badge ${cfg.cls}">${cfg.label}</span>`;
 }
 function maStackClass(s) {
   if (s === 'bullish') return 'text-positive';
@@ -633,7 +625,6 @@ function rsiDisplay(v) {
           <a href="stock.html?t=${p.symbol}" class="stock-card">
             <div class="stock-card-meta">
               <span class="stock-card-ticker">${p.symbol}</span>
-              ${tierBadge(p.tier)}
             </div>
             <div class="stock-card-name">${p.name}</div>
             <div class="stock-card-theme">${p.theme}</div>
