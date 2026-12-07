@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-07",
+  "headline": "科技股今天挨了一記急殺,資安是少數還在漲的族群",
+  "theme": "Cybersecurity",
+  "regime": "neutral",
+  "picks": [
+    {
+      "symbol": "FTNT",
+      "name": "Fortinet",
+      "tier": "ready",
+      "theme": "Cybersecurity",
+      "rsi": 73.2,
+      "ma_stack": "bullish",
+      "price": null,
+      "business": "整合資安方案(FortiGate 防火牆 + SD-WAN);中小企業滲透深。",
+      "why": "主題面，Cybersecurity 本週相對 SPY 的 1 個月強度排名靠前，市場資金持續流入。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。",
+      "rr": null
+    },
+    {
+      "symbol": "CRWD",
+      "name": "CrowdStrike",
+      "tier": "ready",
+      "theme": "Cybersecurity",
+      "rsi": 63.1,
+      "ma_stack": "bullish",
+      "price": null,
+      "business": "雲原生端點防護(Falcon)龍頭;AI 驅動威脅偵測。",
+      "why": "主題面，Cybersecurity 本週相對 SPY 的 1 個月強度排名靠前，市場資金持續流入。 近期出現高 confidence 的多方催化新聞，是觸發追蹤的重要因素。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。 技術面 MA 結構為 <strong>mixed</strong>，整體偏多。",
+      "rr": null
+    },
+    {
+      "symbol": "ANET",
+      "name": "Arista Networks, Inc.",
+      "tier": "ready",
+      "theme": "Cloud Infrastructure",
+      "rsi": 54.9,
+      "ma_stack": "bullish",
+      "price": null,
+      "business": "Arista Networks, Inc. engages in the development, marketing, and sale of data-driven, client to cloud networking solutions for AI, data center, campus, and routing environments in the Americas, Europe, the Middle East, Africa, and the Asia…",
+      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。",
+      "rr": null
+    },
+    {
+      "symbol": "CSCO",
+      "name": "Cisco Systems, Inc.",
+      "tier": "ready",
+      "theme": "Cloud Infrastructure",
+      "rsi": 62.5,
+      "ma_stack": "bullish",
+      "price": null,
+      "business": "Cisco Systems, Inc. designs, develops, and sells technologies that help to power, secure, and draw insights from the internet in the Americas, Europe, the Middle East, Africa, the Asia Pacific, Japan, and China. The company offers data cen…",
+      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。",
+      "rr": null
+    },
+    {
+      "symbol": "GD",
+      "name": "General Dynamics Corporation",
+      "tier": "ready",
+      "theme": "Defense",
+      "rsi": 66.5,
+      "ma_stack": "mixed",
+      "price": null,
+      "business": "General Dynamics Corporation operates as an aerospace and defense company worldwide. It operates through four segments: Aerospace, Marine Systems, Combat Systems, and Technologies. The Aerospace segment produces and sells business jets; an…",
+      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 近期出現高 confidence 的多方催化新聞，是觸發追蹤的重要因素。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。",
+      "rr": null
+    },
+    {
+      "symbol": "ENB",
+      "name": "Enbridge Inc",
+      "tier": "ready",
+      "theme": "Electrification / Power",
+      "rsi": 60.1,
+      "ma_stack": "mixed",
+      "price": null,
+      "business": "Enbridge Inc., together with its subsidiaries, operates as an energy infrastructure company. The company operates through four segments: Liquids Pipelines, Gas Transmission, Gas Distribution and Storage, and Renewable Power Generation. The…",
+      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 近期出現高 confidence 的多方催化新聞，是觸發追蹤的重要因素。 基本面通過半數以上 Screener 條件。",
+      "rr": null
+    }
+  ],
+  "sell_signals": {},
+  "policy": [
+    {
+      "topic": "川普 × 個股機會",
+      "title": "Trump’s cyber chief pick bought Oracle shares before announcing $7bn deal",
+      "summary_zh": "報導指出新任聯邦網路安全主管人選,在宣布一筆大型政府雲端合約前買進了甲骨文股票,引發利益衝突質疑。事件本身是治理問題,但也把聯邦資安採購的規模與審查強度推上檯面。",
+      "source": "Al Jazeera"
+    },
+    {
+      "topic": "川普 × 個股機會",
+      "title": "The New Tariffs Spare Taiwan's Chips. What It Means for Taiwan Semiconductor and Apple Stock",
+      "summary_zh": "新一輪關稅方案將台灣晶片排除在課徵範圍外,對仰賴台廠先進製程的終端品牌與網通硬體業者而言,成本端的不確定性暫時降低。",
+      "source": "24/7 Wall St."
+    },
+    {
+      "topic": "政策 / 立法",
+      "title": "Lockheed Martin Stock And 2 Defense Contractors Backed By Navy Spending",
+      "summary_zh": "海軍相關支出成為國防承包商的收入支撐,報導點名洛克希德馬丁等業者受惠,造船與戰鬥系統的訂單能見度被拉長。",
+      "source": "Simply Wall St"
+    },
+    {
+      "topic": "地緣 / 國際 / 能源",
+      "title": "Musk Warns Taiwan’s Chip Risk “May Come to Fruition at Some Point.” TSMC Makes Most of Nvidia’s Chips",
+      "summary_zh": "馬斯克再度警告台灣的晶片集中風險「總有一天可能成真」,並提到輝達多數晶片由台積電製造。這是長期的尾部風險提醒,不是即期事件。",
+      "source": "TIKR.com"
+    }
+  ],
+  "themes": [],
+  "stats": {
+    "n_picks": 6,
+    "n_themes": 0,
+    "journal_total": 645
+  },
+  "_note": "命中率/超額待回測樣本成熟;entry/alpha/vol 未提供(歷史不足)。"
+}

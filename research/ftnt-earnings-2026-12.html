@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="../theme.js"></script>
+<title>Fortinet:毛利率掉 250bp、營益率卻升 230bp——50 倍前瞻買的是費用槓桿 — Blue Morpho 財報深研</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+  :root{ --bg:#02020a; --panel:#0b0b1a; --panel2:#0a0e17; --line:#1a2238;
+    --cy:#00f3ff; --gr:#00ff9d; --rd:#ff5d5d; --am:#ffd000; --pp:#7a5cff;
+    --tx:#e0f7fa; --tx2:#cfe3ee; --mut:#8895a8;
+    --mono:"JetBrains Mono","SF Mono","Menlo","Consolas",monospace;
+    --sans:-apple-system,"PingFang TC","Noto Sans TC",sans-serif; }
+  *{box-sizing:border-box}
+  html,body{margin:0;overflow-x:hidden;max-width:100%}
+  body{background:var(--bg);color:var(--tx2);font-family:var(--sans);line-height:1.8;
+    background-image:radial-gradient(1200px 600px at 70% -10%,rgba(0,243,255,.06),transparent 60%);}
+  .wrap{max-width:860px;margin:0 auto;padding:32px 20px 80px}
+  .kick{font-family:var(--mono);font-size:12px;letter-spacing:.22em;color:var(--cy);text-transform:uppercase}
+  h1{font-family:var(--mono);font-size:clamp(1.5rem,4.5vw,2.2rem);line-height:1.25;color:var(--tx);
+    font-weight:700;margin:6px 0 14px;letter-spacing:.01em}
+  h2{font-family:var(--mono);font-size:1.05rem;color:var(--cy);margin:36px 0 10px;letter-spacing:.04em}
+  h2::before{content:"▎ ";color:var(--cy)}
+  h3{font-size:1rem;color:var(--tx);margin:20px 0 6px}
+  p{margin:10px 0}
+  b,strong{color:var(--tx)}
+  a{color:var(--cy);text-decoration:none;border-bottom:1px solid rgba(0,243,255,.3)}
+  .tldr{background:linear-gradient(180deg,rgba(0,243,255,.06),transparent);border:1px solid var(--line);
+    border-radius:8px;padding:16px 18px;margin:14px 0;font-size:.95rem}
+  .warn{background:rgba(255,208,0,.05);border:1px solid rgba(255,208,0,.3);
+    border-radius:8px;padding:14px 16px;margin:14px 0;font-size:.9rem;color:var(--am)}
+  .steel{background:rgba(122,92,255,.06);border:1px solid rgba(122,92,255,.4);
+    border-radius:8px;padding:16px 18px;margin:16px 0}
+  .steel h3{color:var(--pp);margin-top:0}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+  .cardhd{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--cy);margin-bottom:6px;text-transform:uppercase}
+  .chart{width:100%;height:420px}
+  .chart.sm{height:340px}
+  .leg{display:flex;gap:16px;justify-content:center;margin-top:8px;font-size:11px;font-family:var(--mono)}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.86rem}
+  th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right}
+  th:first-child,td:first-child{text-align:left}
+  thead th{color:var(--cy);font-family:var(--mono);font-size:11px;letter-spacing:.06em;
+    text-transform:uppercase;border-bottom:1px solid var(--cy)}
+  tbody tr:hover{background:rgba(0,243,255,.03)}
+  .pos{color:var(--gr)} .neg{color:var(--rd)} .mut{color:var(--mut)}
+  .pill{display:inline-block;font-family:var(--mono);font-size:10px;padding:2px 8px;border-radius:4px;
+    border:1px solid var(--line);color:var(--mut)}
+  hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+  .foot{color:var(--mut);font-size:.78rem;margin-top:30px;line-height:1.7}
+  ul{padding-left:20px} li{margin:6px 0}
+  .topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;
+    font-family:var(--mono);font-size:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .topbar a{border:0}
+  .topbar .brand{color:var(--cy);letter-spacing:.2em;font-weight:700}
+  .topbar .nav a{color:var(--mut);margin-left:16px}
+  .topbar .nav a:hover{color:var(--cy)}
+
+  :root:not([data-theme="dark"]){ --bg:#ffffff; --panel:#f6f8fb; --panel2:#edf1f6; --line:#dce3ec;
+    --cy:#0891b2; --gr:#ea580c; --rd:#1d4ed8; --am:#f59e0b; --pp:#0ea5e9; --tx:#0b1220; --tx2:#334155; --mut:#64748b; }
+  .theme-btn{font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;color:var(--mut);background:transparent;border:1px solid var(--line);border-radius:4px;padding:4px 8px;cursor:pointer;margin-left:10px}
+</style>
+</head><body><div class="wrap">
+  <div class="topbar"><a href="/" class="brand">◆ BLUE MORPHO</a>
+    <div class="nav"><a href="/industries.html">產業</a><a href="/stocks.html">個股</a><a href="/weekly.html">週報</a></div></div>
+  <div class="kick">Blue Morpho · 財報深研 · FTNT · 資料截至 2026-12-07</div>
+  <h1>Fortinet:毛利率掉 250bp、營益率卻升 230bp——50 倍前瞻買的是費用槓桿</h1>
+  <div class="tldr"><b>一句話論點</b>:資料列的 8 次財報 FTNT 全數超標,但幅度從 +32.5% 收斂到 +5.8%,押 beat 已經沒有期望值。我們主張用 2/4 的毛利率、營業費用率、FCF/淨利三個比率對帳:若毛利率 ≥80%、營收 ≥$2.25B、FY2027 指引隱含 EPS ≥3.95 同時出現,我們的減速假說就被推翻。<br><br><span class="pill">切角</span> 市場把營收 YoY 從 +15% 彈到 +26%、再回到 +20% 當成結構性加速,配上量子資安敘事,給了對 FY2026 共識 3.56 的 50.0 倍(對 FY2027 共識 3.89 則是 45.8 倍)。我們想提出的不是「會不會 beat」,而是:這兩年 EPS 從 0.57 走到 0.86,主要引擎不是毛利率(81.5%→79.0%,-250bp),而是營業費用率(49.9%→45.1%,-480bp)。毛利率在營收加速期反向下滑,較像 FortiGate 設備占比上升的組合變化;而費用槓桿一旦遇到營收減速,是會倒轉的。2027-02-04 真正要對帳的是毛利率與費用率的方向,不是 EPS 有沒有過關。</div>
+  <div class="warn"><b>時效</b>:這是 2026-12-07 的快照,下次財報 2027-02-04(共識 EPS 0.94)。情境 EPS 為本文估算(base = 賣方下一財年共識),假設列於表內;不是公司或賣方數字。</div>
+
+  <h2>公司在做什麼</h2>
+  <p>Fortinet 做網路資安,核心是 FortiGate:硬體加軟體授權的平台,集防火牆、入侵防禦、防毒、VPN、應用控管、網頁過濾、反垃圾郵件與 WAN 加速於一身;周邊還有 FortiSwitch 交換器、FortiAP 無線基地台、FortiExtender,以及集中管理與可視化工具。客戶橫跨美洲、歐洲中東非洲與亞太。我們的理解是,這種「設備 + 多年期安全訂閱」的組合,營收同時含一次性的硬體認列與會攤進遞延收入的服務,兩者毛利率差很大——本文要追的線索就在這裡。</p>
+  <div class="card"><div class="cardhd">近 8 季 · 營收 $B 與毛利率</div><div id="qchart" class="chart sm"></div></div>
+  <table><thead><tr><th>季</th><th>營收</th><th>毛利率</th><th>營益率</th><th>稀釋 EPS</th><th>營收 YoY</th></tr></thead><tbody><tr><td>2024Q4<span class='mut'> 2024-12</span></td><td>$1.66B</td><td>81.1%</td><td>34.6%</td><td>0.68</td><td class='neg'>—</td></tr><tr><td>2025Q1<span class='mut'> 2025-03</span></td><td>$1.54B</td><td>81.0%</td><td>29.5%</td><td>0.56</td><td class='neg'>—</td></tr><tr><td>2025Q2<span class='mut'> 2025-06</span></td><td>$1.63B</td><td>81.5%</td><td>28.0%</td><td>0.57</td><td class='neg'>—</td></tr><tr><td>2025Q3<span class='mut'> 2025-09</span></td><td>$1.72B</td><td>81.5%</td><td>31.6%</td><td>0.62</td><td class='neg'>—</td></tr><tr><td>2025Q4<span class='mut'> 2025-12</span></td><td>$1.91B</td><td>79.6%</td><td>32.8%</td><td>0.68</td><td class='pos'>+15%</td></tr><tr><td>2026Q1<span class='mut'> 2026-03</span></td><td>$1.85B</td><td>80.3%</td><td>31.4%</td><td>0.72</td><td class='pos'>+20%</td></tr><tr><td>2026Q2<span class='mut'> 2026-06</span></td><td>$2.05B</td><td>80.2%</td><td>33.7%</td><td>0.82</td><td class='pos'>+26%</td></tr><tr><td>2026Q3<span class='mut'> 2026-09</span></td><td>$2.08B</td><td>79.0%</td><td>33.9%</td><td>0.86</td><td class='pos'>+20%</td></tr></tbody></table>
+  <p class="mut" style="font-size:.85rem">TTM:EPS 3.08 · 本益比 57.5× · EV/Sales 16.2× · FCF 殖利率 2.6% · ROIC 31% · 近 4 季 FCF $3.4B、回購 $1.0B、股利 $0.0B</p>
+
+  <h2>「會不會超標」已經沒有資訊量,要看的是三個比率</h2><p>結論先講:超標本身不再是資訊,超標幅度的收斂才是。資料列的 8 次財報全部超過共識,平均約 +15.8%,這代表共識被設定得偏低,再去押「會不會 beat」沒有期望值。但同一串數字藏了另一件事:+32.5%(2026-05-06)、+20.6%(7/29)、+5.8%(10/28),幅度正在塌。這是共識追上現實的典型形狀,也是最近一次財報唯一真正新的資訊。</p><p>所以 2027-02-04 我們只盯三個比率。第一是毛利率:2025Q3 還有 81.5%,2026Q3 只剩 79.0%,少了 250bp,而這段期間營收是在加速的——營收加速、毛利率反向下滑,通常指向硬體占比提升的組合變化,而不是高毛利訂閱的複利。第二是營業費用率(我們用毛利率減營益率推算)。第三是自由現金流對淨利的轉換率,那是我們在沒有 billings、RPO 資料的情況下,分辨「一次性認列的盒子」與「會滾進遞延收入的訂閱」最直接的代理。</p><p>這裡必須誠實放一條對我們不利的證據:Q4 的營收門檻其實擺得不高。共識 $2.20B 對 2025Q4 的 $1.91B 是 +15.2%,但對 2026Q3 的 $2.08B 只有 +5.8% 的季增;去年同期 Q3→Q4 的季增是 +11%($1.72B → $1.91B),照搬季節性就會落在 $2.31B 附近。換句話說,營收超標很可能發生,而且不會證明任何事——這也是我們把判斷重心放在毛利率而非營收的原因。</p><h2>EPS 的引擎不是毛利率,是費用率</h2><p>拆 2026Q3 對 2025Q3,答案很清楚:毛利率 81.5% → 79.0%(-250bp),營益率卻從 31.6% 升到 33.9%(+230bp),中間 480bp 的差額全部來自營業費用率(49.9% → 45.1%)。2026Q2 對 2025Q2 的壓縮更大(53.5% → 46.5%,約 700bp)。也就是說,這兩年 EPS 從 0.57 走到 0.86,是營收放量乘上費用率下降的結果,而費用槓桿的方向性取決於營收是否持續放量。</p><p>季節性要先校正再看 Q4。Q4 歷來是費用最重的一季:2024Q4 費用率 46.5%、2025Q4 46.8%,兩年幾乎沒有進步。若 2026Q4 毛利率落在 79% 上下、費用率回到 46~47%,營益率大約就是 32~33%——不差,但談不上再突破。我們的判讀門檻是:營益率站上 34% 以上,代表槓桿還沒用完;掉到 31% 以下,就是槓桿開始回吐的第一個訊號。</p><p>現金流這端目前仍是我們論點最大的反證。近 4 季 FCF $3.4B;以市值 $131B / 股價 $178.25 粗估約 7.35 億股、TTM GAAP EPS 3.08,淨利約 $2.26B,FCF/淨利大約 150%(這是推算值,不是公布值),遞延收入引擎看起來仍在運轉。另外提醒口徑:同一季的 2026Q3 是 GAAP 0.86、non-GAAP 0.91,差約 $0.05,所以 TTM 本益比 57.5 倍(GAAP)與前瞻 50 倍(non-GAAP)不能混用。資本配置上,近 4 季回購 $1.0B,只占 FCF 的 29%、市值的 0.8%——EPS 成長幾乎沒靠縮股本換來,是好事,但也代表現金在堆積、還沒被用來替股價做事。</p><h2>情境與估值:50 倍前瞻在賭什麼</h2><p>先把 base 講清楚。程式給的下一財年共識 EPS 3.56283 對應 2026-12-31,而這個年度已經走掉四分之三(non-GAAP 0.82 + 0.90 + 0.91 = 2.63,Q4 只剩共識 0.94 待驗)。所以我們的 bear/bull 偏離,實質上是在描述 2/4 那份指引所隱含的 2027 年相對 3.56 的位置。現價對 3.56 是 50.0 倍,對再下一年共識 3.89 是 45.8 倍,而那一年的共識成長只有 +9.2%。</p><p>Bear(-10%,約 3.21):換機潮在 2027 上半年出現空窗,營收成長由 FY2026 的約 +20% 退到 +6%,毛利率再降約 100bp 到 78%,營業費用率回到 50%(2025Q2 曾是 53.5%),營益率約 28%。以 FY2026 營收約 $8.18B、營益率約 33% 回推,營業利益會從約 $2.70B 降到約 $2.43B(-10%),EPS 約 3.21,是個年減的年份;現價等於 55 倍,倍數若同步壓到 32 倍,價格約 $103,貼近賣方目標價低標 102。</p><p>Bull(+18%,約 4.20):後量子遷移與 SASE 讓設備換機延續,營收成長守在 +15~17%,毛利率在 79.5~80% 止跌,費用率續降到 45%、營益率 34.5~35%,營業利益約 $3.2B(+18~20%)。這對應 EPS 約 4.20,比 FY2027 共識 3.89 高 8%,現價回落到 42.4 倍。</p><p>相對的講法是:賣方中值 145 比現價低約 19%,分布 102 到 240,離散度本身就是答案——爭論不在公司品質(ROIC 31%、營益率 33%、FCF $3.4B),而在週期站在哪一格;評等也分裂(Scotiabank Sector Outperform、BTIG Buy、Amerx Overweight 對上 Wells Fargo Underweight、Susquehanna Neutral、Needham Hold)。我們給的合理前瞻區間是 35~40 倍(中值 145 ÷ 3.89 ≈ 37.3 倍,剛好落在中間),取 38 倍對 3.89 約 $148。要誠實補一句:就算用 bull 的 4.20 乘 40 倍也只有 $168,仍低於現價——所以若股價是對的,錯的很可能是我們的倍數區間,而不只是 EPS。</p><h2>Steelman:看多那邊最強的三條</h2><p>反論一:共識系統性低估,所以「真實」前瞻倍數沒有 50 倍。八次全中、平均約 +15.8%,若 FY2027 實際落在 4.1~4.2 而非 3.89,現價就是 43 倍上下,對一個 33% 營益率的平台不算離譜。我們的回應是接受一半:超標序列是 32.5% → 20.6% → 5.8%,在收斂而不是在維持,用歷史平均外推會高估「隱形 EPS」。若 2/4 的超標幅度重新放大回 15% 以上,這條反論就贏了。</p><p>反論二:FCF/淨利約 150%,說明營收其實是預收進來的,帳單成長仍快於認列營收,減速風險被誇大。這條我們打不倒——資料裡沒有 billings 或 RPO,我們只有現金轉換率這個代理。我們能做的是把它變成可驗門檻:全年 FCF/淨利若仍 &gt;140%,我們的「硬體前置認列」解讀就站不住;要掉到 110% 以下,才算支持我們。</p><p>反論三:量子是新的多年期換機驅動。12/6 有「NSA Quantum Warning」的標題,12/5 另有標題稱 9 連紅、+43%(未說明區間)並列入 S&amp;P 500 領漲。我們只看得到標題、看不到內容,不會據此建模;但必須承認,如果後量子遷移真的變成企業端的強制汰換,2027 的高基期問題會被跳過,我們的 bear 情境就沒有觸發條件。這是目前最可能打敗我們、而且暫時無法證偽的一條。</p><h2>我們可能錯在哪</h2><p>第一,毛利率的方向沒有我們說得那麼乾淨。79.6% → 80.3% → 80.2% → 79.0% 是鋸齒不是單調下滑,單季 79.0% 可能摻了匯率、供應鏈或一次性項目。我們是用四季趨勢推論組合變化,樣本很薄;若 Q4 回到 80% 以上,這個指紋就被擦掉了。</p><p>第二,毛利率下滑有可能是「好的下滑」。用設備價格換安裝基礎、再在往後幾年把高毛利訂閱貼上去,本來就是這個模式會做的事。若是如此,今天的壓縮是在買未來的服務年金,方向判斷會完全相反;驗證點在於服務營收占比與毛利率能不能在接下來幾季一起回升。</p><p>第三,倍數層面我們也可能錯。38 倍是基於共識的 +9.2% 成長,但同一家公司在資料期間把營收 YoY 從 +15% 推到 +26%,市場願意為「可能再發生一次」付溢價;而回購只用掉 29% 的 FCF、現金仍在累積,管理層手上有牌。我們談的是相對與條件,不是喊貴:若 2/4 同時出現營收 ≥$2.25B、毛利率 ≥80%、FY2027 指引隱含 EPS ≥3.95,我們就承認減速假說錯了,並改用「費用槓桿尚未用完」的口徑重算。</p>
+
+  <h2>情境 EPS 與對應本益比</h2>
+  <div class="card"><div class="cardhd">下一財年 EPS · bear / base / bull(本文估算)</div><div id="scen" class="chart sm"></div></div>
+  <table><thead><tr><th>情境</th><th>EPS</th><th>現價 $178.25 對應本益比</th><th>38× 合理價</th><th style="text-align:left">假設</th></tr></thead><tbody>
+    <tr><td>Bear</td><td>$3.21</td><td>56×</td><td>$122</td><td style="text-align:left">換機潮在 2027 上半年出現空窗:營收成長由 FY2026 的約 +20% 退到 +6%(約 $8.67B),毛利率再降約 100bp 至 78%,營業費用率回到 50%(2025Q2 曾達 53.5%)、營益率約 28%。營業利益從約 $2.70B 降到約 $2.43B(-10%),對應 EPS 約 3.21,為年減年份;現價等於 55 倍。</td></tr>
+    <tr><td><b>Base</b>(賣方共識)</td><td><b>$3.56</b></td><td>50×</td><td>$135</td><td style="text-align:left">下一財年共識 EPS</td></tr>
+    <tr><td>Bull</td><td>$4.20</td><td>42×</td><td>$160</td><td style="text-align:left">後量子遷移與 SASE 讓設備換機延續:營收成長守在 +15~17%(約 $9.4~9.6B),毛利率在 79.5~80% 止跌,營業費用率續降到 45%、營益率 34.5~35%。營業利益約 $3.2B(+18~20%),對應 EPS 約 4.20,比 FY2027 共識 3.89 高 8%,現價回落到 42.4 倍。</td></tr>
+  </tbody></table>
+  <p class="mut" style="font-size:.85rem">合理本益比 38× 的理由:品質值得溢價(營益率 33%、ROIC 31%、FCF $3.4B),但再下一年共識成長只有 +9.2%、FCF 殖利率 2.6%,我們取 35~40 倍;賣方中值 145 ÷ FY2027 共識 3.89 ≈ 37.3 倍,剛好落在區間中央。38 倍對 3.89 約 $148(較現價低約 17%);若成長重新回到 15% 以上,這個區間本身就該上調。。賣方目標價 中值 $145(高 $240 / 低 $102)。</p>
+
+  <h2>財報 vs 共識(EPS)</h2>
+  <table><thead><tr><th>公布日</th><th>共識</th><th>實際</th><th>差距</th></tr></thead><tbody><tr><td>2026-10-28</td><td>0.86</td><td>0.91</td><td class='pos'>+5.8%</td></tr><tr><td>2026-07-29</td><td>0.746</td><td>0.9</td><td class='pos'>+20.6%</td></tr><tr><td>2026-05-06</td><td>0.619</td><td>0.82</td><td class='pos'>+32.5%</td></tr><tr><td>2026-02-05</td><td>0.743</td><td>0.81</td><td class='pos'>+9.0%</td></tr><tr><td>2025-11-05</td><td>0.631</td><td>0.74</td><td class='pos'>+17.3%</td></tr><tr><td>2025-08-06</td><td>0.59</td><td>0.64</td><td class='pos'>+8.5%</td></tr><tr><td>2025-05-07</td><td>0.531</td><td>0.58</td><td class='pos'>+9.2%</td></tr><tr><td>2025-02-06</td><td>0.6</td><td>0.74</td><td class='pos'>+23.3%</td></tr></tbody></table>
+
+  <h2>要盯什麼(可對帳)</h2>
+  <table><thead><tr><th>訊號</th><th>門檻</th><th style="text-align:left">意義</th></tr></thead><tbody><tr><td>2026Q4 營收 vs 共識 $2.20B(僅季增 +5.8%;去年同期季增 +11%)</td><td>≥$2.25B 偏多;≤$2.15B(YoY 約 +12.6%)偏空</td><td style='text-align:left'>門檻不高,照去年季節性會落在 $2.31B;真正有訊息量的是連季節性都達不到的情況</td></tr><tr><td>2026Q4 毛利率(2025Q4 為 79.6%,2026Q3 已降至 79.0%)</td><td>≥80.0% 推翻組合惡化;≤78.5% 確認硬體占比續升</td><td style='text-align:left'>這是整篇論點的指紋;毛利率方向比 EPS 更能分辨「週期」與「結構」</td></tr><tr><td>營業費用率(以毛利率減營益率推算;2026Q3 為 45.1%,2025Q4 為 46.8%)</td><td>≤45% 代表槓桿仍在;≥48% 代表槓桿倒轉</td><td style='text-align:left'>過去兩年 EPS 成長的真正引擎,一旦回吐,毛利率下滑會直接落到營益率上</td></tr><tr><td>FY2027 初次指引所隱含的 EPS(共識 3.88975)</td><td>中值 ≥3.95 偏多;≤3.70 偏空</td><td style='text-align:left'>共識只給 +9.2%;指引若更保守,支撐 50 倍的理由就少一塊</td></tr><tr><td>全年 FCF 對淨利的轉換率(近 4 季推算約 150%)與回購節奏(近 4 季 $1.0B)</td><td>轉換率 &gt;140% 偏多;&lt;110% 偏空;單季回購 &gt;$400M(高於近 4 季 $250M 的季均)視為管理層加碼</td><td style='text-align:left'>轉換率檢驗營收是遞延訂閱還是一次性認列;回購加速則顯示管理層對價格的看法</td></tr></tbody></table>
+  <div class="steel"><h3>可證偽的論點</h3><p>我們認為 FTNT 這兩年的 EPS 加速主要來自費用槓桿而非毛利率,而毛利率(81.5% → 79.0%)指向 FortiGate 設備占比上升的換機潮;若 2027-02-04 同時出現營收 ≥$2.25B、毛利率 ≥80%、FY2027 指引隱含 EPS ≥3.95,我們就算錯了。</p></div>
+
+  <div class="foot">資料來源:FMP(季報表、現金流、TTM 指標、共識目標價與評等、財報 vs 共識、年度 EPS 共識,2026-12-07);公司簡介 FMP profile;新聞 Google News(近 14 天):<a href='https://news.google.com/rss/articles/CBMivAFBVV95cUxOSm5teDBGQ005a05qdXpzdzBiRDRHM2l3RGFPa0pzUmZEcFBBNUFad0c3MURrS0NicV80aHBzVWphMkswMnctdnpWWGNYemVsaFdjSlRQc1U5WjZLMXhoYTh3NHdyeHBQX1g4QUpUZnIzeGNnUHlnWk9NaWt6RHNmM2t0T2dFNERONW9QU3ZIQ2pjdV9lWmpMRHNEX3VzUl9Udlo3dVNia0xPSVR2djh3VWhhVkhXd1FEakZodtIBwgFBVV95cUxPTG1YM0FoaEh2ZjVjZV9HYUVfY0J2V193bTJoZ3hFTEczQ3V2NzRXOTlsLWgxbTRBejV5cWJYMUxKVU5TaWNnTmlKeDA1aWtZRzRBbHIyc21ybWJ0NFBWNXhORDk3TEJQalRrQmoza3F6eGdoeUlXSWZYMi1HdnBTTDdvYkpOOUdEZklxRUhXRG9SbDVFdlg1VTBSQXpDVUhKc1p2VXdCX0EwTHhjN3NkQzRSRVlDTUltd1hucmNtWWRYQQ?oc=5'>Fortinet Stock What Changed After NSA Quantum Warning</a>(Simply Wall St 12-06) · <a href='https://news.google.com/rss/articles/CBMicEFVX3lxTE1sS0cyWWNJY0RlSjFUb3ZXSmN4UnZERmZPYjk1OW95MjJjYTZ5dUxId19BTE81SVBZRnJna2NuZjZMUjJRS2wwanZrOWpPVEI5UnNwdjdYc3Q5ckFqQTdWLUt6UHJzS2N3U0RrQ2xRMU8?oc=5'>FTNT Sep 2027 210.000 put (FTNT270917P00210000) Stock Histor</a>(Yahoo! Finance Canada 12-06) · <a href='https://news.google.com/rss/articles/CBMibkFVX3lxTE1qU2h4WnBzY3RPSkFfMzlVQk1kaUZMSXpuOXp0dFpXZkZOblRkNVlxNlRFVzkzc19OQzVZTkdhZnVIV2VXU3JSTG4xdzVUdWRfTkcwVVlGbmMzOWNYVnVKOUhjbXJBcWNrNVdHWVh3?oc=5'>FTNT Dec 2026 185.000 put (FTNT261204P00185000) Interactive </a>(Yahoo! Finance Canada 12-06) · <a href='https://news.google.com/rss/articles/CBMiS0FVX3lxTE5RQ1ZfMUJjZmhObXlkT29zblVxVWRXU1hLNFNZMjlLMlEzMEQ1VHFxQjM4eVlLTWR3TzNxamZlNnZ3SDVnZGxfbUY0QQ?oc=5'>Fortinet Inc (FTNT) Stock Price, Quote, News &amp; History</a>(Benzinga 12-05) · <a href='https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzJnWHdUcVJ3dUthYUFaMHczMERKaDlleloxd0RTREpYMVJvZG9XUm9hVFBDb3J3a3dnR0Mwd09xNWpvajlfTXNMWnAxeXhUR2RVMGlWdkx4OGNXUG9tY1Q4OWowVFRTWWkyY2paUXI5TjlqZ2ljZHV3V1BzZHFzUG1ibmdDZ1lSczVVVkRNSFVEZld2TWI3ZmZnNFN6cEdyYTd1YnZ3?oc=5'>Fortinet Stock: 9 Straight Green Days, Up 43%</a>(Trefis 12-05) · <a href='https://news.google.com/rss/articles/CBMiugFBVV95cUxPVEdudHpwT2dnN3lCeGtwMmNsVWlVZ3dVQmtRQzNPaWdmM2ZZMzAxdjVJaHVYTG1udHRZWHVjTzJvYWRTWnloMnd4aTIxdnBsUHI5bVFFY29SWlNWWHNXbTZ0c2xKMlY5RTJtRFJ3b25CVTFrMkJORC1WT2lFck1PLUxLTXhkaUxFMnFNRjNaejFucGtHSEtLT0JaOU5KT0lodmRaUUJWT29jazVjMzc4SU9ndUs4XzFSZUE?oc=5'>S&amp;P 500 Movers | Winners: FTNT, AKAM, ULTA | Losers: COHR, O</a>(Trefis 12-05)。
+    文字由 Blue Morpho 研究引擎(Claude)依上列資料撰寫,經第二輪對抗審稿(修正 10 處);情境與合理本益比為估計。非投資建議。</div>
+</div>
+<script>
+const V=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const MONO='"JetBrains Mono","SF Mono",monospace';
+const TIP={backgroundColor:V('--panel'),borderColor:V('--line'),textStyle:{color:V('--tx2'),fontFamily:MONO,fontSize:11}};
+function mk(id){const c=echarts.init(document.getElementById(id),null,{renderer:'canvas'});window.addEventListener('resize',()=>c.resize());return c;}
+mk('qchart').setOption({backgroundColor:'transparent',grid:{left:44,right:44,top:20,bottom:30},tooltip:Object.assign({trigger:'axis'},TIP),
+  xAxis:{type:'category',data:["2024Q4", "2025Q1", "2025Q2", "2025Q3", "2025Q4", "2026Q1", "2026Q2", "2026Q3"],axisLabel:{color:V('--mut'),fontFamily:MONO,fontSize:10},axisLine:{lineStyle:{color:V('--line')}}},
+  yAxis:[{type:'value',name:'$B',axisLabel:{color:V('--mut'),fontFamily:MONO,fontSize:9},splitLine:{lineStyle:{color:V('--panel')}}},
+         {type:'value',name:'GM%',min:30,max:70,axisLabel:{color:V('--mut'),fontFamily:MONO,fontSize:9,formatter:'{value}%'},splitLine:{show:false}}],
+  series:[{name:'營收 $B',type:'bar',data:[1.66, 1.54, 1.63, 1.72, 1.91, 1.85, 2.05, 2.08],itemStyle:{color:V('--cy'),borderRadius:[3,3,0,0]},barWidth:18},
+          {name:'毛利率',type:'line',yAxisIndex:1,data:[81.1, 81.0, 81.5, 81.5, 79.6, 80.3, 80.2, 79.0],itemStyle:{color:V('--gr')},lineStyle:{width:2},symbol:'circle'}]});
+mk('scen').setOption({backgroundColor:'transparent',grid:{left:44,right:14,top:16,bottom:28},tooltip:Object.assign({trigger:'axis',valueFormatter:v=>'$'+v},TIP),
+  xAxis:{type:'category',data:['Bear','Base','Bull'],axisLabel:{color:V('--tx2'),fontFamily:MONO,fontSize:11},axisLine:{lineStyle:{color:V('--line')}}},
+  yAxis:{type:'value',axisLabel:{color:V('--mut'),fontFamily:MONO,fontSize:9,formatter:'${value}'},splitLine:{lineStyle:{color:V('--panel')}}},
+  series:[{type:'bar',data:[{value:3.21,itemStyle:{color:V('--rd')}},{value:3.56,itemStyle:{color:V('--cy')}},{value:4.20,itemStyle:{color:V('--gr')}}],
+           barWidth:36,itemStyle:{borderRadius:[3,3,0,0]},label:{show:true,position:'top',color:V('--tx2'),fontFamily:MONO,fontSize:11,formatter:p=>'$'+p.value}}]});
+</script></body></html>

@@ -5,7 +5,7 @@
   "regime": "neutral",
   "theme": "Cybersecurity",
   "business": "雲原生端點防護(Falcon)龍頭;AI 驅動威脅偵測。",
-  "why": "WATCHLIST_CONVICTION",
+  "why": "THEME_TAILWIND",
   "rsi": null,
   "sma50": null,
   "sma200": null,
@@ -13,12 +13,12 @@
     {
       "key": "theme_tailwind",
       "label": "主題順風",
-      "score": 6.5
+      "score": 9.1
     },
     {
       "key": "technical_setup",
       "label": "技術形態",
-      "score": 8.7
+      "score": 7.5
     },
     {
       "key": "macro_context",
@@ -28,20 +28,28 @@
     {
       "key": "business_quality",
       "label": "基本面品質",
-      "score": 7.7
+      "score": 7.4
     },
     {
       "key": "news_catalyst",
       "label": "新聞催化",
-      "score": null
+      "score": 7.8
     },
     {
       "key": "risk_reward",
       "label": "風險回報",
-      "score": 5.0
+      "score": null
     }
   ],
   "tracking": [
+    {
+      "date": "2026-12-07",
+      "theme": "Cybersecurity",
+      "tier": "ready",
+      "entry": null,
+      "alpha_4w": null,
+      "vol": null
+    },
     {
       "date": "2026-10-26",
       "theme": "Cybersecurity",
@@ -295,7 +303,7 @@
     {
       "symbol": "FTNT",
       "name": "Fortinet",
-      "tier": "enter"
+      "tier": "ready"
     }
   ],
   "price": 682.8,
