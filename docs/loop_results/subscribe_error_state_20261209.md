@@ -2,7 +2,7 @@
 
 ## 結論
 
-首頁兩個訂閱框與個股頁側欄訂閱框，現在只有在伺服器回 2xx 且回應內容為 `ok: true` 時才顯示成功，其餘一律顯示「訂閱沒有完成，請稍後再試」。mock 測試全過；自動設計檢查被沙盒擋住，沒有跑成。
+首頁兩個訂閱框與個股頁側欄訂閱框，現在只有在伺服器回 2xx 且回應內容為 `ok: true` 時才顯示成功，其餘一律顯示「訂閱沒有完成，請稍後再試」。mock 測試全過；設計檢查仍有 200 多筆既有的對比度問題沒修（不在本次範圍），本次新增元素的 1 處已修。
 
 ## 分支與 commit
 
@@ -10,7 +10,8 @@
 - 分支：`loop-20261209/subscribe-error-state`（基底 `integrate-20261208`，fceb031）
 - Worktree：`Stock Rador Email/blue-morpho-wt-subscribe-error-state`（沿用 blue-morpho 既有 worktree 的命名位置，例如 `blue-morpho-wt-merge-20261208`；`Stock Rador Email-wt-<名稱>` 那個位置是 stock-radar repo 用的）
 - 程式 commit：`68c6f86` subscribe forms show failure unless response confirms success
-- 本報告另一個 commit（SHA 見 `git log`）
+- 對比度修正 commit：`738e15d` aside subscribe error box uses opaque card background for contrast
+- 報告 commit：`67b47a9` 與其後一個更新（SHA 見 `git log`）
 - stock-radar 沒有開分支：該 repo 沒有任何產生器或模板輸出訂閱表單（grep `handleSubscribe`、`/subscribe`、`subscribe-form`、`form-success` 皆無結果），訂閱表單全是 blue-morpho 的靜態頁。
 
 ## 找到的訂閱表單與處理程式
@@ -27,7 +28,7 @@
 
 - `subscribe-client.js`（新增）：共用的 `subscribeRequest(email, nickname)` 與失敗文案常數。成功條件：`res.ok` 且回應 JSON 的 `ok === true`。網路錯誤、非 2xx、回應不是 JSON、內容沒有 `ok: true`，都回傳失敗。
 - `index.html`：載入 `subscribe-client.js`；`handleSubscribe` 改用它；兩個 `.form-error` 的文案換掉。
-- `stock.html`：載入 `subscribe-client.js`；`handleSubAside` 改用它；表單下方新增一個 `.form-error`（沿用 `style.css` 既有樣式：淡紅底加細框，沒有左側色條）；失敗時按鈕恢復可再按。
+- `stock.html`：載入 `subscribe-client.js`；`handleSubAside` 改用它；表單下方新增一個 `.form-error`（沿用 `style.css` 既有樣式的細框與字色，底色改用不透明卡片底以確保對比，沒有左側色條）；失敗時按鈕恢復可再按。
 - `tests/subscribe_client_test.js`（新增）：測試腳本。
 - 沒動：`functions/subscribe.js`、`functions/api/*`、`style.css`、版面其他部分。
 
@@ -55,7 +56,10 @@
 
 ## 未完成／需要人工處理
 
-1. **設計檢查沒有跑成**。impeccable 檢查引擎放在 `~/.impeccable/bin/`，沙盒不允許讀取（Operation not permitted），依規則停在這一步，沒有繞過。人工比對的結果：這次只新增一個沿用既有 `.form-error` 樣式的訊息框，沒有新增顏色、沒有 border-left。請 Howard 在本機對 `index.html`、`stock.html` 跑一次設計檢查。先前報告記錄過這兩頁有既有的文字對比度問題，與這次無關。
+1. **設計檢查有跑，但沒有全部通過**。手動呼叫檢查引擎被沙盒擋住（`~/.impeccable/bin/` 不可讀），但收工時掛鉤自動跑了一次：19 個檔共 219 筆，全部是「文字對比度不足」，全部標示「來源不明」（可能早於本次工作）。其中 17 個檔這次完全沒碰（`weekly.html`、`stocks.html`、`unsubscribed.html`、`research/*.html`）；`index.html`、`stock.html` 的既有問題先前報告已記錄過。處理方式：
+   - **修了 1 處（本次新增的元素）**：個股頁側欄的失敗訊息框疊在青色淡底卡片上，深色主題下自算對比約 4.47，略低於 4.5。改成不透明卡片底色（commit `738e15d`），自算深色約 5.6、淺色約 6 以上。
+   - **其餘沒修、也沒加忽略規則**：都是既有的全站配色問題，修它們等於動版面其他部分，超出「只改訂閱相關」的範圍。修完後掛鉤對 `stock.html` 仍報 11 筆先前就有的（第 219、220、226 行等導覽列文字）。
+   - 所以「修到通過」這一條**沒有達成**，需要 Howard 決定是否另開任務處理全站對比度。
 2. **沒有在瀏覽器實際看過畫面**（沙盒無 headless Chrome）。合併前建議在預覽環境手動試一次成功與失敗（例如斷網送出）。
 3. **既有文案與實際流程不一致，這次沒改，請 Howard 決定**：
    - `index.html` 訂閱區的小字「加入後會收到確認信 · 雙重確認保護 · 免費」：後端目前沒有雙重確認。
@@ -69,6 +73,7 @@
 ## 退回方式
 
 ```
+git revert 738e15d
 git revert 68c6f86
 ```
 
