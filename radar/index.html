@@ -470,17 +470,17 @@
         <li><b>選股 = 執行版名單</b>:趨勢樣板 8 條、RS ≥ 90、距 52 週高 25% 內、營收或 EPS 任一成長達標、VCP 且現價在 pivot ±5% 內、價 ≥ $5 且 50 日均量 ≥ 20 萬。產業不挑。</li>
         <li><b>觀察票只給 10 個交易日</b>:過四關後 10 天內沒突破就過期;跌破最後一腿低點作廢。晚突破在回測裡是虧的。</li>
         <li><b>只在新鮮突破進場</b>:前一天收盤仍在 pivot 下、當天收盤站上 pivot × 1.005 且量 ≥ 50 日均量 × 1.5 → <b>隔日開盤買</b>。</li>
-        <li><b>大盤</b>:觸發日 SPY 20 日報酬 &lt; 0 → 不買(觀察池標「大盤擋」);SPY 高於 200 日線 &gt; 10% → 部位減半。</li>
+        <li><b>SEPA 引擎閘門</b>:觸發日 <span class="bm">SPY</span> 20 日報酬 &lt; 0 → 不買(觀察池標「SEPA 引擎閘門擋」);<span class="bm">SPY</span> 高於 200 日線 &gt; 10% → 部位減半。這是 SEPA 規則自己的進場條件,不是全站的大盤三態(Ridewell)。</li>
         <li><b>停損 −6%</b>,跳空開低用開盤價。<b>5 根內</b>收盤跌回 pivot 且量 ≥ 均量 → 隔日開盤出。<b>20 根</b>未曾到 +1R → 隔日開盤出。<b>60 根</b>到期收盤出。不追蹤、不保本、不賣半。</li>
         <li><b>配資:6 檔 × 16%,沒用到的錢全部放 SPY</b>。買股時從 SPY 撥,賣股後放回 SPY。不加碼。</li>
         <li><b>預期的長相</b>(2017–2026,含下市股):一年約 45 筆、勝率 19%、中位 −0.57R、最長連虧 27 筆、期望值 +0.16R;帳戶年化 16.8% / 最大回撤 −37.5%,SPY 15.2% / −34%。超額幾乎都來自 2023–2025,2017–2021 大多落後 SPY。</li>
       </ol>
       <div class="rl-f">這套規則是 864 條裡挑的,前後五年都為正的只有 14 條;超額報酬要當「有機會」而不是「保證」。回測與雷達用同一份 evaluate 與觀察票程式,差異只剩市值門檻。</div></div>
-      <div class="rl-p" data-p="cmp" hidden><div class="cmp-w"><table class="cmp"><thead><tr><th></th><th>SEPA 執行版<small>Minervini</small></th><th>CAN SLIM 版<small>O'Neil</small></th></tr></thead><tbody><tr class="cg"><th colspan="3">選股</th></tr><tr><th>市場</th><td data-h="SEPA">美股、台股</td><td data-h="CAN SLIM">只有美股</td></tr><tr><th>股價下限</th><td data-h="SEPA">$5</td><td data-h="CAN SLIM"><b>$15</b></td></tr><tr><th>趨勢樣板(均線 8 條)</th><td data-h="SEPA">要</td><td data-h="CAN SLIM">要(同一套)</td></tr><tr><th>強力拉升直通</th><td data-h="SEPA">開:8 週漲 ≥ 100% 可跳過部分均線條件</td><td data-h="CAN SLIM">關</td></tr><tr><th>RS(1–99)</th><td data-h="SEPA">第一關 ≥ 70、第三關 <b>≥ 90</b></td><td data-h="CAN SLIM">兩關都 ≥ 80</td></tr><tr><th>當季營收 / EPS 年增</th><td data-h="SEPA">營收 ≥ 20% <b>或</b> EPS ≥ 25%;轉虧為盈算過</td><td data-h="CAN SLIM">營收 ≥ 25% <b>且</b> EPS ≥ 25%;轉虧為盈不算</td></tr><tr><th>年度 EPS(A)</th><td data-h="SEPA">不看</td><td data-h="CAN SLIM">四季加總算一年:連 3 年成長、3 年複合成長 ≥ 25%</td></tr><tr><th>距 52 週高點</th><td data-h="SEPA">25% 內</td><td data-h="CAN SLIM"><b>15% 內</b></td></tr><tr><th>VCP、離 pivot</th><td data-h="SEPA">要 VCP;pivot ±5%</td><td data-h="CAN SLIM">同左</td></tr><tr><th>突破成交量</th><td data-h="SEPA">≥ 50 日均量 1.5×</td><td data-h="CAN SLIM">≥ 1.4×</td></tr><tr><th>法人持股(I)</th><td data-h="SEPA">不看</td><td data-h="CAN SLIM">SEC 13F:持股機構 ≥ 20 家、連 2 季增加(季末 + 45 天才算數)</td></tr><tr class="cg"><th colspan="3">大盤(M)</th></tr><tr><th>依據</th><td data-h="SEPA">SPY 20 日報酬、與 200 日線距離</td><td data-h="CAN SLIM">SPY 出貨日 + 跟進日</td></tr><tr><th>不進場</th><td data-h="SEPA">觸發日 SPY 20 日報酬 &lt; 0</td><td data-h="CAN SLIM">「修正」:25 天出貨日 ≥ 5 且跌破 50 日線,直到跟進日(或站回 50 日線且出貨日 ≤ 3)</td></tr><tr><th>部位減半</th><td data-h="SEPA">SPY 高於 200 日線 &gt; 10%</td><td data-h="CAN SLIM">不減半</td></tr><tr><th>今天</th><td data-h="SEPA"><span id="cmp-m-exec">—</span></td><td data-h="CAN SLIM"><span id="cmp-m-cs">—</span></td></tr><tr class="cg"><th colspan="3">進出場</th></tr><tr><th>觀察票 / 觸發 / 作廢</th><td data-h="SEPA">10 天內收盤站上 pivot 且放量 → 隔日開盤買;跌破最後一腿低點作廢</td><td data-h="CAN SLIM">同左</td></tr><tr><th>停損</th><td data-h="SEPA"><b>−6%</b></td><td data-h="CAN SLIM"><b>−8%</b>(書:7–8%)</td></tr><tr><th>其他出場</th><td data-h="SEPA">5 天內帶量收破 pivot;20 天未達 +1R;60 天到期</td><td data-h="CAN SLIM">同左</td></tr><tr><th>停利</th><td data-h="SEPA">不停利、不保本</td><td data-h="CAN SLIM">同左(書的 +20% 分批、8 週法則未做)</td></tr><tr class="cg"><th colspan="3">結果與證據</th></tr><tr><th>今天漏斗</th><td data-h="SEPA"><span id="cmp-f-exec">—</span></td><td data-h="CAN SLIM"><span id="cmp-f-cs">—</span></td></tr><tr><th>十年回測</th><td data-h="SEPA">有:全期 +0.16R,前五年約打平、後五年為正</td><td data-h="CAN SLIM"><b>還沒跑</b></td></tr><tr><th>定位</th><td data-h="SEPA">照規則機械執行</td><td data-h="CAN SLIM">另一角度的候選池;回測前不當執行依據</td></tr></tbody></table></div>
+      <div class="rl-p" data-p="cmp" hidden><div class="cmp-w"><table class="cmp"><thead><tr><th></th><th>SEPA 執行版<small>Minervini</small></th><th>CAN SLIM 版<small>O'Neil</small></th></tr></thead><tbody><tr class="cg"><th colspan="3">選股</th></tr><tr><th>市場</th><td data-h="SEPA">美股、台股</td><td data-h="CAN SLIM">只有美股</td></tr><tr><th>股價下限</th><td data-h="SEPA">$5</td><td data-h="CAN SLIM"><b>$15</b></td></tr><tr><th>趨勢樣板(均線 8 條)</th><td data-h="SEPA">要</td><td data-h="CAN SLIM">要(同一套)</td></tr><tr><th>強力拉升直通</th><td data-h="SEPA">開:8 週漲 ≥ 100% 可跳過部分均線條件</td><td data-h="CAN SLIM">關</td></tr><tr><th>RS(1–99)</th><td data-h="SEPA">第一關 ≥ 70、第三關 <b>≥ 90</b></td><td data-h="CAN SLIM">兩關都 ≥ 80</td></tr><tr><th>當季營收 / EPS 年增</th><td data-h="SEPA">營收 ≥ 20% <b>或</b> EPS ≥ 25%;轉虧為盈算過</td><td data-h="CAN SLIM">營收 ≥ 25% <b>且</b> EPS ≥ 25%;轉虧為盈不算</td></tr><tr><th>年度 EPS(A)</th><td data-h="SEPA">不看</td><td data-h="CAN SLIM">四季加總算一年:連 3 年成長、3 年複合成長 ≥ 25%</td></tr><tr><th>距 52 週高點</th><td data-h="SEPA">25% 內</td><td data-h="CAN SLIM"><b>15% 內</b></td></tr><tr><th>VCP、離 pivot</th><td data-h="SEPA">要 VCP;pivot ±5%</td><td data-h="CAN SLIM">同左</td></tr><tr><th>突破成交量</th><td data-h="SEPA">≥ 50 日均量 1.5×</td><td data-h="CAN SLIM">≥ 1.4×</td></tr><tr><th>法人持股(I)</th><td data-h="SEPA">不看</td><td data-h="CAN SLIM">SEC 13F:持股機構 ≥ 20 家、連 2 季增加(季末 + 45 天才算數)</td></tr><tr class="cg"><th colspan="3">大盤(M)</th></tr><tr><th>依據</th><td data-h="SEPA"><span class="bm">SPY</span> 20 日報酬、與 200 日線距離</td><td data-h="CAN SLIM">SPY 出貨日 + 跟進日</td></tr><tr><th>不進場</th><td data-h="SEPA">觸發日 <span class="bm">SPY</span> 20 日報酬 &lt; 0</td><td data-h="CAN SLIM">「修正」:25 天出貨日 ≥ 5 且跌破 50 日線,直到跟進日(或站回 50 日線且出貨日 ≤ 3)</td></tr><tr><th>部位減半</th><td data-h="SEPA"><span class="bm">SPY</span> 高於 200 日線 &gt; 10%</td><td data-h="CAN SLIM">不減半</td></tr><tr><th>今天</th><td data-h="SEPA"><span id="cmp-m-exec">—</span></td><td data-h="CAN SLIM"><span id="cmp-m-cs">—</span></td></tr><tr class="cg"><th colspan="3">進出場</th></tr><tr><th>觀察票 / 觸發 / 作廢</th><td data-h="SEPA">10 天內收盤站上 pivot 且放量 → 隔日開盤買;跌破最後一腿低點作廢</td><td data-h="CAN SLIM">同左</td></tr><tr><th>停損</th><td data-h="SEPA"><b>−6%</b></td><td data-h="CAN SLIM"><b>−8%</b>(書:7–8%)</td></tr><tr><th>其他出場</th><td data-h="SEPA">5 天內帶量收破 pivot;20 天未達 +1R;60 天到期</td><td data-h="CAN SLIM">同左</td></tr><tr><th>停利</th><td data-h="SEPA">不停利、不保本</td><td data-h="CAN SLIM">同左(書的 +20% 分批、8 週法則未做)</td></tr><tr class="cg"><th colspan="3">結果與證據</th></tr><tr><th>今天漏斗</th><td data-h="SEPA"><span id="cmp-f-exec">—</span></td><td data-h="CAN SLIM"><span id="cmp-f-cs">—</span></td></tr><tr><th>十年回測</th><td data-h="SEPA">有:全期 +0.16R,前五年約打平、後五年為正</td><td data-h="CAN SLIM"><b>還沒跑</b></td></tr><tr><th>定位</th><td data-h="SEPA">照規則機械執行</td><td data-h="CAN SLIM">另一角度的候選池;回測前不當執行依據</td></tr></tbody></table></div>
         <div class="rl-f">一句話:SEPA 挑「現在最強」(RS 90、距高可到 25%、基本面一項即可),名單多;CAN SLIM 挑「成長有連續紀錄、貼近新高」(當季與年度都 25%、距高 15%、大盤更保守),名單很少。兩邊重疊的就是兩種標準都過的股票。五層漏斗、觀察票與出場用同一套程式。</div></div>
       <div class="rl-p" data-p="vers" hidden><dl class="rl-v">
-        <dt>執行版(機械)</dt><dd>給「照規則做」的人。RS ≥ 90、營收或 EPS 任一成長、VCP 且現價貼著 pivot ±5%、價 ≥ $5、50 日均量 ≥ 20 萬;觀察票 10 天;觸發日大盤轉弱不買、過熱減半;6 檔 × 16%,閒錢放 SPY。十年時點回測 (含下市股、ADR)全期 +0.16R,6 檔閒錢放 SPY 年化 16.8%(SPY 15.2%);前五年打平、後五年為正。</dd>
-        <dt>觀察版(自己挑)</dt><dd>給「自己判斷」的人。RS ≥ 70、距高 25%,基本面、大盤狀態只標記不擋,名單寬很多。這套規則本身在十年回測是賠的(−0.04R),它不是策略,是候選池:產業是否同步、第幾個底、突破頭三天走勢,都要自己看。</dd>
+        <dt>執行版(機械)</dt><dd>給「照規則做」的人。RS ≥ 90、營收或 EPS 任一成長、VCP 且現價貼著 pivot ±5%、價 ≥ $5、50 日均量 ≥ 20 萬;觀察票 10 天;觸發日 SEPA 引擎閘門轉弱不買、過熱減半;6 檔 × 16%,閒錢放 SPY。十年時點回測 (含下市股、ADR)全期 +0.16R,6 檔閒錢放 SPY 年化 16.8%(SPY 15.2%);前五年打平、後五年為正。</dd>
+        <dt>觀察版(自己挑)</dt><dd>給「自己判斷」的人。RS ≥ 70、距高 25%,基本面、SEPA 引擎閘門只標記不擋,名單寬很多。這套規則本身在十年回測是賠的(−0.04R),它不是策略,是候選池:產業是否同步、第幾個底、突破頭三天走勢,都要自己看。</dd>
         <dt>CAN SLIM 版(笑傲股市)</dt><dd>O'Neil《How to Make Money in Stocks》七個字母套在同一支雷達上:C 當季營收與 EPS 都 ≥ 25%;A 年度 EPS(滾動四季)連 3 年成長且 3 年 CAGR ≥ 25%;N 距 52 週高 15% 內、離 pivot 5% 內;S 突破量 ≥ 50 日均量 1.4×;L RS ≥ 80、價 ≥ $15;M 大盤進入「修正」(25 天內出貨日 ≥ 5 且 SPY 跌破 50 日線,直到跟進日)不買;停損 −8%。I SEC 13F 持股機構連 2 季增加。僅美股,<b>尚未回測</b>,名單只當另一個角度的候選池。</dd>
         <dt>書的原值</dt><dd>想看 Minervini 書上逐字的門檻(基本面四條硬擋、RS 80、距高 15%、VCP 品質分 50),到參數面板按「回到書的原值」。十年回測 −0.16R,只作對照,不作策略。</dd>
       </dl><div class="rl-f">三組共用同一份掃描資料,切換只是換規則重算,不用重掃。完整原理與計算方式見 Playbook。</div></div></div>
@@ -671,8 +671,8 @@
   $('#reset-book').onclick = () => { P = clone(data.params_base || data.params); persist(); syncControls(); recompute(); };   // 設定檔 base = 書的原值
   // 版本切換鈕(header)
   const VSUB = {
-    exec: ['機械執行', '訊號少而精:RS 90、營收或 EPS 任一成長、現價貼著 pivot ±5%,觀察票只給 10 天,大盤轉弱不買、過熱減半。其餘資金放指數。十年回測(含下市股、ADR)全期為正的一組;前五年打平,後五年為正。'],
-    watch: ['自己挑', '寬名單、只標記不擋:RS 70、距高 25%、基本面與大盤狀態只做標記。這套規則本身在十年回測是賠的(−0.04R),它的用途是給人為判斷一個夠寬的候選池。'],
+    exec: ['機械執行', '訊號少而精:RS 90、營收或 EPS 任一成長、現價貼著 pivot ±5%,觀察票只給 10 天,SEPA 引擎閘門轉弱不買、過熱減半。其餘資金放指數。十年回測(含下市股、ADR)全期為正的一組;前五年打平,後五年為正。'],
+    watch: ['自己挑', '寬名單、只標記不擋:RS 70、距高 25%、基本面與 SEPA 引擎閘門只做標記。這套規則本身在十年回測是賠的(−0.04R),它的用途是給人為判斷一個夠寬的候選池。'],
     canslim: ['O\'Neil 笑傲股市', 'C 營收與 EPS 都 ≥ 25%、A 年度 EPS 連 3 年成長且 3 年 CAGR ≥ 25%、N 距 52 週高 15% 內、S 突破量 1.4×、L RS 80 且價 ≥ $15、M 大盤「修正」(出貨日 ≥ 5 且跌破 50 日線、還沒跟進日)不買;停損 −8%。僅美股。尚未回測,不是機械執行建議。']
   };
   const VLABEL = { exec: '執行版(機械)', watch: '觀察版(自己挑)', canslim: 'CAN\u00a0SLIM\u00a0版(笑傲股市)' };   // 不換行空白:VLABEL 會用第一個空白切短標籤
@@ -700,6 +700,18 @@
   { const u = $('#upd'); UPD_TXT = ''; if (u) { const ageTxt = ageH < 1 ? '剛剛' : ageH < 48 ? Math.round(ageH) + ' 小時前' : Math.round(ageH / 24) + ' 天前'; const stale = ageH > 30; UPD_TXT = `更新 <b>${data.date}</b>${data.session === 'open' ? ' <span class="warn">盤中</span>' : ' 收盤'} · 掃描 <span class="${stale ? 'stale' : ''}">${ageTxt}${stale ? '(資料可能沒更新)' : ''}</span>`; u.innerHTML = UPD_TXT; u.hidden = false; } }
   $('#meta').innerHTML = `<span>資料日 <b>${data.date}</b>${data.session === 'open' ? ` <span class="warn">盤中快照 · 今日量推估 ×${data.vol_scale}</span>` : ''} · 掃描 ${ageH < 1 ? '剛剛' : ageH < 48 ? Math.round(ageH) + ' 小時前' : Math.round(ageH / 24) + ' 天前'}</span> · <span>宇宙 <b>${data.universe_n.toLocaleString()}</b>${(data.symbols[0] || {}).usrc ? ` <span class="warn">(沿用 ${data.symbols[0].usrc.replace('cache:', '')} 快取)</span>` : ''} · K 線 ${data.bars_ok_n.toLocaleString()}${data.fund_missing_n ? ` · <span class="warn">無財報 ${data.fund_missing_n}</span>` : ''}</span>`;
 
+  const BM = MKT === 'tw' ? '0050' : 'SPY';   // SEPA 引擎閘門的基準(config_minervini.yaml benchmark);只影響文案
+  document.querySelectorAll('.bm').forEach(e => e.textContent = BM);
+  // 大盤三態一句話(g = /data/market_regime.json;讀不到、unknown、過期都顯示「未知」加原因,不猜)。符號 + 文字,不靠顏色
+  function regimeText(g, now = Date.now()) {
+    const SYM = { '偏多': ['▲', 'pos'], '觀望': ['◆', 'wn'], '偏空': ['▼', 'neg'] };
+    const age = g && g.as_of ? (now - Date.parse(g.as_of)) / 864e5 : NaN;
+    const why = !g ? '讀不到 market_regime.json' : !SYM[g.state] ? (g.reason || '狀態未知') : !(age <= (g.stale_after_days || 5) + 1) ? `資料過期(資料日 ${g.as_of})` : '';
+    if (why) return `<span class="warn">大盤三態 ？ 未知 — ${esc(why)}</span>`;
+    const leg = m => `${m} ${((g.legs || {})[m] || {}).holding ? '持有' : '空手'}`;
+    return `大盤三態 <span class="${SYM[g.state][1]}">${SYM[g.state][0]} ${g.state}</span>(Ridewell:${leg('QQQ')}、${leg('SPY')} · 資料日 ${esc(g.as_of)})`;
+  }
+
   // 資料品質:誠實攤開。degraded = yfinance 限流,名單不完整;任何落後的股票在列與個股頁都標 K 線日期
   (function () {
     const q = data.quality; const b = $('#qbanner'); if (!q) return;
@@ -708,11 +720,16 @@
     const why = (q.why || []).join('、');
     const qtxt = v === 'ok' ? '資料品質 OK' : v === 'warn' ? `資料品質 <span class="warn">${why || '部分落後'}</span>` : '<span class="warn">資料品質 DEGRADED</span>';
     const mk = data.market;
-    const mtxt = !mk ? '' : mk.state === 'weak' ? `<span class="warn">大盤 盤整轉弱(20 日 ${mk.r20 > 0 ? '+' : ''}${mk.r20}%)— 不進新倉</span>` : mk.state === 'hot' ? `<span class="warn">大盤 過熱(高於 200 日線 +${mk.above200}%)— 部位減半</span>` : `大盤 OK(20 日 ${mk.r20 > 0 ? '+' : ''}${mk.r20}% · 高於 200 日線 ${mk.above200 > 0 ? '+' : ''}${mk.above200}%)`;
+    const mtxt = !mk ? '' : mk.state === 'weak' ? `<span class="warn">SEPA 引擎閘門 盤整轉弱(${BM} 20 日 ${mk.r20 > 0 ? '+' : ''}${mk.r20}%)— 不進新倉</span>` : mk.state === 'hot' ? `<span class="warn">SEPA 引擎閘門 過熱(${BM} 高於 200 日線 +${mk.above200}%)— 部位減半</span>` : `SEPA 引擎閘門 OK(${BM} 20 日 ${mk.r20 > 0 ? '+' : ''}${mk.r20}% · 高於 200 日線 ${mk.above200 > 0 ? '+' : ''}${mk.above200}%)`;
     const RG = { uptrend: ['確認上漲', ''], pressure: ['漲勢受壓', 'warn'], correction: ['修正中 — CAN SLIM 版不進新倉', 'warn'] };
     const rtxt = mk && mk.regime && VERS.includes('canslim') ? `<span class="mreg"> · <span class="${RG[mk.regime][1]}" title="O'Neil 大盤狀態(SPY):25 天內出貨日(收跌 ≥ 0.2% 且量增)≥ 5 且跌破 50 日線 = 修正;修正後要等跟進日(第 4 天起漲 ≥ 1.25% 且量增)或站回 50 日線且出貨日 ≤ 3 才回到上漲">M ${RG[mk.regime][0]} · 出貨日 ${mk.dd}</span></span>` : '';   // 只在 CAN SLIM 版顯示(renderCs7 切換)
-    $('#meta').insertAdjacentHTML('beforeend', ' · ' + qtxt + (mtxt ? ' · ' + mtxt : '') + rtxt);
+    $('#meta').insertAdjacentHTML('beforeend', ' · ' + qtxt + (mtxt ? ' · ' + mtxt : '') + rtxt + (MKT === 'tw' ? '<span class="mrg"></span>' : ''));
     $('#fn-meta').innerHTML = $('#meta').innerHTML;
+    // 台股頁:大盤三態沿用全站那一份(/data/market_regime.json,Ridewell 的 QQQ、SPY 兩腿換算);台股腿固定 1 倍、不擇時,只加註
+    if (MKT === 'tw') fetch('/data/market_regime.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : Promise.reject(r.status)).catch(() => null).then(g => {
+      const html = ' · ' + regimeText(g) + ' · 台股腿為固定 1 倍抱 0050、不做擇時';
+      document.querySelectorAll('.mrg').forEach(e => e.innerHTML = html);
+    });
     if (v === 'degraded') { b.hidden = false; b.classList.add('bad'); b.innerHTML = `<b>DEGRADED</b> —— yfinance 限流,${q.universe - q.fresh} 檔沒有當日收盤,不進 L1、不排 RS;名單不完整`; }
   })();
 
@@ -951,7 +968,7 @@
   // ── Sidebar 第 3 頁:觀察池(過四關的票 + 突破追蹤 + 成功率)──────────
   function showTrack() { $('#pg-list').hidden = true; $('#pg-detail').hidden = true; $('#pg-track').hidden = false; if (chart) { chart.remove(); chart = null; } curSym = null; setWide(true); renderTrack(); }
   let tkSort = { k: 'date', d: -1 }, tkF = (new URLSearchParams(location.search).get('f') || 'all'), tkB = 'entry';   // 觀察池:排序 / 狀態篩選 / 報酬基準(過關日 or 突破日)
-  const ST = { wait: ['等待', ''], trig: ['觸發(等隔日開盤)', 'pos'], open: ['觸發', 'pos'], exit: ['已出場', ''], void: ['作廢', 'neg'], expired: ['過期', ''], blocked: ['大盤擋', 'neg'] };
+  const ST = { wait: ['等待', ''], trig: ['觸發(等隔日開盤)', 'pos'], open: ['觸發', 'pos'], exit: ['已出場', ''], void: ['作廢', 'neg'], expired: ['過期', ''], blocked: ['SEPA 引擎閘門擋', 'neg'] };
   const XR = { stop: '停損', pivot_fail: '突破失敗', no_progress: '時間停損', time: '到期', delist: '下市' };
   function renderTrack() {
     const pg = $('#pg-track'), all = (track && track.entries || []).filter(e => e.p === ver), sm = (track && track.summary || {})[ver];
