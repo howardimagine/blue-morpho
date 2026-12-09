@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script src="theme.js"></script>
+  <script src="subscribe-client.js"></script>
   <title>BLUE MORPHO · 美股前沿觀察</title>
   <meta name="description" content="中文美股產業研究週報 — 整理產業趨勢與公司基本面，不給買賣指令。繁體中文，每週更新。">
   <meta property="og:title" content="BLUE MORPHO · 美股前沿觀察">
@@ -432,7 +433,7 @@
       <button type="submit" class="subscribe-btn">訂閱</button>
     </form>
     <div class="form-success" id="hero-form-success">✓ 訂閱成功！請確認您的信箱。</div>
-    <div class="form-error" id="hero-form-error">送出失敗，請稍後再試。</div>
+    <div class="form-error" id="hero-form-error">訂閱沒有完成，請稍後再試</div>
   </div>
 </section>
 
@@ -498,7 +499,7 @@
         </form>
         <div class="form-note">加入後會收到確認信 · 雙重確認保護 · 免費</div>
         <div class="form-success" id="main-form-success">✓ 訂閱成功！請確認您的信箱。</div>
-        <div class="form-error" id="main-form-error">送出失敗，請稍後再試。</div>
+        <div class="form-error" id="main-form-error">訂閱沒有完成，請稍後再試</div>
       </div>
     </div>
   </div>
@@ -753,28 +754,15 @@ async function handleSubscribe(e, formId) {
   btn.textContent = '送出中...';
   if (errorEl) errorEl.style.display = 'none';
 
-  let ok = false;
-  try {
-    const res = await fetch('/subscribe', {
-      method:  'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body:    JSON.stringify({ email, nickname })
-    });
-    ok = res.ok;
-    if (!ok && res.status !== 422) throw new Error('server');
-  } catch {
-    // Dev / static fallback — treat as success for UI preview
-    ok = true;
-  } finally {
-    btn.disabled    = false;
-    btn.textContent = origText;
-  }
+  const ok = await subscribeRequest(email, nickname);
+  btn.disabled    = false;
+  btn.textContent = origText;
 
   if (ok) {
     form.reset();
     openSuccessModal(nickname || '朋友');
   } else {
-    if (errorEl) { errorEl.style.display = 'block'; errorEl.textContent = '送出失敗，請稍後再試。'; }
+    if (errorEl) { errorEl.style.display = 'block'; errorEl.textContent = SUBSCRIBE_FAIL_MSG; }
   }
 }
 
