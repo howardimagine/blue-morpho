@@ -1,0 +1,39 @@
+{
+  "_doc": "規則驗證狀態。來源：docs/proposals/rule_validation_status_draft_2026-12.md，套用 Howard 2026-12-09 決定（B11）。只放狀態與白話理由，不放績效數字。blue-morpho/rule_validation.json 是這份的副本，改這裡要一起改。",
+  "as_of": "2026-12-09",
+  "decided_by": "Howard（B11，2026-12-09）",
+  "statuses": {
+    "validated": {"symbol": "✅", "label": "已驗證"},
+    "partial": {"symbol": "◐", "label": "部分驗證"},
+    "disabled": {"symbol": "⊘", "label": "停用"},
+    "unvalidated": {"symbol": "✗", "label": "未驗證"},
+    "not_applicable": {"symbol": "–", "label": "不適用驗證"}
+  },
+  "public_note": "此規則尚未完成獨立驗證",
+  "rules": [
+    {"id": "ridewell", "name": "Ridewell 油門", "group": "Ridewell", "status": "validated", "public": true, "note": "做過多種樣本外檢驗"},
+    {"id": "navellier_grade", "name": "評級機 A–F", "group": "其他", "status": "validated", "public": false, "note": "門檻先寫死，前後兩段回測方向一致"},
+    {"id": "sepa_exec", "name": "SEPA 執行版", "group": "SEPA", "status": "partial", "public": false, "note": "有回測，但前後兩段沒有都過關"},
+    {"id": "sepa_exec_mkt", "name": "執行版大盤門檻", "group": "SEPA", "status": "partial", "public": false, "note": "跟著 SEPA 執行版一起看，尚未單獨過關"},
+    {"id": "sepa_two_halves", "name": "「兩段皆正」候選規則", "group": "SEPA", "status": "partial", "public": false, "note": "從大量組合中挑出，還沒有真正的樣本外檢驗"},
+    {"id": "sepa_watch", "name": "SEPA 觀察版", "group": "SEPA", "status": "disabled", "public": false, "note": "當策略已判定無效，只當候選池"},
+    {"id": "sepa_book", "name": "SEPA 書上原值", "group": "SEPA", "status": "disabled", "public": false, "note": "回測已判定無效，只留作參考"},
+    {"id": "sepa_k3_legacy", "name": "舊 K3", "group": "SEPA", "status": "disabled", "public": false, "note": "已退役，被現行規則取代"},
+    {"id": "sepa_tw_exec", "name": "台股執行版", "group": "SEPA", "status": "partial", "public": false, "note": "期間短，而且不含下市股"},
+    {"id": "sepa_cake", "name": "cake 層內 SEPA", "group": "SEPA", "status": "partial", "public": true, "note": "有回測但未過門檻，頁面已標觀察模式"},
+    {"id": "sepa_weekly_3state", "name": "週報 SEPA 三態分級", "group": "SEPA", "status": "unvalidated", "public": true, "public_badge": "unvalidated", "note": "沒有回測"},
+    {"id": "cake_layer_tailwind", "name": "供應鏈層評分／順風", "group": "其他", "status": "disabled", "public": true, "note": "核心假設沒過門檻，Howard 決定停用"},
+    {"id": "canslim", "name": "CAN SLIM", "group": "CAN SLIM", "status": "unvalidated", "public": false, "note": "沒有回測"},
+    {"id": "canslim_m", "name": "CAN SLIM 的 M", "group": "CAN SLIM", "status": "unvalidated", "public": false, "note": "沒有回測"},
+    {"id": "six_factor", "name": "週報六因子引擎", "group": "其他", "status": "disabled", "public": true, "public_badge": "unvalidated", "note": "實發結果已判定無效"},
+    {"id": "weekly_tailwind_gate", "name": "週報順風閘", "group": "其他", "status": "unvalidated", "public": true, "public_badge": "unvalidated", "note": "沒有回測"},
+    {"id": "pool_quality", "name": "選股池品質底分", "group": "其他", "status": "unvalidated", "public": true, "public_badge": "unvalidated", "note": "只有規格"},
+    {"id": "macro_regime", "name": "總經 regime", "group": "其他", "status": "unvalidated", "public": true, "public_badge": "unvalidated", "note": "沒有回測"},
+    {"id": "macro_cash_table", "name": "總經表 → 現金／債券建議", "group": "其他", "status": "not_applicable", "public": true, "public_badge": "unvalidated", "note": "個人配置框架，不是回測過的市場訊號"},
+    {"id": "minervini_leader", "name": "領頭股週期時鐘", "group": "SEPA", "status": "unvalidated", "public": false, "note": "只有規格，尚未上線"},
+    {"id": "fisher", "name": "Fisher 規則", "group": "其他", "status": "unvalidated", "public": false, "note": "只有規格，尚未上線"}
+  ],
+  "extras": [
+    {"id": "entry_engine", "name": "Entry Engine 進場引擎", "group": "Entry Engine", "status": "unvalidated", "public": false, "note": "不在原規則清單內，依草案建議列入；尚未查到回測"}
+  ]
+}
