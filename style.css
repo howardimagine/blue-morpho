@@ -19,7 +19,7 @@
   /* Text */
   --text-primary:   #E0F7FA;
   --text-secondary: #94A3B8;
-  --text-dim:       #4A5568;
+  --text-dim:       #747F92;
 
   /* Brand */
   --accent:    #00F3FF;
@@ -986,15 +986,15 @@ img { max-width: 100%; display: block; }
 :root:not([data-theme="dark"]) {
   --bg: #FFFFFF; --bg-card: #F6F8FB; --bg-hover: #EDF1F6;
   --border: #DCE3EC; --border-accent: #0891B233;
-  --text-primary: #0B1220; --text-secondary: #46566A; --text-dim: #8391A3;
-  --accent: #0891B2; --accent-dim: #0891B214;
-  --positive: #EA580C; --warning: #F59E0B; --negative: #1D4ED8;   /* 白底只用藍+橙延伸:正向橙、警示琥珀、負向藍(Howard 2026-09-09) */
+  --text-primary: #0B1220; --text-secondary: #46566A; --text-dim: #5F6C7E;
+  --accent: #0E7490; --accent-dim: #0891B214;
+  --positive: #BD3F0B; --warning: #96600A; --negative: #1D4ED8;   /* 白底只用藍+橙延伸:正向橙、警示琥珀、負向藍(Howard 2026-09-09) */
   --positive-dim: #EA580C14; --warning-dim: #F59E0B14; --negative-dim: #1D4ED814;
-  --up: #16A34A; --down: #DC2626;                                   /* 漲跌色:不管主題,美股綠漲紅跌;台股(html[data-mkt=tw])紅漲綠跌 */
+  --up: #147A3A; --down: #D02020;                                 /* 漲跌色:不管主題,美股綠漲紅跌;台股(html[data-mkt=tw])紅漲綠跌 */
   --on-accent: #FFFFFF;
 }
 :root[data-theme="dark"] { --on-accent: #02020A; --up: #00FF9D; --down: #FF3B6B; }
-:root[data-mkt="tw"] { --up: #DC2626; --down: #16A34A; } :root[data-mkt="tw"][data-theme="dark"] { --up: #FF3B6B; --down: #00FF9D; }
+:root[data-mkt="tw"] { --up: #D02020; --down: #147A3A; } :root[data-mkt="tw"][data-theme="dark"] { --up: #FF3B6B; --down: #00FF9D; }
 .up { color: var(--up) !important; } .dn { color: var(--down) !important; }
 :root:not([data-theme="dark"]) .hero { background: var(--bg); }
 :root:not([data-theme="dark"]) .hero::before {
