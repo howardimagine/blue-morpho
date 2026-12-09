@@ -9,7 +9,7 @@
     + ['positive', 'warning', 'negative'].map(function (t) {
       return '.rv-' + t + '{background:var(--' + t + '-dim);border-color:color-mix(in srgb,var(--' + t + ') 45%,transparent)}';
     }).join('')
-    + '.rv-t{margin:0 0 8px;font-family:var(--font-mono);font-size:.7rem;letter-spacing:.14em;color:var(--text-dim)}'
+    + '.rv-t{margin:0 0 8px;font-family:var(--font-mono);font-size:.7rem;letter-spacing:.14em;color:var(--text-secondary)}'
     + '.rv-r{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;padding:8px 0;border-top:1px solid var(--border)}'
     + '.rv-n{color:var(--text-primary);min-width:11em}';
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
