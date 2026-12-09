@@ -339,7 +339,7 @@
             </div>
 
             <div class="mono-xs text-dim" style="margin-top: var(--space-4); letter-spacing:0.05em;">
-              * 技術數據每週五收盤後更新 · 即時圖表請見下方外連
+              * 技術數據隨每週一發刊更新 · 即時圖表請見下方外連
             </div>
           </div>
         </section>
@@ -375,7 +375,7 @@
           <!-- Subscribe CTA ── -->
           <div class="card" style="border-color:var(--accent); background: var(--accent-dim);">
             <div class="mono-xs text-accent mb-4" style="letter-spacing:0.12em;">▎ 訂閱週報</div>
-            <p class="text-secondary text-xs mb-4" style="line-height:1.6;"><span style="color:var(--accent);font-weight:700;">每週一、四</span> 寄信 · 介紹<span style="color:var(--accent);">精選產業與個股</span><br><span style="color:var(--text-secondary);">WEEKLY · MON / WED / FRI — curated industries &amp; names</span></p>
+            <p class="text-secondary text-xs mb-4" style="line-height:1.6;"><span style="color:var(--accent);font-weight:700;">每週一</span> 發刊 · 介紹<span style="color:var(--accent);">精選產業與個股</span><br><span style="color:var(--text-secondary);">WEEKLY · EVERY MONDAY — curated industries &amp; names</span></p>
             <form onsubmit="handleSubAside(event)" style="display:flex;flex-direction:column;gap:var(--space-2);">
               <input type="email" name="email"    class="subscribe-input" placeholder="your@email.com" required style="font-size:0.75rem;">
               <input type="text"  name="nickname" class="subscribe-input" placeholder="你的暱稱（選填）" maxlength="30" style="font-size:0.75rem;">
@@ -461,7 +461,7 @@ const fmt = (n,d=2) => (n==null||isNaN(n)) ? '—' : Number(n).toLocaleString('e
   // 價格:只有本期精選才有(report_cards),否則整塊隱藏(不放假資料)
   if (pick && pick.price != null){
     $('hdr-price').textContent = '$' + fmt(pick.price);
-    $('hdr-date').textContent = (rptDate || '') + ' 收盤';
+    $('hdr-date').textContent = (rptDate || '') + ' 發刊時報價';
     hide($('hdr-change'));
   } else {
     hide(document.querySelector('.stock-price-block'));
