@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script src="theme.js"></script>
+  <script src="subscribe-client.js"></script>
   <title>NVDA · 輝達 — Blue Morpho 個股分析</title>
   <meta name="description" content="Blue Morpho 引擎觀點：NVDA 輝達。AI Compute / Data Center 主題，追蹤記錄、五因子評分、技術快照。">
   <meta property="og:title" content="NVDA · 輝達 — Blue Morpho 個股分析">
@@ -380,6 +381,7 @@
               <input type="text"  name="nickname" class="subscribe-input" placeholder="你的暱稱（選填）" maxlength="30" style="font-size:0.75rem;">
               <button type="submit" class="subscribe-btn" style="font-size:0.65rem;">立即訂閱</button>
             </form>
+            <div class="form-error" id="aside-form-error" role="alert" style="background:var(--bg-card);">訂閱沒有完成，請稍後再試</div>
           </div>
 
         </div>
@@ -555,9 +557,13 @@ async function handleSubAside(e){
   const email = form.querySelector('input[name="email"]').value.trim();
   const nickname = form.querySelector('input[name="nickname"]').value.trim();
   const btn = form.querySelector('button[type="submit"]');
+  const origText = btn.textContent;
+  const errorEl = document.getElementById('aside-form-error');
   btn.disabled = true; btn.textContent = '送出中...';
-  try { await fetch('/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,nickname})}); } catch {}
-  btn.textContent = '✓ 已加入名單'; form.reset();
+  errorEl.style.display = 'none';
+  const ok = await subscribeRequest(email, nickname);
+  if (ok) { btn.textContent = '✓ 已加入名單'; form.reset(); }
+  else { btn.disabled = false; btn.textContent = origText; errorEl.textContent = SUBSCRIBE_FAIL_MSG; errorEl.style.display = 'block'; }
 }
 </script>
 
