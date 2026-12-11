@@ -681,13 +681,18 @@ function rsiDisplay(v) {
   })();
 
   // ── Themes — hide section if empty ────────────────────
+  // 以 themes_detail 為準(與主題分過期判定同源);d.themes 空 = 本期無主題(日期對不上),照舊整段隱藏。
+  // 舊資料沒有 themes_detail 時退回 d.themes。分數過期的主題照列,但標「過期」與分數日期。
   const themes = d.themes || [];
+  const themesDetail = (themes.length && (d.themes_detail || []).length)
+    ? d.themes_detail : themes.map(t => ({ theme: t }));
   const themesSection = document.getElementById('themes-section');
   if (themes.length === 0) {
     if (themesSection) themesSection.style.display = 'none';
   } else {
-    document.getElementById('themes-wrap').innerHTML =
-      themes.map(t => `<span class="theme-tag">${t}</span>`).join('');
+    document.getElementById('themes-wrap').innerHTML = themesDetail
+      .map(t => `<span class="theme-tag">${t.theme}${t.stale ? ` · 過期${t.as_of ? ' ' + t.as_of : ''}` : ''}</span>`)
+      .join('');
   }
 
   // ── 大鯨魚動向 · Smart Money(13F)— 有資料才顯示 ─────────
