@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="../theme.js"></script>
+<title>GILD:共識給 Q4 的 1.14,隱含非 GAAP 淨利率只剩約 17% — Blue Morpho 財報深研</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+  :root{ --bg:#02020a; --panel:#0b0b1a; --panel2:#0a0e17; --line:#1a2238;
+    --cy:#00f3ff; --gr:#00ff9d; --rd:#ff5d5d; --am:#ffd000; --pp:#7a5cff;
+    --tx:#e0f7fa; --tx2:#cfe3ee; --mut:#8895a8;
+    --mono:"JetBrains Mono","SF Mono","Menlo","Consolas",monospace;
+    --sans:-apple-system,"PingFang TC","Noto Sans TC",sans-serif; }
+  *{box-sizing:border-box}
+  html,body{margin:0;overflow-x:hidden;max-width:100%}
+  body{background:var(--bg);color:var(--tx2);font-family:var(--sans);line-height:1.8;
+    background-image:radial-gradient(1200px 600px at 70% -10%,rgba(0,243,255,.06),transparent 60%);}
+  .wrap{max-width:860px;margin:0 auto;padding:32px 20px 80px}
+  .kick{font-family:var(--mono);font-size:12px;letter-spacing:.22em;color:var(--cy);text-transform:uppercase}
+  h1{font-family:var(--mono);font-size:clamp(1.5rem,4.5vw,2.2rem);line-height:1.25;color:var(--tx);
+    font-weight:700;margin:6px 0 14px;letter-spacing:.01em}
+  h2{font-family:var(--mono);font-size:1.2rem;color:var(--cy);margin:36px 0 10px;letter-spacing:.04em}
+  h2::before{content:"▎ ";color:var(--cy)}
+  h3{font-size:1rem;color:var(--tx);margin:20px 0 6px}
+  p{margin:10px 0}
+  b,strong{color:var(--tx)}
+  a{color:var(--cy);text-decoration:none;border-bottom:1px solid rgba(0,243,255,.3)}
+  .tldr{background:linear-gradient(180deg,rgba(0,243,255,.06),transparent);border:1px solid var(--line);
+    border-radius:8px;padding:16px 18px;margin:14px 0;font-size:.95rem}
+  .warn{background:rgba(255,208,0,.05);border:1px solid rgba(255,208,0,.3);
+    border-radius:8px;padding:14px 16px;margin:14px 0;font-size:.9rem;color:var(--am)}
+  .steel{background:rgba(122,92,255,.06);border:1px solid rgba(122,92,255,.4);
+    border-radius:8px;padding:16px 18px;margin:16px 0}
+  .steel h3{color:var(--pp);margin-top:0}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+  .cardhd{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--cy);margin-bottom:6px;text-transform:uppercase}
+  .chart{width:100%;height:420px}
+  .chart.sm{height:340px}
+  .leg{display:flex;gap:16px;justify-content:center;margin-top:8px;font-size:11px;font-family:var(--mono)}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.86rem}
+  th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right}
+  th:first-child,td:first-child{text-align:left}
+  thead th{color:var(--cy);font-family:var(--mono);font-size:11px;letter-spacing:.06em;
+    text-transform:uppercase;border-bottom:1px solid var(--cy)}
+  tbody tr:hover{background:rgba(0,243,255,.03)}
+  .pos{color:var(--gr)} .neg{color:var(--rd)} .mut{color:var(--mut)}
+  .pill{display:inline-block;font-family:var(--mono);font-size:11px;padding:2px 8px;border-radius:4px;
+    border:1px solid var(--line);color:var(--mut)}
+  hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+  .foot{color:var(--mut);font-size:.78rem;margin-top:30px;line-height:1.7}
+  ul{padding-left:20px} li{margin:6px 0}
+  .topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;
+    font-family:var(--mono);font-size:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .topbar a{border:0}
+  .topbar .brand{color:var(--cy);letter-spacing:.2em;font-weight:700}
+  .topbar .nav a{color:var(--mut);margin-left:16px}
+  .topbar .nav a:hover{color:var(--cy)}
+
+  :root:not([data-theme="dark"]){ --bg:#ffffff; --panel:#f6f8fb; --panel2:#edf1f6; --line:#dce3ec;
+    --cy:#0891b2; --gr:#ea580c; --rd:#1d4ed8; --am:#f59e0b; --pp:#0ea5e9; --tx:#0b1220; --tx2:#334155; --mut:#64748b; }
+  .theme-btn{font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;color:var(--mut);background:transparent;border:1px solid var(--line);border-radius:4px;padding:4px 8px;cursor:pointer;margin-left:10px}
+</style>
+</head><body><div class="wrap">
+  <div class="topbar"><a href="/" class="brand">◆ BLUE MORPHO</a>
+    <div class="nav"><a href="/industries.html">產業</a><a href="/stocks.html">個股</a><a href="/weekly.html">週報</a></div></div>
+  <div class="kick">Blue Morpho · 財報深研 · GILD · 資料截至 2026-12-14</div>
+  <h1>GILD:共識給 Q4 的 1.14,隱含非 GAAP 淨利率只剩約 17%</h1>
+  <div class="tldr"><b>一句話論點</b>:共識給 Q4 的營收年增約 5%、EPS 卻只有 1.14,換算隱含非 GAAP 淨利率約 17%,低於去年同期的約 29%、也遠低於前兩季的 36–38%。我們認為 2027-02-09 該盯的是毛利率能否守住 80%、營益率能否回到 30% 以上,而不是 EPS 又超標幾個百分點——後者過去八次都發生,資訊量已經很低。<br><br><span class="pill">切角</span> 市場現在用 TTM EPS -3.16、本益比 -53.6 在描述 GILD,等於宣告這家公司「暫時不能用盈餘定價」。我們認為這個失真來自口徑,不是生意:同期間毛利率 79–81%、TTM 營益率 34.5%、ROIC 26%、自由現金流 13.8B,營業層面沒有惡化的跡象。更可以對帳的是共識自己——2027-02-09 的 Q4 共識是營收 8.34B(年增約 5%)配 EPS 1.14。用市值÷股價反推的約 12.4 億股換算,這隱含非 GAAP 淨利率只有約 17%,而 2026Q1 是 36%、2026Q3 是 38%、去年同期的 2025Q4 是 29%。所以共識賭的不是營收,是「再來一筆大額費用」。這個假設可能對,但它是一個當天就能用毛利率與營益率驗算的假設,而不是模糊的多空情緒。</div>
+  <div class="warn"><b>時效</b>:這是 2026-12-14 的快照,下次財報 2027-02-09(共識 EPS 1.14)。情境 EPS 為本文估算(base = 賣方下一財年共識),假設列於表內;不是公司或賣方數字。</div>
+
+  <h2>公司在做什麼</h2>
+  <p>吉立亞是全球型生技製藥公司,主力是 HIV 口服療法(Biktarvy、Descovy、Genvoya、Truvada 等),加上肝病用藥(Epclusa、Harvoni、Vemlidy)、新冠注射劑 Veklury,以及細胞治療與腫瘤產品線(Yescarta、Tecartus、Trodelvy)。客戶是美國、歐洲與其他國際市場的醫院、藥局與付款方。賺錢方式是專利藥的高毛利:近八季毛利率落在 76.9–81.1%,靠少數大藥撐起每季約 67–83 億美元營收與龐大現金流(近四季自由現金流 13.8B)。</p>
+  <div class="card"><div class="cardhd">近 8 季 · 營收 $B 與毛利率</div><div id="qchart" class="chart sm"></div></div>
+  <table><thead><tr><th>季</th><th>營收</th><th>毛利率</th><th>營益率</th><th>稀釋 EPS</th><th>營收 YoY</th></tr></thead><tbody><tr><td>2024Q4<span class='mut'> 2024-12</span></td><td>$7.57B</td><td>79.1%</td><td>32.4%</td><td>1.42</td><td class='neg'>—</td></tr><tr><td>2025Q1<span class='mut'> 2025-03</span></td><td>$6.67B</td><td>76.9%</td><td>33.6%</td><td>1.04</td><td class='neg'>—</td></tr><tr><td>2025Q2<span class='mut'> 2025-06</span></td><td>$7.08B</td><td>78.8%</td><td>34.9%</td><td>1.56</td><td class='neg'>—</td></tr><tr><td>2025Q3<span class='mut'> 2025-09</span></td><td>$7.77B</td><td>79.8%</td><td>42.8%</td><td>2.43</td><td class='neg'>—</td></tr><tr><td>2025Q4<span class='mut'> 2025-12</span></td><td>$7.92B</td><td>79.5%</td><td>25.0%</td><td>1.74</td><td class='pos'>+5%</td></tr><tr><td>2026Q1<span class='mut'> 2026-03</span></td><td>$6.96B</td><td>79.2%</td><td>38.7%</td><td>1.61</td><td class='pos'>+4%</td></tr><tr><td>2026Q2<span class='mut'> 2026-06</span></td><td>$7.80B</td><td>79.8%</td><td>32.5%</td><td>-8.45</td><td class='pos'>+10%</td></tr><tr><td>2026Q3<span class='mut'> 2026-09</span></td><td>$8.30B</td><td>81.1%</td><td>41.9%</td><td>1.94</td><td class='pos'>+7%</td></tr></tbody></table>
+  <p class="mut" style="font-size:.85rem">TTM:EPS -3.16 · 本益比 -53.6× · EV/Sales 7.3× · FCF 殖利率 6.7% · ROIC 26% · 近 4 季 FCF $13.8B、回購 $1.4B、股利 $4.1B</p>
+
+  <h2>先把兩套帳對齊,問題才會變窄</h2><p>第一步是弄清楚我們在看哪一套帳,否則後面全是白算。季表上的稀釋 EPS 是 GAAP:2026 年 Q1 1.61、Q2 -8.45、Q3 1.94,三季加總 -4.90。但「財報 vs 共識」那張表的實際值是 2.03、-6.75、2.55,三季加總 -2.17。兩者的差距在正常季度約 0.4–0.6 美元(2025Q4 只差 0.12),2026Q2 則差到 1.70。把 Q4 共識 1.14 加進非 GAAP 那條線,得到 -1.03,和資料裡「下一財年共識 EPS -0.98659」差 0.04。結論句:年度共識走的是非 GAAP 口徑,而 FY2026 只剩 Q4 一個未知數。</p><p>第二步是把共識的 1.14 翻譯成margin語言。市值 206B ÷ 股價 166.23 反推約 12.4 億股(這是推估,不是揭露值)。1.14 × 12.4 億 ≈ 14 億美元,除以共識營收 8.34B,隱含非 GAAP 淨利率約 17%。同樣算法套到已公布的季度:2026Q3 約 38%、2026Q1 約 36%、2025Q4 約 29%。結論句:共識不是在下修生意,是在內建一筆讓淨利率腰斬的費用。</p><p>這也是為什麼我們不花時間猜 EPS 會不會超標。過去八次公布,實際值都優於共識(2026-08-04 顯示 -6.9% 是因為共識是負數 -7.25、實際 -6.75,屬於虧損縮小),其中 2025-10-30 與 2026-10-29 兩次 Q3 都超過 16%。市場早就把小幅超標當預設值。結論句:真正有資訊量的不是 EPS 本身,而是毛利率與營益率落在哪裡。</p><h2>錢從哪裡來:毛利率走到八季最高,資本配置卻偏向外部</h2><p>拆季表會看到一條安靜但一致的線:毛利率從 2025Q1 的 76.9% 低點,一路 78.8% → 79.8% → 79.5% → 79.2% → 79.8% → 81.1%,最新一季是八季最高,同一季營收 8.30B 也是八季最高、年增 7%。而把 EPS 打到 -8.45 的 2026Q2,當季營益率仍有 32.5%、營收年增 10%。用約 12.4 億股換算,-8.45 相當於約 10.5B 的稅後衝擊,但它沒有出現在營益率上。結論句:按資料呈現的口徑,難看的部分集中在營業利益以下,不在營業層面。</p><p>現金流這邊更直接。近四季自由現金流 13.8B,FCF 殖利率 6.7%;同期股利 4.1B(以市值算約 2.0%)、回購僅 1.4B,兩者合計 5.5B,約占自由現金流四成。資料沒有拆剩下那約 8B 的去向(可能是併購、還債或現金累積),我們不替它編故事。但回購只有股利三分之一這件事本身就是一個傾向:股東報酬以股利為主,現金留在公司手上。12-12 的 anito-cel 骨髓瘤試驗 96% 反應率,以及既有的 Yescarta / Tecartus / Trodelvy 線,是這家公司在往哪個方向花力氣的旁證——但新聞只給了試驗數據,沒有給金額或時程,我們不把它當估值輸入。結論句:現金流的穩健與損益表的波動並存,這正是用 EPS 定價會失真的原因。</p><p>TTM 本益比 -53.6 是一個數學上成立、經濟上沒有意義的數字,很多量化篩選會直接把 GILD 濾掉。這個失真要等到 2027Q2 財報(約 2027 年 8 月)公布、2026Q2 滾出 TTM 之後才會自動消失。結論句:在那之前,市場比較可能用自由現金流與營益率替它定價,而這段期間正是我們認為錯價比較容易發生的窗口。</p><h2>情境與估值:主要的自由變數是 Q4 的費用</h2><p>我們以程式給的下一財年共識 EPS -0.98659 為 base。因為 base 是負數,百分比容易誤讀,所以統一定義:偏離 = (情境 FY2026 EPS − (-0.99)) ÷ 0.99。FY2026 前三季非 GAAP 已鎖定在 -2.17,分歧全部在 Q4。熊市情境:營收 8.0B(低於共識約 4%)、毛利率 79.0%(較 Q3 的 81.1% 低 2.1pt)、費用重演甚至超過 2025Q4 節奏,營益率約 20%,隱含非 GAAP 淨利率約 12%,Q4 EPS 約 0.80 → FY2026 約 -1.37,偏離 -38%。多頭情境:營收 8.6B(高於共識約 3%)、毛利率守在 81%、費用回到 2026Q1 那種節奏,營益率約 32–34%,隱含淨利率約 27%,Q4 EPS 回到去年同期的 1.86 → FY2026 約 -0.31,偏離 +69%。</p><p>FY2026 其實只是對帳工具,真正在定價的是再下一年的共識 10.16。現價 166.23 等於 16.4 倍前瞻本益比。要讓 10.16 成立,營益率得穩定在目前 TTM 的 34.5% 附近或更高——2026Q3 的 41.9% 證明做得到,但 2025Q4 的 25.0% 也證明會掉下去。如果這次 Q4 營益率再度低於 26%,我們會把 FY2027 的工作假設下修到 9.0–9.3,同樣 17 倍只值 153–158,低於現價。結論句:這份財報的賭注不在營收,在費用是不是年度性的。</p><p>相對位置上:賣方目標價中值 175(較現價 +5.3%)、高 196、低 126,六家近期評等是三家偏多(HSBC、Mizuho、Needham)、三家中性(Wells Fargo、Barclays、RBC),分歧度不小。結論句:我們不說它便宜或貴,我們說它的賠率來自一個條件——Q4 的毛利率與營益率若回到 80% / 30% 以上,10.16 這個數字會變得比較有人願意當真;若沒有,市場有理由改用 GAAP 口徑重算,那是完全不同的估值基礎。</p><h2>Steelman:對面最強的反論</h2><p>空方最強的版本不是「HIV 會衰退」,而是:讓 2026Q2 EPS 變成 -8.45 的那筆支出,不是意外而是這家公司的商業模式。一家近四季回購只有 1.4B、股利卻發 4.1B、同時留下約 8B 現金的公司,可以解讀成內生管線不足以撐估值、必須持續向外買;而外購在會計上就會變成反覆出現的「一次性」費用。若真如此,非 GAAP 10.16 是一個永遠在調整的故事,該用的口徑是 GAAP:扣掉 Q2 異常後,2026 年其餘季度 GAAP EPS 約 1.6–1.9,年化 7.0–7.7,現價等於 21–24 倍——那就不是便宜。</p><p>我們只能打倒這個版本的一半。能回應的是:13.8B 的自由現金流是現金而不是調整項,6.7% 的 FCF 殖利率與 26% 的 ROIC 不會因為會計分類而消失;毛利率剛創八季新高(81.1%),近四季營收年增 +5%、+4%、+10%、+7%,基本面層面看不到惡化。打不倒的是另一半:資料只有近八季,我們無法證明這種規模的費用「不會」每年出現一次。如果會,所謂「正常化盈餘」就永遠到不了,折價是合理的。我們不假裝解決了這點,它只能靠未來兩季的費用揭露來證偽。</p><p>多方那邊最強的反論是:我們太在意單季營益率,因此會錯過組合轉型。細胞治療與腫瘤線的價值不會表現在某一季的營益率上,反而會先被研發與商業化費用壓住——用營益率當門檻,等於懲罰正在正確投資的公司。這個批評我們接受,所以把毛利率與營收一起放進對帳清單:如果費用上升、但毛利率續守 80% 以上、營收年增維持 5% 以上,我們會判定是投資而非失控,並調整結論而不是硬撐。</p><h2>我可能錯在哪</h2><p>第一,我們假設共識 1.14 偏保守,但賣方也可能掌握了我們看不到的既定費用安排,1.14 其實很精準。果真如此,2027-02-09 的 EPS 落在 1.1–1.2 不代表任何事,我們這整個對帳框架會失效。第二,我們用「市值 ÷ 股價 ≈ 12.4 億股」當所有淨利率換算的橋,這是推估值;若實際稀釋股數明顯不同,隱含淨利率 17% / 29% / 38% 的落差幅度會變,但相對排序大概不會翻轉。</p><p>第三,我們用「四季非 GAAP 加總 -1.03 ≈ 年度共識 -0.99」推斷口徑,兩者差 0.04,可能只是涵蓋家數與四捨五入,也可能是我們的口徑判讀本身就錯了;如果錯,情境的錨要整個重設。第四,毛利率 81.1% 只有一季,把它當結構性上移可能是對單點的過度解讀——2025Q1 曾掉到 76.9%,這條帶子比我們想像的寬。</p><p>第五,內部人訊號我們刻意不解讀:12-12 法務長賣出 303 股是噪音等級,商務長的轉換也不構成資訊,任何把這兩件事講成訊號的敘事都該被懷疑,包括我們自己寫的。最後,HIV 產品集中度與專利期是真實的長線風險,但不在這份財報的射程內;我們談的是未來一到兩季的口徑錯價,這個時間框架本身就是一個可能選錯的前提。</p>
+
+  <h2>情境 EPS 與對應本益比</h2>
+  <div class="card"><div class="cardhd">下一財年 EPS · bear / base / bull(本文估算)</div><div id="scen" class="chart sm"></div></div>
+  <table><thead><tr><th>情境</th><th>EPS</th><th>現價 $166.23 對應本益比</th><th>17× 合理價</th><th style="text-align:left">假設</th></tr></thead><tbody>
+    <tr><td>Bear</td><td>$-0.61</td><td>-272×</td><td>$-10</td><td style="text-align:left">偏離以 base=-0.99、分母 |base|=0.99 計。Q4 營收 8.0B(低於共識 8.34B 約 4%)、毛利率 79.0%(較 Q3 的 81.1% 低 2.1pt)、費用重演或超過 2025Q4 節奏使營益率約 20%,隱含非 GAAP 淨利率約 12%(低於共識隱含的 17%),Q4 EPS 約 0.80;FY2026 = -2.17 + 0.80 = -1.37。</td></tr>
+    <tr><td><b>Base</b>(賣方共識)</td><td><b>$-0.99</b></td><td>-168×</td><td>$-17</td><td style="text-align:left">下一財年共識 EPS</td></tr>
+    <tr><td>Bull</td><td>$-1.67</td><td>-100×</td><td>$-28</td><td style="text-align:left">Q4 營收 8.6B(高於共識約 3%、年增約 9%)、毛利率守在 81%(與 Q3 持平)、費用回到 2026Q1 節奏使營益率 32–34%,隱含非 GAAP 淨利率約 27%(仍低於去年同期的約 29%),Q4 EPS 回到 1.86;FY2026 = -2.17 + 1.86 = -0.31。</td></tr>
+  </tbody></table>
+  <p class="mut" style="font-size:.85rem">合理本益比 17× 的理由:對 FY2027 非 GAAP 共識 10.16 給 17 倍約 173,現價 166.23 等於 16.4 倍,賣方中值目標 175;15–18 倍對應 152–183,涵蓋賣方區間的中段(低 126 / 高 196)。給到 17 的依據是 TTM 毛利率 79.9%、ROIC 26%、FCF 殖利率 6.7%;不給更高是因為 HIV 產品集中,且「一次性費用是否年年重演」在現有八季資料內無法證偽。。賣方目標價 中值 $175(高 $196 / 低 $126)。</p>
+
+  <h2>財報 vs 共識(EPS)</h2>
+  <table><thead><tr><th>公布日</th><th>共識</th><th>實際</th><th>差距</th></tr></thead><tbody><tr><td>2026-10-29</td><td>2.19</td><td>2.55</td><td class='pos'>+16.4%</td></tr><tr><td>2026-08-04</td><td>-7.25</td><td>-6.75</td><td class='neg'>-6.9%</td></tr><tr><td>2026-05-07</td><td>1.91</td><td>2.03</td><td class='pos'>+6.3%</td></tr><tr><td>2026-02-10</td><td>1.81</td><td>1.86</td><td class='pos'>+2.8%</td></tr><tr><td>2025-10-30</td><td>2.13</td><td>2.47</td><td class='pos'>+16.0%</td></tr><tr><td>2025-08-07</td><td>1.96</td><td>2.01</td><td class='pos'>+2.6%</td></tr><tr><td>2025-04-24</td><td>1.78</td><td>1.81</td><td class='pos'>+1.7%</td></tr><tr><td>2025-02-11</td><td>1.74</td><td>1.9</td><td class='pos'>+9.2%</td></tr></tbody></table>
+
+  <h2>要盯什麼(可對帳)</h2>
+  <table><thead><tr><th>訊號</th><th>門檻</th><th style="text-align:left">意義</th></tr></thead><tbody><tr><td>Q4 2026 毛利率</td><td>≥ 80.0%(Q3 為 81.1%,八季區間 76.9–81.1%)</td><td style='text-align:left'>跌破 79% 代表 Q3 的組合改善比較像單季噪音,我們「生意沒壞、壞的是口徑」這個前提就要降級。</td></tr><tr><td>Q4 2026 營益率</td><td>≥ 30%;若 &lt; 26% 則視同 2025Q4(25.0%)重演</td><td style='text-align:left'>這是本篇的主要分歧點:決定市場是繼續用非 GAAP 10.16、還是改用 GAAP 口徑替 2027 定價。</td></tr><tr><td>Q4 隱含非 GAAP 淨利率(EPS × 約 12.4 億股 ÷ 營收)</td><td>≥ 25%(共識 1.14 隱含約 17%,去年同期約 29%)</td><td style='text-align:left'>高於 25% 代表共識把費用設得太重;若實際真的落在 17% 附近或更低,是賣方對、我們錯。</td></tr><tr><td>Q4 營收與年增率</td><td>≥ 8.34B 且 YoY ≥ 5%</td><td style='text-align:left'>低於此,近四季 +5%/+4%/+10%/+7% 的營收水準出現斷點,費用上升就比較難用「投資」解釋。</td></tr><tr><td>單季回購金額</td><td>&gt; 1.0B(近四季合計僅 1.4B,同期股利 4.1B)</td><td style='text-align:left'>回購回升傾向於管理層轉回 EPS 防守;持續低迷則傾向於現金仍留作外部用途,一次性費用的風險還沒解除。</td></tr><tr><td>FY2027 共識 EPS 修正方向</td><td>財報後兩週內是否跌破 9.5(目前 10.16)</td><td style='text-align:left'>下修到 9.5 以下,17 倍約值 162,與現價 166.23 幾乎沒有空間,我們的條件式看法就不成立。</td></tr></tbody></table>
+  <div class="steel"><h3>可證偽的論點</h3><p>我們認為 2027-02-09 的關鍵不是 EPS 有沒有超過 1.14,而是毛利率能否守住 80%、營益率能否回到 30% 以上——因為共識的 1.14 隱含非 GAAP 淨利率只剩約 17%,遠低於去年同期的約 29%。若毛利率跌破 79%,或 Q4 營益率連續兩年低於 26%,我們這篇的前提就是錯的。</p></div>
+
+  <div class="foot">資料來源:FMP(季報表、現金流、TTM 指標、共識目標價與評等、財報 vs 共識、年度 EPS 共識,2026-12-14);公司簡介 FMP profile;新聞 Google News(近 14 天):<a href='https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zdUcwaDB0VHhOZTdzMWVOVmh2ek0zTjZVcmdWU1AySFFESlRWd0VZOVZOcWZwR3JXZ1Y4SmtMWVBYYmlqbGZFX09KaWZDb2dYc01yOHc1T0lwTUUxXzNqN0piSWNRNzc2?oc=5'>Gold.com, Inc. (GOLD) Stock Price and Data</a>(Business Insider 12-12) · <a href='https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uOWxlc0djWV9JaUxqZzVRRnBQVUs5WkZvRkNOSTR0bnBsR0NHV01qQXJKeDZFbzQycnZNeDhtWUtkdTNkWlk3RFJ2Q0NwVVFN?oc=5'>Gilead Sciences (GILD) Stock Chart &amp; Technical Analysis</a>(StockTitan 12-12) · <a href='https://news.google.com/rss/articles/CBMiVkFVX3lxTE02UGphb3BSQldtVlFLb2doX2JpV1FiVTF4OVZrSjBEaFIzYkFDWnQtZy1oUVF1Si1PQTdJNzZCS1ZaYVVBczJBeF9lbW9TUVpvaW9jVy1B?oc=5'>Galloper Gold Corp. (BOOM.CN) Stock Price, News, Quote &amp; His</a>(Yahoo! Finance Canada 12-12) · <a href='https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTnhFMmw0TFRlYmlnektFS1FfbU5RR1FiVjFCWHVCSF9zUXlnQ0ZVZmRLZkQwS2s1X0hoQjBZMm5EQVdnTmk1OUhJV2lVblhnNUR0dmtpWnlxb2RZM2NzWkh2VDJ5SkVEQlBfc2RqQ2xqZGl1WEMxU2NraXBndFlSREpiRjRUai1QUFlIYWJNWVFlRUttVTl1cU11OXF2MFVjYVFHdjR5UWhva0l2OC1JckwyX2xmUS14Ync4?oc=5'>Gilead Reports Anito-cel Myeloma Trial Results: 96% Respond</a>(StockTitan 12-12) · <a href='https://news.google.com/rss/articles/CBMiswFBVV95cUxOMnJOa1A4bEVTbkEteXJjc0JxR050eUJmUVVIU05USHdGUXhGVzRDMXdUNV9HZ0RZdHNOTjBWZmtKUENFejBlSnNzV1pHOWpLd0liSEFVOFlLeXhVX1JvMmxrYmN0NVhQaVlyUTEyaG82a3JWZ3h4UlhYeHd3YkYta18xcWNGbVdkeGh1d0RtM3lYY19TWFRNcFctb2dpaFdCMWlEMXZoU19xb1dMRW9yeVNESQ?oc=5'>Gilead Sciences Commercial &amp; Corporate Affairs Chief Convert</a>(StockTitan 12-12) · <a href='https://news.google.com/rss/articles/CBMiswFBVV95cUxOeGxLTnlVSFFvSnM0clR6OXlFR3lqODRtdkk2aUw2dW9FSXNwQWtPdGZnLWU3WEVvMXBZcFM1Vkluek1CU2hRaUVlM29XbVQ0SWdKeVJfZlJ0NEhzVEJiRHlac2tucFktT0lvNDN4VERCOWFuUkxSdzg3X28zYjQtNGFNYUdSYURzVmJmbm85VmFWeWttRVRmM1FvRW5jX2oyWTNHNWQzbndXU2hvMVBPOUQ5QQ?oc=5'>Gilead Sciences General Counsel Wettan Sells 303 Shares</a>(StockTitan 12-12)。
+    文字由 Blue Morpho 研究引擎(Claude)依上列資料撰寫,經第二輪對抗審稿(修正 12 處);情境與合理本益比為估計。非投資建議。</div>
+</div>
+<script>
+const V=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const MONO='"JetBrains Mono","SF Mono",monospace';
+const TIP={backgroundColor:V('--panel'),borderColor:V('--line'),textStyle:{color:V('--tx2'),fontFamily:MONO,fontSize:11}};
+function mk(id){const c=echarts.init(document.getElementById(id),null,{renderer:'canvas'});window.addEventListener('resize',()=>c.resize());return c;}
+mk('qchart').setOption({backgroundColor:'transparent',grid:{left:44,right:44,top:20,bottom:30},tooltip:Object.assign({trigger:'axis'},TIP),
+  xAxis:{type:'category',data:["2024Q4", "2025Q1", "2025Q2", "2025Q3", "2025Q4", "2026Q1", "2026Q2", "2026Q3"],axisLabel:{color:V('--mut'),fontFamily:MONO,fontSize:10},axisLine:{lineStyle:{color:V('--line')}}},
+  yAxis:[{type:'value',name:'$B',axisLabel:{color:V('--mut'),fontFamily:MONO,fontSize:9},splitLine:{lineStyle:{color:V('--panel')}}},
+         {type:'value',name:'GM%',min:30,max:70,axisLabel:{color:V('--mut'),fontFamily:MONO,fontSize:9,formatter:'{value}%'},splitLine:{show:false}}],
+  series:[{name:'營收 $B',type:'bar',data:[7.57, 6.67, 7.08, 7.77, 7.92, 6.96, 7.8, 8.3],itemStyle:{color:V('--cy'),borderRadius:[3,3,0,0]},barWidth:18},
+          {name:'毛利率',type:'line',yAxisIndex:1,data:[79.1, 76.9, 78.8, 79.8, 79.5, 79.2, 79.8, 81.1],itemStyle:{color:V('--gr')},lineStyle:{width:2},symbol:'circle'}]});
+mk('scen').setOption({backgroundColor:'transparent',grid:{left:44,right:14,top:16,bottom:28},tooltip:Object.assign({trigger:'axis',valueFormatter:v=>'$'+v},TIP),
+  xAxis:{type:'category',data:['Bear','Base','Bull'],axisLabel:{color:V('--tx2'),fontFamily:MONO,fontSize:11},axisLine:{lineStyle:{color:V('--line')}}},
+  yAxis:{type:'value',axisLabel:{color:V('--mut'),fontFamily:MONO,fontSize:9,formatter:'${value}'},splitLine:{lineStyle:{color:V('--panel')}}},
+  series:[{type:'bar',data:[{value:-0.61,itemStyle:{color:V('--rd')}},{value:-0.99,itemStyle:{color:V('--cy')}},{value:-1.67,itemStyle:{color:V('--gr')}}],
+           barWidth:36,itemStyle:{borderRadius:[3,3,0,0]},label:{show:true,position:'top',color:V('--tx2'),fontFamily:MONO,fontSize:11,formatter:p=>'$'+p.value}}]});
+</script></body></html>

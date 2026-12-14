@@ -1,155 +1,171 @@
 {
   "as_of": "2026-11-16",
   "n_whales": 19,
-  "generated_at": "2026-12-07T00:14:10+00:00",
+  "generated_at": "2026-12-14T00:42:35+00:00",
   "stocks": [
     {
-      "symbol": "FTNT",
-      "name": "Fortinet",
-      "theme": "Cybersecurity",
-      "signal": "buy",
-      "holders": 1,
+      "symbol": "EW",
+      "name": "Edwards Lifesciences Corporatio",
+      "theme": "Medical Devices",
+      "signal": "split",
+      "holders": 4,
+      "increased": 2,
+      "reduced": 2,
+      "new_pos": 0,
+      "closed_pos": 0,
+      "total_held_usd": 273902515,
+      "total_held_fmt": "$274M",
+      "whales_fmt": "Andreas Halvorsen $235M 加碼 · 達利歐 Dalio $36M 加碼 · 索羅斯 Soros $3M 減碼 · 木頭姐 Cathie Wood <$1M 減碼",
+      "ownership_pct": null,
+      "ownership_delta_pt": null,
+      "holders_delta": null,
+      "whales": [
+        {
+          "name": "Andreas Halvorsen",
+          "value_usd": 234815658,
+          "action": "add"
+        },
+        {
+          "name": "達利歐 Dalio",
+          "value_usd": 35956832,
+          "action": "add"
+        },
+        {
+          "name": "索羅斯 Soros",
+          "value_usd": 3045931,
+          "action": "trim"
+        },
+        {
+          "name": "木頭姐 Cathie Wood",
+          "value_usd": 84094,
+          "action": "trim"
+        }
+      ]
+    },
+    {
+      "symbol": "EA",
+      "name": "Electronic Arts Inc.",
+      "theme": "Gaming",
+      "signal": "sell",
+      "holders": 0,
       "increased": 0,
       "reduced": 0,
-      "new_pos": 1,
+      "new_pos": 0,
+      "closed_pos": 1,
+      "total_held_usd": 0,
+      "total_held_fmt": "—",
+      "whales_fmt": "索羅斯 Soros — 清倉",
+      "ownership_pct": null,
+      "ownership_delta_pt": null,
+      "holders_delta": null,
+      "whales": [
+        {
+          "name": "索羅斯 Soros",
+          "value_usd": 0,
+          "action": "exit"
+        }
+      ]
+    },
+    {
+      "symbol": "GILD",
+      "name": "Gilead Sciences, Inc.",
+      "theme": "Biotech — Oncology",
+      "signal": "buy",
+      "holders": 1,
+      "increased": 1,
+      "reduced": 0,
+      "new_pos": 0,
       "closed_pos": 0,
-      "total_held_usd": 75414733,
-      "total_held_fmt": "$75M",
-      "whales_fmt": "達利歐 Dalio $75M 新進",
+      "total_held_usd": 47907502,
+      "total_held_fmt": "$48M",
+      "whales_fmt": "達利歐 Dalio $48M 加碼",
       "ownership_pct": null,
       "ownership_delta_pt": null,
       "holders_delta": null,
       "whales": [
         {
           "name": "達利歐 Dalio",
-          "value_usd": 75414733,
-          "action": "new"
+          "value_usd": 47907502,
+          "action": "add"
         }
       ]
     },
     {
-      "symbol": "CRWD",
-      "name": "CrowdStrike",
-      "theme": "Cybersecurity",
-      "signal": "buy",
-      "holders": 2,
-      "increased": 2,
+      "symbol": "COST",
+      "name": "Costco Wholesale Corporation",
+      "theme": "Defensive Compounders",
+      "signal": "split",
+      "holders": 1,
+      "increased": 0,
       "reduced": 0,
       "new_pos": 0,
       "closed_pos": 0,
-      "total_held_usd": 122191391,
-      "total_held_fmt": "$122M",
-      "whales_fmt": "木頭姐 Cathie Wood $74M 加碼 · 達利歐 Dalio $48M 加碼",
+      "total_held_usd": 24166796,
+      "total_held_fmt": "$24M",
+      "whales_fmt": "達利歐 Dalio $24M 持有",
+      "ownership_pct": null,
+      "ownership_delta_pt": null,
+      "holders_delta": null,
+      "whales": [
+        {
+          "name": "達利歐 Dalio",
+          "value_usd": 24166796,
+          "action": "hold"
+        }
+      ]
+    },
+    {
+      "symbol": "GH",
+      "name": "Guardant Health, Inc.",
+      "theme": "Healthcare AI / Digital Health",
+      "signal": "split",
+      "holders": 2,
+      "increased": 1,
+      "reduced": 1,
+      "new_pos": 0,
+      "closed_pos": 0,
+      "total_held_usd": 109037248,
+      "total_held_fmt": "$109M",
+      "whales_fmt": "木頭姐 Cathie Wood $108M 加碼 · 達利歐 Dalio <$1M 減碼",
       "ownership_pct": null,
       "ownership_delta_pt": null,
       "holders_delta": null,
       "whales": [
         {
           "name": "木頭姐 Cathie Wood",
-          "value_usd": 74472851,
+          "value_usd": 108295449,
           "action": "add"
         },
         {
           "name": "達利歐 Dalio",
-          "value_usd": 47718540,
-          "action": "add"
+          "value_usd": 741799,
+          "action": "trim"
         }
       ]
     },
     {
-      "symbol": "ANET",
-      "name": "Arista Networks, Inc.",
-      "theme": "Cloud Infrastructure",
-      "signal": "buy",
-      "holders": 1,
-      "increased": 1,
-      "reduced": 0,
-      "new_pos": 0,
-      "closed_pos": 0,
-      "total_held_usd": 61819900,
-      "total_held_fmt": "$62M",
-      "whales_fmt": "達利歐 Dalio $62M 加碼",
-      "ownership_pct": null,
-      "ownership_delta_pt": null,
-      "holders_delta": null,
-      "whales": [
-        {
-          "name": "達利歐 Dalio",
-          "value_usd": 61819900,
-          "action": "add"
-        }
-      ]
-    },
-    {
-      "symbol": "CSCO",
-      "name": "Cisco Systems, Inc.",
-      "theme": "Cloud Infrastructure",
-      "signal": "buy",
+      "symbol": "GEHC",
+      "name": "GE HealthCare Technologies Inc.",
+      "theme": "Healthcare AI / Digital Health",
+      "signal": "sell",
       "holders": 1,
       "increased": 0,
-      "reduced": 0,
-      "new_pos": 1,
-      "closed_pos": 0,
-      "total_held_usd": 71195523,
-      "total_held_fmt": "$71M",
-      "whales_fmt": "達利歐 Dalio $71M 新進",
-      "ownership_pct": null,
-      "ownership_delta_pt": null,
-      "holders_delta": null,
-      "whales": [
-        {
-          "name": "達利歐 Dalio",
-          "value_usd": 71195523,
-          "action": "new"
-        }
-      ]
-    },
-    {
-      "symbol": "GD",
-      "name": "General Dynamics Corporation",
-      "theme": "Defense",
-      "signal": "buy",
-      "holders": 2,
-      "increased": 1,
-      "reduced": 0,
-      "new_pos": 1,
-      "closed_pos": 0,
-      "total_held_usd": 10024916,
-      "total_held_fmt": "$10M",
-      "whales_fmt": "達利歐 Dalio $10M 加碼 · Terry Smith — 新進",
-      "ownership_pct": null,
-      "ownership_delta_pt": null,
-      "holders_delta": null,
-      "whales": [
-        {
-          "name": "達利歐 Dalio",
-          "value_usd": 10024916,
-          "action": "add"
-        },
-        {
-          "name": "Terry Smith",
-          "value_usd": 0,
-          "action": "new"
-        }
-      ]
-    },
-    {
-      "symbol": "ENB",
-      "name": "Enbridge Inc",
-      "theme": "Electrification / Power",
-      "signal": "split",
-      "holders": 0,
-      "increased": 0,
-      "reduced": 0,
+      "reduced": 1,
       "new_pos": 0,
       "closed_pos": 0,
-      "total_held_usd": 0,
-      "total_held_fmt": "—",
-      "whales_fmt": "",
+      "total_held_usd": 967999,
+      "total_held_fmt": "<$1M",
+      "whales_fmt": "達利歐 Dalio <$1M 減碼",
       "ownership_pct": null,
       "ownership_delta_pt": null,
       "holders_delta": null,
-      "whales": []
+      "whales": [
+        {
+          "name": "達利歐 Dalio",
+          "value_usd": 967999,
+          "action": "trim"
+        }
+      ]
     }
   ]
 }

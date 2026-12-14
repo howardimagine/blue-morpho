@@ -446,7 +446,6 @@
         <div class="lrc-label">—</div>
         <div class="lrc-title" id="lrc-theme">主題：AI CapEx 超週期加速——Hyperscaler 資本支出再上修</div>
         <div class="lrc-meta">
-          <span id="lrc-regime-display"></span>
           <span id="lrc-picks-count">6 精選 · 2 賣出訊號 · 4 政策觀察</span>
         </div>
       </div>
@@ -467,7 +466,6 @@
     <div class="grid-4" id="picks-grid">
       <!-- JS 渲染 -->
     </div>
-    <div data-rule-badges="six_factor,sepa_weekly_3state,weekly_tailwind_gate,macro_regime"></div>
   </div>
 </section>
 
@@ -565,17 +563,8 @@
 /* ════════════════════════════════════════════════════════
    SHARED HELPERS
    ════════════════════════════════════════════════════════ */
-const regimeConfig = {
-  'risk-on':  { label: 'RISK-ON',  cls: 'regime-risk-on'  },
-  'neutral':  { label: 'NEUTRAL',  cls: 'regime-neutral'  },
-  'risk-off': { label: 'RISK-OFF', cls: 'regime-risk-off' }
-};
 // tier 徽章已自公開頁移除（M6：六因子 + v2 順風閘未過回測）；JSON 的 tier 欄位保留不讀。
 
-function regimeBadge(r) {
-  const cfg = regimeConfig[r] || regimeConfig.neutral;
-  return `<span class="regime-badge ${cfg.cls}">${cfg.label}</span>`;
-}
 function maStackClass(s) {
   if (s === 'bullish') return 'text-positive';
   if (s === 'bearish') return 'text-negative';
@@ -612,7 +601,6 @@ function rsiDisplay(v) {
   }
 
   // ── Latest report card ─────────────────────────────────
-  document.getElementById('lrc-regime-display').innerHTML = regimeBadge(d.regime);
   document.getElementById('lrc-theme').textContent = (d.headline || d.theme || '—');
   document.getElementById('lrc-picks-count').textContent =
     `${(d.picks||[]).length} 精選 · ${(d.policy||[]).length} 政策觀察`;
@@ -814,7 +802,6 @@ document.getElementById('subscribe-modal').addEventListener('click', function(e)
   update();
 })();
 </script>
-<script src="/rule-badges.js?v=20261209" defer></script>
 <script src="/market-regime.js?v=20261210" defer></script>
 </body>
 </html>

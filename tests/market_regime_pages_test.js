@@ -34,7 +34,8 @@ for (const f of ['index.html', 'stock.html']) {
   const h = read(f);
   assert(h.includes('<script src="/market-regime.js') && (h.match(/data-market-regime/g) || []).length === 1, f);
   assert(!h.includes('台股腿'), f);
-  assert(h.includes("'neutral':") && h.includes('regimeBadge('), f + ' 原本的總經徽章不動');
+  // 2026-12-12 Howard:沒驗證過的總經標籤不對外,大盤判讀只留 Ridewell 三態這一個
+  assert(!h.includes('regimeBadge') && !h.includes('data-rule-badges'), f + ' 不該再有總經標籤或未驗證徽章');
 }
 assert(read('market-regime.js').includes("'/data/market_regime.json'") && radar.includes("fetch('/data/market_regime.json'"));
 assert(radar.includes('台股腿為固定 1 倍抱 0050、不做擇時'));

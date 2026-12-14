@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script src="theme.js"></script>
-  <title>BLUE MORPHO · 選股池 · 排名透明化</title>
+  <title>BLUE MORPHO · 追蹤名單</title>
   <meta name="description" content="Blue Morpho 引擎選股池 — 依產業分組、依綜合分排名,完全透明。點個股看完整分析。">
   <meta name="theme-color" content="#02020A">
   <link rel="stylesheet" href="style.css?v=20261010a">
@@ -33,10 +33,8 @@
     .sr-row { display: flex; align-items: center; gap: 8px; padding: 8px 6px; border-top: 1px solid var(--border); text-decoration: none; transition: background .12s; }
     .sr-row:first-of-type { border-top: none; }
     .sr-row:hover { background: var(--bg-hover); }
-    .sr-rank { font-family: var(--font-mono); font-size: .68rem; color: var(--text-dim); width: 22px; flex-shrink: 0; }
     .sr-sym { font-family: var(--font-mono); font-size: .9rem; font-weight: 700; color: var(--accent); width: 58px; flex-shrink: 0; }
     .sr-name { font-size: .76rem; color: var(--text-primary); flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-    .sr-score { font-family: var(--font-mono); font-size: .74rem; font-weight: 700; color: var(--positive); flex-shrink: 0; }
     .sr-dot { font-family: var(--font-mono); font-size: .56rem; font-weight: 700; letter-spacing: .04em; flex-shrink: 0; white-space: nowrap; padding: 2px 7px; border-radius: 4px; }
     .sr-pick { color: var(--on-accent); background: var(--positive); }
     .sr-watch { color: var(--accent); background: rgba(0,243,255,.12); border: 1px solid var(--accent); }
@@ -76,11 +74,9 @@
 <main>
   <div class="pool-head">
     <div class="container">
-      <span class="pool-title">▎ BLUE MORPHO · 選股池</span>
-      <h1 class="pool-h1">排名透明化 · 引擎怎麼選</h1>
-      <p class="pool-method" id="pool-method">分數 = <span style="color:var(--warning)">品質底分</span>(0–1):技術面(均線×RSI×距52週高×動能)+ 基本面(成長/品質/估值),每產業由高到低排。<span style="color:var(--positive)">近期推薦</span> = 引擎近三期曾選入(輪動選股的標籤,與分數獨立)· <span style="color:var(--accent)">潛力</span> = 同主題達標未入選。</p>
+      <h1 class="pool-h1">我們追蹤的主題與個股</h1>
+      <p class="pool-method">依主題整理我們持續追蹤的美股,各主題內依代號排列,不代表推薦順序。主題旁的數字是它近一個月、三個月相對大盤的漲幅。<span style="color:var(--positive)">近期推薦</span> = 近三期週報寫過 · <span style="color:var(--accent)">潛力</span> = 同主題、還沒寫進週報 · <span style="color:var(--positive)">分析</span> = 有深度分析可讀。</p>
       <div class="pool-date" id="pool-date"></div>
-      <div data-rule-badges="pool_quality"></div>
     </div>
   </div>
   <div class="pool-wrap">
@@ -107,11 +103,11 @@
     return;
   }
   loading.style.display = 'none';
-  // 已寫深度分析的個股(有頁面可點);其餘只顯示排名、不連結(避免 404)
+  // 已寫深度分析的個股(有頁面可點);其餘只列名、不連結(避免 404)
   let written = new Set();
   let writtenList = [];
   try { writtenList = await (await fetch('/data/stocks/index.json')).json(); writtenList.forEach(x => written.add(x.symbol)); } catch {}
-  // 個股標籤雲(排名上方):點標籤直接到深度分析頁
+  // 個股標籤雲(名單上方):點標籤直接到深度分析頁
   if (writtenList.length) {
     // 不再用顏色暗示 tier（M6），一律中性色
     document.getElementById('stock-cloud').innerHTML = writtenList
@@ -120,14 +116,9 @@
       .join('');
     document.getElementById('stock-cloud-wrap').style.display = '';
   }
-  if (d.method) document.getElementById('pool-method').textContent = d.method;  // 有就用引擎版,否則保留靜態說明
   document.getElementById('pool-date').textContent = d.date ? ('資料日期 · ' + d.date) : '';
 
   const themes = d.themes || [];
-  // 找全池最大 composite 做 bar 正規化
-  let maxC = 0.0001;
-  themes.forEach(t => (t.stocks || []).forEach(s => { if ((s.composite || 0) > maxC) maxC = s.composite; }));
-
   const pct = v => (v == null ? '—' : (v >= 0 ? '+' : '') + (+v).toFixed(1) + '%');
 
   // 產業簡述(找不到用空字串)
@@ -166,21 +157,19 @@
 
   body.innerHTML = '<div class="pool-grid">' + themes.map(t => {
     const meta = [];
-    if (t.rs_1m != null) meta.push(`1M RS <b>${pct(t.rs_1m)}</b>`);
-    if (t.rs_3m != null) meta.push(`3M ${pct(t.rs_3m)}`);
-    if (t.news_7d != null) meta.push(`新聞 ${t.news_7d}`);
-    meta.push(`池中 ${t.n} 檔`);
+    if (t.rs_1m != null) meta.push(`近一月相對大盤 <b>${pct(t.rs_1m)}</b>`);
+    if (t.rs_3m != null) meta.push(`近三月 ${pct(t.rs_3m)}`);
+    if (t.news_7d != null) meta.push(`新聞 ${t.news_7d} 則`);
+    meta.push(`${t.n} 檔`);
     const desc = DESC[t.theme] || '';
-    const rows = (t.stocks || []).map(s => {
+    const rows = (t.stocks || []).slice().sort((a, b) => a.symbol.localeCompare(b.symbol)).map(s => {
       const dot = (s.is_recent || s.is_pick) ? '<span class="sr-dot sr-pick" title="近三期曾入精選">近期推薦</span>'
                 : s.is_watch ? '<span class="sr-dot sr-watch" title="潛力觀察">潛力</span>' : '';
       const has = written.has(s.symbol);
       const inner = `
-        <span class="sr-rank">#${s.rank}</span>
         <span class="sr-sym">${s.symbol}</span>
         <span class="sr-name">${s.name || ''}</span>
-        ${has ? '<span class="sr-dot sr-pick" title="有深度分析">分析</span>' : ''}${dot}
-        <span class="sr-score" style="color:${s.score_kind === 'tech' ? 'var(--warning)' : 'var(--positive)'}" title="${s.score_kind === 'tech' ? '技術基本分' : '引擎綜合分'}">${s.composite == null ? '' : (+s.composite).toFixed(2)}</span>`;
+        ${has ? '<span class="sr-dot sr-pick" title="有深度分析">分析</span>' : ''}${dot}`;
       return has
         ? `<a class="sr-row" href="stock.html?t=${s.symbol}">${inner}</a>`
         : `<div class="sr-row" style="cursor:default;opacity:.72;">${inner}</div>`;
@@ -196,6 +185,5 @@
   }).join('') + '</div>';
 })();
 </script>
-<script src="/rule-badges.js?v=20261209" defer></script>
 </body>
 </html>
