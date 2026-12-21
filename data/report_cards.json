@@ -1,78 +1,78 @@
 {
-  "date": "2026-12-14",
-  "headline": "零售銷售本週揭曉,弱勢盤裡防禦型消費先被檢視",
+  "date": "2026-12-21",
+  "headline": "波動率指標退回正常水位,雲端基建與 AI 軟體接住買盤",
   "theme": "Cybersecurity",
   "regime": "neutral",
   "picks": [
     {
-      "symbol": "EW",
-      "name": "Edwards Lifesciences Corporatio",
+      "symbol": "AMGN",
+      "name": "Amgen Inc.",
       "tier": "enter",
-      "theme": "Medical Devices",
-      "rsi": 58.7,
+      "theme": "Biotech — Obesity / GLP-1",
+      "rsi": 56.1,
       "ma_stack": "bullish",
-      "price": 105.83,
-      "business": "Edwards Lifesciences Corporation provides products and technologies to treat advanced cardiovascular diseases in the United States, Europe, Japan, and internationally. It offers transcatheter heart valve replacement products for minimally…",
-      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。 技術面呈現「uptrend, near highs」，MA 結構為 <strong>bullish</strong>，RSI 64.1。",
+      "price": 475.54,
+      "business": "Amgen Inc. discovers, develops, manufactures, and delivers human therapeutics worldwide. The company's principal products include Enbrel for the treatment of rheumatoid arthritis, plaque psoriasis, and psoriatic arthritis; Otezla for the t…",
+      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。 技術面呈現「uptrend, near highs」，MA 結構為 <strong>bullish</strong>，RSI 56.5。",
       "rr": null
     },
     {
-      "symbol": "EA",
-      "name": "Electronic Arts Inc.",
+      "symbol": "BMRN",
+      "name": "BioMarin Pharmaceutical Inc.",
       "tier": "ready",
-      "theme": "Gaming",
-      "rsi": 75.6,
+      "theme": "Biotech — Oncology",
+      "rsi": 53.9,
       "ma_stack": "bullish",
-      "price": null,
-      "business": "Electronic Arts Inc. develops, markets, publishes, and delivers games, content, and services for game consoles, PCs, and mobile phones worldwide. It develops and publishes games and experiences across diverse genres, such as sports, racing…",
+      "price": 65.35,
+      "business": "BioMarin Pharmaceutical Inc., a biotechnology company, engages in the development and commercialization of therapies for life-threatening rare diseases and medical conditions in the United States, Europe, Latin America, the Middle East, th…",
       "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。",
       "rr": null
     },
     {
-      "symbol": "GILD",
-      "name": "Gilead Sciences, Inc.",
-      "tier": "ready",
-      "theme": "Biotech — Oncology",
-      "rsi": 43.9,
-      "ma_stack": "bullish",
-      "price": 166.23,
-      "business": "Gilead Sciences, Inc., a biopharmaceutical company, discovers, develops, and commercializes medicines in the areas of unmet medical need in the United States, Europe, and internationally. The company provides Biktarvy, Descovy, Genvoya, Od…",
-      "why": "主題面，Cybersecurity 本週相對 SPY 的 1 個月強度排名靠前，市場資金持續流入。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。",
-      "rr": null
-    },
-    {
-      "symbol": "COST",
-      "name": "Costco Wholesale Corporation",
-      "tier": "ready",
-      "theme": "Defensive Compounders",
-      "rsi": 41.9,
-      "ma_stack": "bullish",
-      "price": 1048.88,
-      "business": "Costco Wholesale Corporation, together with its subsidiaries, engages in the operation of membership warehouses in the United States, Puerto Rico, Canada, Mexico, Japan, the United Kingdom, Korea, Australia, Taiwan, China, Spain, France, S…",
-      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 基本面通過半數以上 Screener 條件。",
-      "rr": null
-    },
-    {
-      "symbol": "GH",
-      "name": "Guardant Health, Inc.",
+      "symbol": "VEEV",
+      "name": "Veeva Systems Inc.",
       "tier": "ready",
       "theme": "Healthcare AI / Digital Health",
-      "rsi": 51.0,
+      "rsi": 44.9,
       "ma_stack": "mixed",
-      "price": 162.03,
-      "business": "Guardant Health, Inc., a precision oncology company, provides blood and tissue tests, and data sets in the United States and internationally. The company offers Guardant360 CDx test, a liquid biopsy test for tumor mutation profiling; Guard…",
+      "price": 270.53,
+      "business": "Veeva Systems Inc. provides cloud-based software for the life sciences industry in North America, Europe, the Asia Pacific, the Middle East, Africa, and Latin America. The company offers Veeva Commercial Cloud comprising Veeva Vault CRM Su…",
       "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 近期出現高 confidence 的多方催化新聞，是觸發追蹤的重要因素。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。",
       "rr": null
     },
     {
-      "symbol": "GEHC",
-      "name": "GE HealthCare Technologies Inc.",
+      "symbol": "AMZN",
+      "name": "亞馬遜",
       "tier": "ready",
-      "theme": "Healthcare AI / Digital Health",
-      "rsi": 42.8,
+      "theme": "Cloud Infrastructure",
+      "rsi": 57.1,
       "ma_stack": "bullish",
-      "price": 78.41,
-      "business": "GE HealthCare Technologies Inc. engages in the development, manufacture, and marketing of products, services, and complementary digital solutions used in the diagnosis, treatment, and monitoring of patients in the United States, Canada, an…",
+      "price": 264.38,
+      "business": "電商 + AWS 雲服務;Trainium 自研 AI 晶片(透過 MRVL 代工)。",
+      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。",
+      "rr": null
+    },
+    {
+      "symbol": "AVGO",
+      "name": "博通",
+      "tier": "ready",
+      "theme": "AI Compute",
+      "rsi": 67.5,
+      "ma_stack": "mixed",
+      "price": 391.05,
+      "business": "客製化 AI ASIC(Google TPU)+ 網通/儲存 IC;VMware 軟體業務正在改造。",
+      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。",
+      "rr": null
+    },
+    {
+      "symbol": "CDNS",
+      "name": "Cadence Design Systems, Inc.",
+      "tier": "ready",
+      "theme": "AI Software",
+      "rsi": 57.6,
+      "ma_stack": "mixed",
+      "price": 324.33,
+      "business": "Cadence Design Systems, Inc. develops computational, AI-driven software, hardware, and silicon intellectual property products and solutions. The company offers functional verification services, such as Jasper, a formal verification platfor…",
       "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 近期出現高 confidence 的多方催化新聞，是觸發追蹤的重要因素。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。",
       "rr": null
     }
@@ -81,109 +81,115 @@
   "policy": [
     {
       "topic": "川普 × 個股機會",
-      "title": "TSMC's November revenue jumps 63.5% y/y on AI demand",
-      "summary_zh": "台積電十一月營收受 AI 需求帶動大幅成長,顯示先進製程的產能仍供不應求,但這是需求面訊號,不等於整條鏈的評價都安全。",
+      "title": "US stocks rally, powered by tech shares",
+      "summary_zh": "路透報導美股由科技權值股帶動走高,風險偏好回升。這與本期波動率退回正常水位的盤面一致,但領漲集中在少數大型股。",
       "source": "Reuters"
     },
     {
       "topic": "川普 × 個股機會",
-      "title": "Trump’s cyber chief pick bought Oracle shares before announcing $7bn deal",
-      "summary_zh": "報導指川普的網路安全主管人選,在宣布大型政府雲端合約前買進相關公司股票,引發利益衝突疑慮,可能使聯邦資安採購流程受到更嚴格檢視。",
-      "source": "Al Jazeera"
+      "title": "Trump discloses 21,000 securities trades during first year in office - ABC News",
+      "summary_zh": "ABC News 報導川普揭露其任內第一年的大量證券交易紀錄,市場關注點在於政策制定者的持股揭露與利益衝突爭議。對產業基本面無直接影響。",
+      "source": "ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+      "topic": "政策 / 立法",
+      "title": "Palantir Among Early Winners From Congress' Stop-Gap Funding Bill",
+      "summary_zh": "美國國會通過短期撥款法案,資料分析業者 Palantir 被點名為早期受惠者,顯示政府標案預算在停擺風險解除後重新流動。",
+      "source": "Investor's Business Daily"
     },
     {
       "topic": "地緣 / 國際 / 能源",
-      "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-      "summary_zh": "市場開始比較晶片設計端與晶圓代工端在明年的相對吸引力,討論焦點從需求強弱轉向誰能把高需求轉成穩定利潤。",
-      "source": "The Globe and Mail"
+      "title": "Trump Calls TSMC’s Taiwan Chips “Made in China”",
+      "summary_zh": "川普將台積電在台灣生產的晶片稱為中國製造,等於把產地認定重新推上檯面,是半導體鏈關稅風險的新變數。",
+      "source": "24/7 Wall St."
     },
     {
       "topic": "地緣 / 國際 / 能源",
-      "title": "Morris Chang Breaks His Silence: Disagrees That TSMC Is a \"Silicon Shield,\" Says Arizona Plant Costs About Twice Those in Taiwan",
-      "summary_zh": "張忠謀公開表示不認同「矽盾」的說法,並指出亞利桑那廠成本明顯高於台灣廠,凸顯海外擴產在成本與地緣之間的兩難。",
-      "source": "BigGo Finance"
+      "title": "Missed Out On TSMC's Run? Here's The Bet Holders Made",
+      "summary_zh": "Webull 討論錯過台積電這波漲勢的投資人,市場開始找尋同一條鏈上還未反映的環節,焦點轉向設計工具與設備端。",
+      "source": "Webull"
     }
   ],
   "themes": [
     "Cybersecurity",
-    "Gaming",
-    "Biotech — Obesity / GLP-1",
     "Defense",
+    "Biotech — Obesity / GLP-1",
+    "Cloud Infrastructure",
     "Biotech — Oncology",
-    "Defensive Compounders",
-    "Healthcare AI / Digital Health",
-    "Medical Devices"
+    "AI Software",
+    "Gaming",
+    "Healthcare AI / Digital Health"
   ],
   "themes_detail": [
     {
       "theme": "Cybersecurity",
-      "score": 12.84,
+      "score": 15.91,
       "heat": 1.0,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "stale": false,
-      "label": "1.00（2026-12-14）"
-    },
-    {
-      "theme": "Gaming",
-      "score": 8.29,
-      "heat": 0.646,
-      "as_of": "2026-12-14",
-      "stale": false,
-      "label": "0.65（2026-12-14）"
-    },
-    {
-      "theme": "Biotech — Obesity / GLP-1",
-      "score": 8.27,
-      "heat": 0.644,
-      "as_of": "2026-12-14",
-      "stale": false,
-      "label": "0.64（2026-12-14）"
+      "label": "1.00（2026-12-21）"
     },
     {
       "theme": "Defense",
-      "score": 8.13,
-      "heat": 0.633,
-      "as_of": "2026-12-14",
+      "score": 5.99,
+      "heat": 0.376,
+      "as_of": "2026-12-21",
       "stale": false,
-      "label": "0.63（2026-12-14）"
+      "label": "0.38（2026-12-21）"
+    },
+    {
+      "theme": "Biotech — Obesity / GLP-1",
+      "score": 5.67,
+      "heat": 0.356,
+      "as_of": "2026-12-21",
+      "stale": false,
+      "label": "0.36（2026-12-21）"
+    },
+    {
+      "theme": "Cloud Infrastructure",
+      "score": 5.54,
+      "heat": 0.348,
+      "as_of": "2026-12-21",
+      "stale": false,
+      "label": "0.35（2026-12-21）"
     },
     {
       "theme": "Biotech — Oncology",
-      "score": 7.81,
-      "heat": 0.608,
-      "as_of": "2026-12-14",
+      "score": 5.35,
+      "heat": 0.336,
+      "as_of": "2026-12-21",
       "stale": false,
-      "label": "0.61（2026-12-14）"
+      "label": "0.34（2026-12-21）"
     },
     {
-      "theme": "Defensive Compounders",
-      "score": 6.92,
-      "heat": 0.539,
-      "as_of": "2026-12-14",
+      "theme": "AI Software",
+      "score": 5.13,
+      "heat": 0.322,
+      "as_of": "2026-12-21",
       "stale": false,
-      "label": "0.54（2026-12-14）"
+      "label": "0.32（2026-12-21）"
+    },
+    {
+      "theme": "Gaming",
+      "score": 4.04,
+      "heat": 0.254,
+      "as_of": "2026-12-21",
+      "stale": false,
+      "label": "0.25（2026-12-21）"
     },
     {
       "theme": "Healthcare AI / Digital Health",
-      "score": 6.39,
-      "heat": 0.498,
-      "as_of": "2026-12-14",
+      "score": 3.5,
+      "heat": 0.22,
+      "as_of": "2026-12-21",
       "stale": false,
-      "label": "0.50（2026-12-14）"
-    },
-    {
-      "theme": "Medical Devices",
-      "score": 6.23,
-      "heat": 0.485,
-      "as_of": "2026-12-14",
-      "stale": false,
-      "label": "0.48（2026-12-14）"
+      "label": "0.22（2026-12-21）"
     }
   ],
   "stats": {
     "n_picks": 6,
     "n_themes": 8,
-    "journal_total": 651
+    "journal_total": 657
   },
   "_note": "entry/alpha/vol 未提供(歷史不足)。"
 }

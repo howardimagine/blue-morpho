@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="../theme.js"></script>
+<title>AMGN:分歧不在會不會超標,在兩本帳那每股 $5.94 的差距往哪走 — Blue Morpho 財報深研</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+  :root{ --bg:#02020a; --panel:#0b0b1a; --panel2:#0a0e17; --line:#1a2238;
+    --cy:#00f3ff; --gr:#00ff9d; --rd:#ff5d5d; --am:#ffd000; --pp:#7a5cff;
+    --tx:#e0f7fa; --tx2:#cfe3ee; --mut:#8895a8;
+    --mono:"JetBrains Mono","SF Mono","Menlo","Consolas",monospace;
+    --sans:-apple-system,"PingFang TC","Noto Sans TC",sans-serif; }
+  *{box-sizing:border-box}
+  html,body{margin:0;overflow-x:hidden;max-width:100%}
+  body{background:var(--bg);color:var(--tx2);font-family:var(--sans);line-height:1.8;
+    background-image:radial-gradient(1200px 600px at 70% -10%,rgba(0,243,255,.06),transparent 60%);}
+  .wrap{max-width:860px;margin:0 auto;padding:32px 20px 80px}
+  .kick{font-family:var(--mono);font-size:12px;letter-spacing:.22em;color:var(--cy);text-transform:uppercase}
+  h1{font-family:var(--mono);font-size:clamp(1.5rem,4.5vw,2.2rem);line-height:1.25;color:var(--tx);
+    font-weight:700;margin:6px 0 14px;letter-spacing:.01em}
+  h2{font-family:var(--mono);font-size:1.2rem;color:var(--cy);margin:36px 0 10px;letter-spacing:.04em}
+  h2::before{content:"▎ ";color:var(--cy)}
+  h3{font-size:1rem;color:var(--tx);margin:20px 0 6px}
+  p{margin:10px 0}
+  b,strong{color:var(--tx)}
+  a{color:var(--cy);text-decoration:none;border-bottom:1px solid rgba(0,243,255,.3)}
+  .tldr{background:linear-gradient(180deg,rgba(0,243,255,.06),transparent);border:1px solid var(--line);
+    border-radius:8px;padding:16px 18px;margin:14px 0;font-size:.95rem}
+  .warn{background:rgba(255,208,0,.05);border:1px solid rgba(255,208,0,.3);
+    border-radius:8px;padding:14px 16px;margin:14px 0;font-size:.9rem;color:var(--am)}
+  .steel{background:rgba(122,92,255,.06);border:1px solid rgba(122,92,255,.4);
+    border-radius:8px;padding:16px 18px;margin:16px 0}
+  .steel h3{color:var(--pp);margin-top:0}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+  .cardhd{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--cy);margin-bottom:6px;text-transform:uppercase}
+  .chart{width:100%;height:420px}
+  .chart.sm{height:340px}
+  .leg{display:flex;gap:16px;justify-content:center;margin-top:8px;font-size:11px;font-family:var(--mono)}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.86rem}
+  th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right}
+  th:first-child,td:first-child{text-align:left}
+  thead th{color:var(--cy);font-family:var(--mono);font-size:11px;letter-spacing:.06em;
+    text-transform:uppercase;border-bottom:1px solid var(--cy)}
+  tbody tr:hover{background:rgba(0,243,255,.03)}
+  .pos{color:var(--gr)} .neg{color:var(--rd)} .mut{color:var(--mut)}
+  .pill{display:inline-block;font-family:var(--mono);font-size:11px;padding:2px 8px;border-radius:4px;
+    border:1px solid var(--line);color:var(--mut)}
+  hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+  .foot{color:var(--mut);font-size:.78rem;margin-top:30px;line-height:1.7}
+  ul{padding-left:20px} li{margin:6px 0}
+  .topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;
+    font-family:var(--mono);font-size:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .topbar a{border:0}
+  .topbar .brand{color:var(--cy);letter-spacing:.2em;font-weight:700}
+  .topbar .nav a{color:var(--mut);margin-left:16px}
+  .topbar .nav a:hover{color:var(--cy)}
+
+  :root:not([data-theme="dark"]){ --bg:#ffffff; --panel:#f6f8fb; --panel2:#edf1f6; --line:#dce3ec;
+    --cy:#0891b2; --gr:#ea580c; --rd:#1d4ed8; --am:#f59e0b; --pp:#0ea5e9; --tx:#0b1220; --tx2:#334155; --mut:#64748b; }
+  .theme-btn{font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;color:var(--mut);background:transparent;border:1px solid var(--line);border-radius:4px;padding:4px 8px;cursor:pointer;margin-left:10px}
+</style>
+</head><body><div class="wrap">
+  <div class="topbar"><a href="/" class="brand">◆ BLUE MORPHO</a>
+    <div class="nav"><a href="/industries.html">產業</a><a href="/stocks.html">個股</a><a href="/weekly.html">週報</a></div></div>
+  <div class="kick">Blue Morpho · 財報深研 · AMGN · 資料截至 2026-12-21</div>
+  <h1>AMGN:分歧不在會不會超標,在兩本帳那每股 $5.94 的差距往哪走</h1>
+  <div class="tldr"><b>一句話論點</b>:共識口徑 EPS 一年只 +6%(21.87 → 23.18),損益表口徑卻 +33%(12.94 → 17.24),兩者每股差距從 8.93 收斂到 5.94;市場用非 GAAP 給 20.2 倍前瞻,賣方中值目標價 422.5 仍比現價低約 11%。2/2 要看的是調節表、Q4 營益率(門檻 33%)與 2027 財測中點,而不是 EPS 5.61 會不會再綠一次。<br><br><span class="pill">切角</span> 市場把 AMGN 當「低波動、殖利率穩」的防禦部位,爭論停在「會不會第九次超標」。我們認為被漏掉的是:這家公司在資料裡有兩本帳,而且成長率對不上——共識口徑(非 GAAP)的滾動 EPS 一年只從 21.87 成長到 23.18(+6%),損益表口徑卻從 12.94 成長到 17.24(+33%),兩者的每股差距同時從 8.93 收斂到 5.94。股價是用非 GAAP 的 20.2 倍前瞻在定價,但營業線(營益率 25.4% → 35.8%)與現金面($9.6B 自由現金流)比較站在「收斂」那一邊。2027-02-02 的調節表、Q4 營益率與 2027 財測中點,會告訴我們哪一本帳在說真話。</div>
+  <div class="warn"><b>時效</b>:這是 2026-12-21 的快照,下次財報 2027-02-02(共識 EPS 5.61)。情境 EPS 為本文估算(base = 賣方下一財年共識),假設列於表內;不是公司或賣方數字。</div>
+
+  <h2>公司在做什麼</h2>
+  <p>Amgen 成立於 1980 年,總部在加州 Thousand Oaks,從事人用藥物的研發、製造與銷售,治療領域橫跨發炎疾病、腫瘤與血液、骨骼健康、心血管、腎臟與神經科學。代表產品包括治療乾癬與類風濕性關節炎的 Enbrel、降低化療病人感染風險的 Neulasta、治療停經後骨質疏鬆的 Prolia、預防骨骼併發症的 Xgeva,以及 Otezla。收入來自處方藥銷售,客戶端是醫院、專科醫師與各國支付方;利潤取決於產品組合、藥價談判,以及專利到期與生物相似藥競爭的時間表。</p>
+  <div class="card"><div class="cardhd">近 8 季 · 營收 $B 與毛利率</div><div id="qchart" class="chart sm"></div></div>
+  <table><thead><tr><th>季</th><th>營收</th><th>毛利率</th><th>營益率</th><th>稀釋 EPS</th><th>營收 YoY</th></tr></thead><tbody><tr><td>2024Q4<span class='mut'> 2024-12</span></td><td>$9.09B</td><td>65.7%</td><td>25.4%</td><td>1.16</td><td class='neg'>—</td></tr><tr><td>2025Q1<span class='mut'> 2025-03</span></td><td>$8.15B</td><td>63.6%</td><td>14.5%</td><td>3.2</td><td class='neg'>—</td></tr><tr><td>2025Q2<span class='mut'> 2025-06</span></td><td>$9.17B</td><td>67.2%</td><td>28.8%</td><td>2.65</td><td class='neg'>—</td></tr><tr><td>2025Q3<span class='mut'> 2025-09</span></td><td>$9.56B</td><td>67.8%</td><td>26.4%</td><td>5.93</td><td class='neg'>—</td></tr><tr><td>2025Q4<span class='mut'> 2025-12</span></td><td>$9.87B</td><td>72.9%</td><td>27.6%</td><td>2.45</td><td class='pos'>+9%</td></tr><tr><td>2026Q1<span class='mut'> 2026-03</span></td><td>$8.62B</td><td>68.2%</td><td>30.9%</td><td>3.34</td><td class='pos'>+6%</td></tr><tr><td>2026Q2<span class='mut'> 2026-06</span></td><td>$10.05B</td><td>72.0%</td><td>35.0%</td><td>4.37</td><td class='pos'>+10%</td></tr><tr><td>2026Q3<span class='mut'> 2026-09</span></td><td>$10.37B</td><td>73.1%</td><td>35.8%</td><td>7.08</td><td class='pos'>+8%</td></tr></tbody></table>
+  <p class="mut" style="font-size:.85rem">TTM:EPS 17.24 · 本益比 27.4× · EV/Sales 7.7× · FCF 殖利率 3.7% · ROIC 14% · 近 4 季 FCF $9.6B、回購 $0.0B、股利 $5.4B</p>
+
+  <h2>同一家公司,兩本帳:一本年增 33%,一本年增 6%</h2><p>這組資料裡最刺眼的不是任何單季數字,而是兩套 EPS 的成長率對不上。把最近四次財報公布的實際 EPS 加總(5.29 + 5.15 + 6.29 + 6.45 = 23.18,涵蓋 2025Q4 到 2026Q3),對上前四次(5.31 + 4.90 + 6.02 + 5.64 = 21.87),這條共識口徑的滾動 EPS 一年只成長約 6%。但損益表欄位的稀釋 EPS 同期是 12.94 → 17.24,成長約 33%。結論句:下一財年共識 23.57 只比 23.18 高 1.7%,並不是賣方「不看好」,而是他們順著共識口徑那條 +6% 的線往下畫;真正的問題是這條線有沒有低估了底下的營運改善。</p><p>兩本帳的差距正在縮小,而且 2026Q3 出現方向反轉。每股差額從 8.93 降到 5.94;更特別的是 2026Q3 的損益表 EPS 7.08 反而高於當季公布的實際值 6.45——前三季都是反過來的。用市值 $257B 除以股價 475.54 推估約 5.4 億股,7.08 大致對應 $3.8B 淨利,而當季營業利益約 $10.37B × 35.8% ≈ $3.7B,代表那一季有營業線以下的貢獻。我們不知道那是什麼(資料裡沒有調節表),所以也不把 Q3 的 7.08 當成獲利能力的證據。</p><p>新聞面近乎空白,這本身就是資訊。近 14 天與 AMGN 相關的條目只有幾則選擇權報價頁(Dec 422.5 與 432.5 call、Dec 555 put、Jan 570 call),另一則是 Amarin(AMRN)遭 JPMorgan 轉趨保守,與本公司無關。沒有新事件,意味著 2/2 的財報與財測幾乎是未來六週唯一的新資訊來源。</p><h2>營業線的改善是真的,但它沒有等比例落到共識口徑的 EPS</h2><p>過去八季,AMGN 的獲利改善幾乎全部來自轉換率而不是量。營收從 2024Q4 的 $9.09B 到 2026Q3 的 $10.37B,兩年只多 14%(年化不到 7%);同期毛利率 65.7% → 73.1%,營益率 25.4% → 35.8%,後者是 +1040bps。這是好消息也是上限:毛利率已經在 73%,再複製一次同樣幅度的擴張在算術上就很難。</p><p>但這 1040bps 沒有等比例出現在共識口徑的 EPS(+6%)。可能的解釋有好幾個——非 GAAP 本來就已加回攤銷等項目、起點基數高;稅率、利息或股數變化吃掉一部分;或者損益表那邊混著一次性項目。這組資料拆不出來,我們不假裝知道。對操作的影響是:我們仍把 Q4 營益率當成「結構 vs 費用時間差」的試紙(門檻 33%,Q3 為 35.8%、去年同期 27.6%),但不再宣稱營益率改善會一比一變成 EPS 上修。</p><p>共識自己也要讀。下一季共識 EPS 5.61、營收 $10.46B,分別隱含約 +6% YoY,比 Q3 的營收 +8% 再降一階;下一財年 23.57(+1.7%)、再下一年 25.18(+6.8%)。對照八季全數超標、幅度 5.4%–14.8%:2025 的四次平均約 11.7%,2026 的四次平均約 10.8%——略降,但談不上趨勢。超標是常態,所以超標本身沒有資訊量;有資訊量的是財測中點。</p><h2>現金:一半給股東,另一半還沒回到股東手上</h2><p>近四季自由現金流 $9.6B,股利發了 $5.4B(約佔 FCF 56%),回購 $0.0B。結論句:AMGN 把一半的自由現金流交給股東,另一半留在公司,而且連續四季一股沒買。</p><p>那一半去了哪裡,我們只能推估。EV/Sales 7.7 乘上 TTM 營收 $38.9B,得到 EV 約 $300B,扣掉市值 $257B,反推淨負債約 $43B 量級(這是推估值,不是公司揭露數)。連四季零回購最直白的解讀是優先降槓桿。這有兩層意涵:一,過去兩年的 EPS 成長沒有靠縮股數,是乾淨的;二,一旦回購重啟,年化 $4B 約等於市值的 1.6%,那是目前還沒進共識模型的額外槓桿——但它什麼時候來,我們沒有線索。</p><h2>情境:以下一財年共識 EPS 23.57 為 base</h2><p>Base($23.57,現價 20.2 倍):營收年增 5–6%(接近 Q4 共識隱含值),毛利率守在 72% 附近,營益率 33–34%,回購維持零,GAAP 與非 GAAP 的每股差距大致維持在 6 左右。注意賣方目標價中值 422.5 比現價低約 11%,離散度極大(高 550、低 230),意思是他們接受這組 EPS、但不接受 20 倍。</p><p>Bear(−13%,約 $20.5,對應現價 23.2 倍):營收年增掉到 +2%,成熟產品線的生物相似藥侵蝕與支付方議價同步到位;毛利率 73% → 71%,費用不減,營益率回到 31%。機械推算:營收低 3–4 個百分點、營益率低約 250–300bps,營業利益約 −11%,固定的利息費用再放大到 EPS 約 −13%。這組假設不需要任何突發事件,只要把 2026 的營益率當成週期高點。若此時市場同步把倍數壓到 18–20 倍,價格區間約 $369–410。</p><p>Bull(+13%,約 $26.6,對應現價 17.9 倍):營收年增維持 8–9%(延續 Q2 +10%、Q3 +8%),毛利率守住 73%,營益率再進到 36%,同時去槓桿告一段落、回購以年化約 $4B 重啟(首年股數貢獻約 1%)。機械推算營業利益約 +12%,經利息與股數效果放大後 EPS 約 +13%。這等於 2/2 的 2027 財測中點直接開在 24.5 以上,共識 23.57 與 25.18 被迫一起上修。</p><p>我們的合理前瞻本益比落在 18–21 倍,取中點 20 倍,對應約 $471,與現價 475.54 幾乎貼齊。這不是「便宜」或「貴」的結論,是「現價已經付完 base」的結論:上檔要靠財測驗證,下檔的緩衝很薄。相對來說,我們更傾向把 2/2 當成確認或否證的事件,而不是事前建立方向性部位的理由。</p><h2>Steelman:空方最強的三刀,我們擋得住一刀半</h2><p>空方第一刀,也是我們擋不住的那刀:用共識自己的口徑,這家公司過去一年 EPS 只成長 6%、下一年隱含 +1.7%、再下一年 +6.8%,而股價付了 20.2 倍。對這種成長,20 倍不便宜。我們的回應只有三個理由——GAAP 正在向非 GAAP 收斂、FCF 殖利率 3.7%、回購這個尚未啟動的選項——但如果 2/2 的調節表顯示每股差距重新擴大,或差額主要來自持續性的重組與減損,那 TTM 的 27.4 倍才是真實倍數,這刀我們打不倒。</p><p>空方第二刀:賣方中值目標價 422.5 低於現價約 11%,六家評等裡 HSBC Hold、Mizuho Neutral、Barclays Equal Weight 三家持平,對上 UBS Buy、Wells Fargo Overweight、Piper Sandler Overweight 三家偏多。這不是情緒,是一群看得到細項模型的人算完之後拒絕給現價。回應:目標價中值落後股價是常態,230 到 550 的離散度說明分歧在假設而不在算術;但若 2/2 財測中點確認在 23.5 附近,中值就不是落後,是對的。這刀有效。</p><p>空方第三刀:季度波動極大,2025Q1 營益率只有 14.5%,2026Q1 也只有 30.9%,Q1 結構性偏弱。就算 Q4 守住 33%,2027Q1 也可能立刻破功。回應:我們擋得住一半——Q2、Q3 連兩季站上 35% 以上,單季異常比較難解釋連續性;所以我們看的是連續性門檻(毛利率連三季 ≥72%),而不是假設營益率停在 35.8%。</p><p>反過來,多方最強的一刀我們也打不倒算術:八季全超標、平均約 11%,如果 2027 再超標 10%,實際 EPS 會落在 25.9 附近,現價只有 18.4 倍。我們只能指出兩點——超標幅度 2026 已從 11.7% 降到 10.8%,而且現價已經在賣方中值之上 11%,代表一部分的「習慣性超標」已經被付過費了。靠再超標一次推動股價,邊際效用在遞減。</p><h2>我們可能錯在哪</h2><p>第一,口徑收斂可能只是會計現象。如果那 5.94 的每股差額主要是收購無形資產攤銷,它會隨攤提年限自然遞減,跟真實獲利能力無關,我們「收斂等於品質改善」的推論就只是在描述記帳表。這是我們最可能錯的一點,也是財報當天第一件該翻的表。</p><p>第二,我們沒有產品別資料。看不到 Enbrel、Neulasta、Prolia、Xgeva、Otezla 各自的侵蝕曲線,只能看到營收 YoY 從 +10% 到 +8% 再到共識的 +6%。這條斜率可能在某個產品專利到期後突然變陡,也可能被我們看不到的新產品放量抵銷——兩種情況都會讓我們這套「營收鈍化、利潤率撐場」的框架抓錯重點。</p><p>第三,賠率結構本身是不對稱的。現價已在賣方中值目標之上約 11%,如果財測如我們預期偏強,上檔反應可能遠小於 EPS 的上修幅度;若財測偏弱,下檔反應會不成比例地大。方向看對也不一定賺得到錢,這是我們傾向事後再動作的主要原因。</p>
+
+  <h2>情境 EPS 與對應本益比</h2>
+  <div class="card"><div class="cardhd">下一財年 EPS · bear / base / bull(本文估算)</div><div id="scen" class="chart sm"></div></div>
+  <table><thead><tr><th>情境</th><th>EPS</th><th>現價 $475.54 對應本益比</th><th>20× 合理價</th><th style="text-align:left">假設</th></tr></thead><tbody>
+    <tr><td>Bear</td><td>$20.51</td><td>23×</td><td>$410</td><td style="text-align:left">營收年增從共識隱含的 5–6% 降到約 +2%(成熟產品線的生物相似藥侵蝕與支付方議價同步到位),毛利率 73% → 71%,費用不減,營益率由 35.8% 回落至 31%,回購維持零。機械推算:營收低 3–4 個百分點搭配營益率低約 250–300bps,營業利益約 −11%,固定利息費用再放大至 EPS 約 −13%,即約 $20.5;以現價計為 23.2 倍。不需任何突發事件,只要 2026 的營益率是週期高點。</td></tr>
+    <tr><td><b>Base</b>(賣方共識)</td><td><b>$23.57</b></td><td>20×</td><td>$471</td><td style="text-align:left">下一財年共識 EPS</td></tr>
+    <tr><td>Bull</td><td>$26.64</td><td>18×</td><td>$533</td><td style="text-align:left">營收年增維持 8–9%(延續 Q2 +10%、Q3 +8%),毛利率守住 73%,營益率再升至 36%,且去槓桿告一段落、回購以年化約 $4B 重啟(約市值 1.6%,首年股數貢獻約 1%)。機械推算營業利益約 +12%,經利息與股數效果後 EPS 約 +13%,即約 $26.6,現價 17.9 倍;等同 2/2 財測中點開在 24.5 以上,逼迫共識 23.57 與 25.18 一起上修。</td></tr>
+  </tbody></table>
+  <p class="mut" style="font-size:.85rem">合理本益比 20× 的理由:共識口徑 EPS 過去一年只成長約 6%(21.87 → 23.18)、下一年隱含 +1.7%、再下一年 +6.8%,這種成長撐不起 25 倍;但 FCF 殖利率 3.7%、ROIC 14%、股利僅佔自由現金流 56%,且回購尚未啟動,也不該只給 17 倍。我們取 18–21 倍區間的中點 20 倍,對應約 $471,與現價 475.54 幾乎相同——意思是現價已付完 base,而不是便宜或貴。。賣方目標價 中值 $422.5(高 $550 / 低 $230)。</p>
+
+  <h2>財報 vs 共識(EPS)</h2>
+  <table><thead><tr><th>公布日</th><th>共識</th><th>實際</th><th>差距</th></tr></thead><tbody><tr><td>2026-11-03</td><td>5.79</td><td>6.45</td><td class='pos'>+11.4%</td></tr><tr><td>2026-08-04</td><td>5.62</td><td>6.29</td><td class='pos'>+11.9%</td></tr><tr><td>2026-04-30</td><td>4.77</td><td>5.15</td><td class='pos'>+8.0%</td></tr><tr><td>2026-02-03</td><td>4.73</td><td>5.29</td><td class='pos'>+11.8%</td></tr><tr><td>2025-11-04</td><td>5.02</td><td>5.64</td><td class='pos'>+12.4%</td></tr><tr><td>2025-08-05</td><td>5.28</td><td>6.02</td><td class='pos'>+14.0%</td></tr><tr><td>2025-05-01</td><td>4.27</td><td>4.9</td><td class='pos'>+14.8%</td></tr><tr><td>2025-02-04</td><td>5.04</td><td>5.31</td><td class='pos'>+5.4%</td></tr></tbody></table>
+
+  <h2>要盯什麼(可對帳)</h2>
+  <table><thead><tr><th>訊號</th><th>門檻</th><th style="text-align:left">意義</th></tr></thead><tbody><tr><td>GAAP 到非 GAAP 調節表</td><td>每股差距 &lt;5.94 且差額以無形資產攤銷為主</td><td style='text-align:left'>差距繼續收斂、且非攤銷類調整項佔比下降,支持「兩本帳正在合攏」;若差距回到 7 以上或出現持續性重組/減損,TTM 的 27.4 倍才是真實倍數</td></tr><tr><td>2026Q4 營益率</td><td>≥33%(Q3 35.8%,去年同期 27.6%)</td><td style='text-align:left'>守住代表營益率改善偏結構性;跌破 30% 則比較像費用時間差</td></tr><tr><td>2027 全年 EPS 財測中點</td><td>≥24.5 為多方驗證;≤23.0 為我們錯</td><td style='text-align:left'>直接對決共識 23.57 隱含的「比滾動實際 23.18 只多 1.7%」假設,是這次資訊量最大的一格</td></tr><tr><td>Q4 營收 vs 共識 $10.46B</td><td>&lt;$10.2B(YoY &lt;+3.5%)亮紅燈</td><td style='text-align:left'>區分成熟產品線是溫和滑坡(8% → 6%)還是侵蝕加速</td></tr><tr><td>單季庫藏股金額</td><td>任何單季 &gt;$1B(近四季合計 $0.0B)</td><td style='text-align:left'>去槓桿告一段落的信號(以 EV/Sales 反推淨負債約 $43B),股數開始反向貢獻 EPS</td></tr><tr><td>毛利率連續性</td><td>連三季 ≥72%</td><td style='text-align:left'>驗證產品組合與定價是否真的改變,而非 2025Q4 跳到 72.9% 之後的延續效應</td></tr></tbody></table>
+  <div class="steel"><h3>可證偽的論點</h3><p>我們認為 2/2 公布的 2027 全年 EPS 財測中點會落在 23.5–24.5 區間的上半部、Q4 營益率守在 33% 以上,且 GAAP 與非 GAAP 的每股差距小於 5.94;若財測中點 ≤23.0、Q4 營益率跌破 30%,或該差距重新擴大到 7 以上,就是我們錯了,20.2 倍的前瞻估值應向賣方中值 422.5 的方向收斂。</p></div>
+
+  <div class="foot">資料來源:FMP(季報表、現金流、TTM 指標、共識目標價與評等、財報 vs 共識、年度 EPS 共識,2026-12-21);公司簡介 FMP profile;新聞 Google News(近 14 天):<a href='https://news.google.com/rss/articles/CBMimAFBVV95cUxPU043Y2ZzdlVJMWhEQkdhajhWUW9sUTRKZkc2MEhqajIzYkhwWlJKTTBuZFZUWF9rTV9TNW5wYk11ZkMwUERvNVN3TFFGY3ozNkdTTTZSRmdCMFBlQndVVERhN0tULTNpZW53eXFSdUoyMHZDZmlfcFBycTdOVXBvVXltd3JHd3AwOXYzbnB4cnlxczBsTHpWYw?oc=5'>Amarin (AMRN) Stock Fair Value Falls After JPMorgan Turns Mo</a>(Yahoo Finance 12-20) · <a href='https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GYUxOcDBRN254RnV6YXRFR3Bfb0xHNnJoSTNfcGRhWVpuSktqRlY5Snd6dERzOGRJbmlCcGhabms4ZTRyNTN1eXkza1hsSXpkZkJUM0lHb1RVWE9IYkZQdmlOa1F5QQ?oc=5'>AMGN Dec 2026 432.500 call (AMGN261224C00432500) Stock Price</a>(Yahoo! Finance Canada 12-20) · <a href='https://news.google.com/rss/articles/CBMibkFVX3lxTE5HX3ZLX3BWbkl1aEl4S1M3RURkNDVrLVhoM3Vhc1h3YjI5VDJRWnBiMXR4QWNDbE9tUXpmUmNBS0I1RjEzLWZrN25zemNCd1lmcW1PTkJXbFNWaTRrakdxaEpUWGtoaU1RVVAwS3NB?oc=5'>AMGN Dec 2026 422.500 call (AMGN261224C00422500) Interactive</a>(Yahoo! Finance Canada 12-20) · <a href='https://news.google.com/rss/articles/CBMibkFVX3lxTE45TjlheVQ4OFdNRHF3QXJpYnRRZ25pTjBiLVJHakhjUmNvQTJIWVhXSThSTUxqay1OX2daQ0d5ems1bTRJMmhnM1c4bDRwVVFnNjBKZDV1V1ZNUHl0OTVrQ3VyM2p2a0NfLUJic2NB?oc=5'>AMGN Jan 2027 570.000 call (AMGN270108C00570000) interactive</a>(Yahoo Finance UK 12-20) · <a href='https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HOHctNnU0dWs1OWpJMzBDb0dic3g2ZklRWllEemtFa1lxTEZHTDRGR0JOeFU0T01jVjg5OVVQOXpSbVFFckhiei1NV2NPclRwaFZqWDJ1WlYxZHRxZWVKN2R0WnNzZw?oc=5'>AMGN Dec 2026 555.000 put (AMGN261224P00555000) Stock Price,</a>(Yahoo! Finance Canada 12-20) · <a href='https://news.google.com/rss/articles/CBMibkFVX3lxTE5RbmpXaDdFRjlmbF8tUUhTRF84MFNMZGhqNEtfSUtBUHpJNTlCaTFOQnQ4SHRLbWZITWFYUDhJNEVmVmZzUkVhczZ6bVY1bTFtaTR3WHpfTkdvekRtUGZKM3VPd084T3Q0X1FSQkhn?oc=5'>AMGN Dec 2026 555.000 put (AMGN261224P00555000) interactive </a>(Yahoo Finance UK 12-20)。
+    文字由 Blue Morpho 研究引擎(Claude)依上列資料撰寫,經第二輪對抗審稿(修正 11 處);情境與合理本益比為估計。非投資建議。</div>
+</div>
+<script>
+const V=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const MONO='"JetBrains Mono","SF Mono",monospace';
+const TIP={backgroundColor:V('--panel'),borderColor:V('--line'),textStyle:{color:V('--tx2'),fontFamily:MONO,fontSize:11}};
+function mk(id){const c=echarts.init(document.getElementById(id),null,{renderer:'canvas'});window.addEventListener('resize',()=>c.resize());return c;}
+mk('qchart').setOption({backgroundColor:'transparent',grid:{left:44,right:44,top:20,bottom:30},tooltip:Object.assign({trigger:'axis'},TIP),
+  xAxis:{type:'category',data:["2024Q4", "2025Q1", "2025Q2", "2025Q3", "2025Q4", "2026Q1", "2026Q2", "2026Q3"],axisLabel:{color:V('--mut'),fontFamily:MONO,fontSize:10},axisLine:{lineStyle:{color:V('--line')}}},
+  yAxis:[{type:'value',name:'$B',axisLabel:{color:V('--mut'),fontFamily:MONO,fontSize:9},splitLine:{lineStyle:{color:V('--panel')}}},
+         {type:'value',name:'GM%',min:30,max:70,axisLabel:{color:V('--mut'),fontFamily:MONO,fontSize:9,formatter:'{value}%'},splitLine:{show:false}}],
+  series:[{name:'營收 $B',type:'bar',data:[9.09, 8.15, 9.17, 9.56, 9.87, 8.62, 10.05, 10.37],itemStyle:{color:V('--cy'),borderRadius:[3,3,0,0]},barWidth:18},
+          {name:'毛利率',type:'line',yAxisIndex:1,data:[65.7, 63.6, 67.2, 67.8, 72.9, 68.2, 72.0, 73.1],itemStyle:{color:V('--gr')},lineStyle:{width:2},symbol:'circle'}]});
+mk('scen').setOption({backgroundColor:'transparent',grid:{left:44,right:14,top:16,bottom:28},tooltip:Object.assign({trigger:'axis',valueFormatter:v=>'$'+v},TIP),
+  xAxis:{type:'category',data:['Bear','Base','Bull'],axisLabel:{color:V('--tx2'),fontFamily:MONO,fontSize:11},axisLine:{lineStyle:{color:V('--line')}}},
+  yAxis:{type:'value',axisLabel:{color:V('--mut'),fontFamily:MONO,fontSize:9,formatter:'${value}'},splitLine:{lineStyle:{color:V('--panel')}}},
+  series:[{type:'bar',data:[{value:20.51,itemStyle:{color:V('--rd')}},{value:23.57,itemStyle:{color:V('--cy')}},{value:26.64,itemStyle:{color:V('--gr')}}],
+           barWidth:36,itemStyle:{borderRadius:[3,3,0,0]},label:{show:true,position:'top',color:V('--tx2'),fontFamily:MONO,fontSize:11,formatter:p=>'$'+p.value}}]});
+</script></body></html>

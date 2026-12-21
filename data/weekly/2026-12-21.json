@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-21",
+  "headline": "波動率指標退回正常水位,雲端基建與 AI 軟體接住買盤",
+  "theme": "Cybersecurity",
+  "regime": "neutral",
+  "picks": [
+    {
+      "symbol": "AMGN",
+      "name": "Amgen Inc.",
+      "tier": "enter",
+      "theme": "Biotech — Obesity / GLP-1",
+      "rsi": 56.1,
+      "ma_stack": "bullish",
+      "price": 475.54,
+      "business": "Amgen Inc. discovers, develops, manufactures, and delivers human therapeutics worldwide. The company's principal products include Enbrel for the treatment of rheumatoid arthritis, plaque psoriasis, and psoriatic arthritis; Otezla for the t…",
+      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。 技術面呈現「uptrend, near highs」，MA 結構為 <strong>bullish</strong>，RSI 56.5。",
+      "rr": null
+    },
+    {
+      "symbol": "BMRN",
+      "name": "BioMarin Pharmaceutical Inc.",
+      "tier": "ready",
+      "theme": "Biotech — Oncology",
+      "rsi": 53.9,
+      "ma_stack": "bullish",
+      "price": 65.35,
+      "business": "BioMarin Pharmaceutical Inc., a biotechnology company, engages in the development and commercialization of therapies for life-threatening rare diseases and medical conditions in the United States, Europe, Latin America, the Middle East, th…",
+      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。",
+      "rr": null
+    },
+    {
+      "symbol": "VEEV",
+      "name": "Veeva Systems Inc.",
+      "tier": "ready",
+      "theme": "Healthcare AI / Digital Health",
+      "rsi": 44.9,
+      "ma_stack": "mixed",
+      "price": 270.53,
+      "business": "Veeva Systems Inc. provides cloud-based software for the life sciences industry in North America, Europe, the Asia Pacific, the Middle East, Africa, and Latin America. The company offers Veeva Commercial Cloud comprising Veeva Vault CRM Su…",
+      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 近期出現高 confidence 的多方催化新聞，是觸發追蹤的重要因素。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。",
+      "rr": null
+    },
+    {
+      "symbol": "AMZN",
+      "name": "亞馬遜",
+      "tier": "ready",
+      "theme": "Cloud Infrastructure",
+      "rsi": 57.1,
+      "ma_stack": "bullish",
+      "price": 264.38,
+      "business": "電商 + AWS 雲服務;Trainium 自研 AI 晶片(透過 MRVL 代工)。",
+      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。",
+      "rr": null
+    },
+    {
+      "symbol": "AVGO",
+      "name": "博通",
+      "tier": "ready",
+      "theme": "AI Compute",
+      "rsi": 67.5,
+      "ma_stack": "mixed",
+      "price": 391.05,
+      "business": "客製化 AI ASIC(Google TPU)+ 網通/儲存 IC;VMware 軟體業務正在改造。",
+      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。",
+      "rr": null
+    },
+    {
+      "symbol": "CDNS",
+      "name": "Cadence Design Systems, Inc.",
+      "tier": "ready",
+      "theme": "AI Software",
+      "rsi": 57.6,
+      "ma_stack": "mixed",
+      "price": 324.33,
+      "business": "Cadence Design Systems, Inc. develops computational, AI-driven software, hardware, and silicon intellectual property products and solutions. The company offers functional verification services, such as Jasper, a formal verification platfor…",
+      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 近期出現高 confidence 的多方催化新聞，是觸發追蹤的重要因素。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。",
+      "rr": null
+    }
+  ],
+  "sell_signals": {},
+  "policy": [
+    {
+      "topic": "川普 × 個股機會",
+      "title": "US stocks rally, powered by tech shares",
+      "summary_zh": "路透報導美股由科技權值股帶動走高,風險偏好回升。這與本期波動率退回正常水位的盤面一致,但領漲集中在少數大型股。",
+      "source": "Reuters"
+    },
+    {
+      "topic": "川普 × 個股機會",
+      "title": "Trump discloses 21,000 securities trades during first year in office - ABC News",
+      "summary_zh": "ABC News 報導川普揭露其任內第一年的大量證券交易紀錄,市場關注點在於政策制定者的持股揭露與利益衝突爭議。對產業基本面無直接影響。",
+      "source": "ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+      "topic": "政策 / 立法",
+      "title": "Palantir Among Early Winners From Congress' Stop-Gap Funding Bill",
+      "summary_zh": "美國國會通過短期撥款法案,資料分析業者 Palantir 被點名為早期受惠者,顯示政府標案預算在停擺風險解除後重新流動。",
+      "source": "Investor's Business Daily"
+    },
+    {
+      "topic": "地緣 / 國際 / 能源",
+      "title": "Trump Calls TSMC’s Taiwan Chips “Made in China”",
+      "summary_zh": "川普將台積電在台灣生產的晶片稱為中國製造,等於把產地認定重新推上檯面,是半導體鏈關稅風險的新變數。",
+      "source": "24/7 Wall St."
+    },
+    {
+      "topic": "地緣 / 國際 / 能源",
+      "title": "Missed Out On TSMC's Run? Here's The Bet Holders Made",
+      "summary_zh": "Webull 討論錯過台積電這波漲勢的投資人,市場開始找尋同一條鏈上還未反映的環節,焦點轉向設計工具與設備端。",
+      "source": "Webull"
+    }
+  ],
+  "themes": [
+    "Cybersecurity",
+    "Defense",
+    "Biotech — Obesity / GLP-1",
+    "Cloud Infrastructure",
+    "Biotech — Oncology",
+    "AI Software",
+    "Gaming",
+    "Healthcare AI / Digital Health"
+  ],
+  "themes_detail": [
+    {
+      "theme": "Cybersecurity",
+      "score": 15.91,
+      "heat": 1.0,
+      "as_of": "2026-12-21",
+      "stale": false,
+      "label": "1.00（2026-12-21）"
+    },
+    {
+      "theme": "Defense",
+      "score": 5.99,
+      "heat": 0.376,
+      "as_of": "2026-12-21",
+      "stale": false,
+      "label": "0.38（2026-12-21）"
+    },
+    {
+      "theme": "Biotech — Obesity / GLP-1",
+      "score": 5.67,
+      "heat": 0.356,
+      "as_of": "2026-12-21",
+      "stale": false,
+      "label": "0.36（2026-12-21）"
+    },
+    {
+      "theme": "Cloud Infrastructure",
+      "score": 5.54,
+      "heat": 0.348,
+      "as_of": "2026-12-21",
+      "stale": false,
+      "label": "0.35（2026-12-21）"
+    },
+    {
+      "theme": "Biotech — Oncology",
+      "score": 5.35,
+      "heat": 0.336,
+      "as_of": "2026-12-21",
+      "stale": false,
+      "label": "0.34（2026-12-21）"
+    },
+    {
+      "theme": "AI Software",
+      "score": 5.13,
+      "heat": 0.322,
+      "as_of": "2026-12-21",
+      "stale": false,
+      "label": "0.32（2026-12-21）"
+    },
+    {
+      "theme": "Gaming",
+      "score": 4.04,
+      "heat": 0.254,
+      "as_of": "2026-12-21",
+      "stale": false,
+      "label": "0.25（2026-12-21）"
+    },
+    {
+      "theme": "Healthcare AI / Digital Health",
+      "score": 3.5,
+      "heat": 0.22,
+      "as_of": "2026-12-21",
+      "stale": false,
+      "label": "0.22（2026-12-21）"
+    }
+  ],
+  "stats": {
+    "n_picks": 6,
+    "n_themes": 8,
+    "journal_total": 657
+  },
+  "_note": "entry/alpha/vol 未提供(歷史不足)。"
+}

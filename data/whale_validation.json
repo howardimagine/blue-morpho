@@ -1,82 +1,19 @@
 {
   "as_of": "2026-11-16",
   "n_whales": 19,
-  "generated_at": "2026-12-14T00:42:35+00:00",
+  "generated_at": "2026-12-21T00:38:23+00:00",
   "stocks": [
     {
-      "symbol": "EW",
-      "name": "Edwards Lifesciences Corporatio",
-      "theme": "Medical Devices",
-      "signal": "split",
-      "holders": 4,
-      "increased": 2,
-      "reduced": 2,
-      "new_pos": 0,
-      "closed_pos": 0,
-      "total_held_usd": 273902515,
-      "total_held_fmt": "$274M",
-      "whales_fmt": "Andreas Halvorsen $235M 加碼 · 達利歐 Dalio $36M 加碼 · 索羅斯 Soros $3M 減碼 · 木頭姐 Cathie Wood <$1M 減碼",
-      "ownership_pct": null,
-      "ownership_delta_pt": null,
-      "holders_delta": null,
-      "whales": [
-        {
-          "name": "Andreas Halvorsen",
-          "value_usd": 234815658,
-          "action": "add"
-        },
-        {
-          "name": "達利歐 Dalio",
-          "value_usd": 35956832,
-          "action": "add"
-        },
-        {
-          "name": "索羅斯 Soros",
-          "value_usd": 3045931,
-          "action": "trim"
-        },
-        {
-          "name": "木頭姐 Cathie Wood",
-          "value_usd": 84094,
-          "action": "trim"
-        }
-      ]
-    },
-    {
-      "symbol": "EA",
-      "name": "Electronic Arts Inc.",
-      "theme": "Gaming",
-      "signal": "sell",
-      "holders": 0,
-      "increased": 0,
-      "reduced": 0,
-      "new_pos": 0,
-      "closed_pos": 1,
-      "total_held_usd": 0,
-      "total_held_fmt": "—",
-      "whales_fmt": "索羅斯 Soros — 清倉",
-      "ownership_pct": null,
-      "ownership_delta_pt": null,
-      "holders_delta": null,
-      "whales": [
-        {
-          "name": "索羅斯 Soros",
-          "value_usd": 0,
-          "action": "exit"
-        }
-      ]
-    },
-    {
-      "symbol": "GILD",
-      "name": "Gilead Sciences, Inc.",
-      "theme": "Biotech — Oncology",
+      "symbol": "AMGN",
+      "name": "Amgen Inc.",
+      "theme": "Biotech — Obesity / GLP-1",
       "signal": "buy",
       "holders": 1,
       "increased": 1,
       "reduced": 0,
       "new_pos": 0,
       "closed_pos": 0,
-      "total_held_usd": 47907502,
+      "total_held_usd": 48328229,
       "total_held_fmt": "$48M",
       "whales_fmt": "達利歐 Dalio $48M 加碼",
       "ownership_pct": null,
@@ -85,75 +22,193 @@
       "whales": [
         {
           "name": "達利歐 Dalio",
-          "value_usd": 47907502,
+          "value_usd": 48328229,
           "action": "add"
         }
       ]
     },
     {
-      "symbol": "COST",
-      "name": "Costco Wholesale Corporation",
-      "theme": "Defensive Compounders",
-      "signal": "split",
-      "holders": 1,
+      "symbol": "BMRN",
+      "name": "BioMarin Pharmaceutical Inc.",
+      "theme": "Biotech — Oncology",
+      "signal": "sell",
+      "holders": 3,
+      "increased": 1,
+      "reduced": 2,
+      "new_pos": 0,
+      "closed_pos": 1,
+      "total_held_usd": 908187157,
+      "total_held_fmt": "$908M",
+      "whales_fmt": "德魯肯米勒 Druckenmiller — 清倉 · Brad Gerstner $463M 減碼 · Andreas Halvorsen $430M 減碼 · 達利歐 Dalio $15M 加碼",
+      "ownership_pct": null,
+      "ownership_delta_pt": null,
+      "holders_delta": null,
+      "whales": [
+        {
+          "name": "德魯肯米勒 Druckenmiller",
+          "value_usd": 0,
+          "action": "exit"
+        },
+        {
+          "name": "Brad Gerstner",
+          "value_usd": 462659145,
+          "action": "trim"
+        },
+        {
+          "name": "Andreas Halvorsen",
+          "value_usd": 430390380,
+          "action": "trim"
+        },
+        {
+          "name": "達利歐 Dalio",
+          "value_usd": 15137632,
+          "action": "add"
+        }
+      ]
+    },
+    {
+      "symbol": "VEEV",
+      "name": "Veeva Systems Inc.",
+      "theme": "Healthcare AI / Digital Health",
+      "signal": "sell",
+      "holders": 0,
       "increased": 0,
       "reduced": 0,
       "new_pos": 0,
-      "closed_pos": 0,
-      "total_held_usd": 24166796,
-      "total_held_fmt": "$24M",
-      "whales_fmt": "達利歐 Dalio $24M 持有",
+      "closed_pos": 1,
+      "total_held_usd": 0,
+      "total_held_fmt": "—",
+      "whales_fmt": "達利歐 Dalio — 清倉",
       "ownership_pct": null,
       "ownership_delta_pt": null,
       "holders_delta": null,
       "whales": [
         {
           "name": "達利歐 Dalio",
-          "value_usd": 24166796,
+          "value_usd": 0,
+          "action": "exit"
+        }
+      ]
+    },
+    {
+      "symbol": "AMZN",
+      "name": "亞馬遜",
+      "theme": "Cloud Infrastructure",
+      "signal": "sell",
+      "holders": 12,
+      "increased": 3,
+      "reduced": 5,
+      "new_pos": 1,
+      "closed_pos": 1,
+      "total_held_usd": 12369671759,
+      "total_held_fmt": "$12.4B",
+      "whales_fmt": "Dan Loeb — 清倉 · Philippe Laffont $2.9B 持有 · 艾克曼 Ackman $2.4B 加碼 · Chase Coleman $2.3B 減碼 · Stephen Mandel $1.4B 新進 · 泰珀 Tepper $1.1B 減碼",
+      "ownership_pct": null,
+      "ownership_delta_pt": null,
+      "holders_delta": null,
+      "whales": [
+        {
+          "name": "Dan Loeb",
+          "value_usd": 0,
+          "action": "exit"
+        },
+        {
+          "name": "Philippe Laffont",
+          "value_usd": 2894632923,
+          "action": "hold"
+        },
+        {
+          "name": "艾克曼 Ackman",
+          "value_usd": 2385104083,
+          "action": "add"
+        },
+        {
+          "name": "Chase Coleman",
+          "value_usd": 2311877799,
+          "action": "trim"
+        },
+        {
+          "name": "Stephen Mandel",
+          "value_usd": 1394866773,
+          "action": "new"
+        },
+        {
+          "name": "泰珀 Tepper",
+          "value_usd": 1114946250,
+          "action": "trim"
+        },
+        {
+          "name": "Andreas Halvorsen",
+          "value_usd": 728201169,
+          "action": "trim"
+        },
+        {
+          "name": "Brad Gerstner",
+          "value_usd": 611005494,
           "action": "hold"
         }
       ]
     },
     {
-      "symbol": "GH",
-      "name": "Guardant Health, Inc.",
-      "theme": "Healthcare AI / Digital Health",
-      "signal": "split",
-      "holders": 2,
-      "increased": 1,
-      "reduced": 1,
+      "symbol": "AVGO",
+      "name": "博通",
+      "theme": "AI Compute",
+      "signal": "buy",
+      "holders": 5,
+      "increased": 2,
+      "reduced": 0,
       "new_pos": 0,
-      "closed_pos": 0,
-      "total_held_usd": 109037248,
-      "total_held_fmt": "$109M",
-      "whales_fmt": "木頭姐 Cathie Wood $108M 加碼 · 達利歐 Dalio <$1M 減碼",
+      "closed_pos": 1,
+      "total_held_usd": 3750962084,
+      "total_held_fmt": "$3.8B",
+      "whales_fmt": "泰珀 Tepper — 清倉 · Philippe Laffont $2.3B 加碼 · Chase Coleman $616M 持有 · 達利歐 Dalio $462M 持有 · 木頭姐 Cathie Wood $275M 加碼 · 索羅斯 Soros $57M 持有",
       "ownership_pct": null,
       "ownership_delta_pt": null,
       "holders_delta": null,
       "whales": [
         {
-          "name": "木頭姐 Cathie Wood",
-          "value_usd": 108295449,
+          "name": "泰珀 Tepper",
+          "value_usd": 0,
+          "action": "exit"
+        },
+        {
+          "name": "Philippe Laffont",
+          "value_usd": 2341190574,
           "action": "add"
         },
         {
+          "name": "Chase Coleman",
+          "value_usd": 616009034,
+          "action": "hold"
+        },
+        {
           "name": "達利歐 Dalio",
-          "value_usd": 741799,
-          "action": "trim"
+          "value_usd": 461725648,
+          "action": "hold"
+        },
+        {
+          "name": "木頭姐 Cathie Wood",
+          "value_usd": 274672400,
+          "action": "add"
+        },
+        {
+          "name": "索羅斯 Soros",
+          "value_usd": 57364428,
+          "action": "hold"
         }
       ]
     },
     {
-      "symbol": "GEHC",
-      "name": "GE HealthCare Technologies Inc.",
-      "theme": "Healthcare AI / Digital Health",
+      "symbol": "CDNS",
+      "name": "Cadence Design Systems, Inc.",
+      "theme": "AI Software",
       "signal": "sell",
       "holders": 1,
       "increased": 0,
       "reduced": 1,
       "new_pos": 0,
       "closed_pos": 0,
-      "total_held_usd": 967999,
+      "total_held_usd": 346364,
       "total_held_fmt": "<$1M",
       "whales_fmt": "達利歐 Dalio <$1M 減碼",
       "ownership_pct": null,
@@ -162,7 +217,7 @@
       "whales": [
         {
           "name": "達利歐 Dalio",
-          "value_usd": 967999,
+          "value_usd": 346364,
           "action": "trim"
         }
       ]

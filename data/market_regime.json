@@ -1,7 +1,7 @@
 {
  "schema": "market_regime/v1",
- "as_of": "2026-12-17",
- "generated_at": "2026-12-19T05:40:20+08:00",
+ "as_of": "2026-12-18",
+ "generated_at": "2026-12-21T08:30:07+08:00",
  "state": "偏空",
  "reason": null,
  "legs": {
@@ -20,7 +20,7 @@
  "source": {
   "name": "ridewell",
   "file": "stock-radar/data/lev_rotation/watch_state.json",
-  "date": "2026-12-17"
+  "date": "2026-12-18"
  },
  "generator": "stock-radar/scripts/market_regime.py",
  "stale_after_days": 5

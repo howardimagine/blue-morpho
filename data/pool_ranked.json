@@ -1,63 +1,153 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "method": "完整掃描宇宙(全產業)。分數 = 品質底分(0–1):技術面(均線×RSI×距高×動能)+ 基本面(成長/品質/估值),每產業由高到低排。● 近期推薦 = 引擎近三期曾選入(與分數獨立的標籤,代表輪動選股)· 潛力 = 同主題達標未入選。",
   "themes": [
     {
-      "theme": "Biotech — Oncology",
-      "n": 8,
-      "rs_1m": 10.24,
-      "rs_3m": 8.14,
-      "news_7d": 35,
+      "theme": "Cloud Infrastructure",
+      "n": 9,
+      "rs_1m": 5.05,
+      "rs_3m": 8.91,
+      "news_7d": 59,
       "stocks": [
         {
-          "symbol": "EXEL",
-          "name": "Exelixis, Inc.",
-          "composite": 0.847,
+          "symbol": "CSCO",
+          "name": "Cisco Systems, Inc.",
+          "composite": 0.874,
           "score_kind": "base",
           "is_recent": true,
           "is_watch": false,
           "rank": 1
         },
         {
-          "symbol": "AMGN",
-          "name": "Amgen Inc.",
-          "composite": 0.845,
+          "symbol": "ANET",
+          "name": "Arista Networks, Inc.",
+          "composite": 0.836,
           "score_kind": "base",
           "is_recent": true,
           "is_watch": false,
           "rank": 2
         },
         {
-          "symbol": "GILD",
-          "name": "Gilead Sciences, Inc.",
-          "composite": 0.808,
+          "symbol": "AMZN",
+          "name": "亞馬遜",
+          "composite": 0.691,
           "score_kind": "base",
           "is_recent": true,
           "is_watch": false,
           "rank": 3
         },
         {
-          "symbol": "REGN",
-          "name": "REGN",
-          "composite": 0.756,
+          "symbol": "NTAP",
+          "name": "NTAP",
+          "composite": 0.679,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 4
         },
         {
-          "symbol": "VRTX",
-          "name": "VRTX",
-          "composite": 0.628,
+          "symbol": "EQIX",
+          "name": "Equinix, Inc.",
+          "composite": 0.652,
           "score_kind": "base",
           "is_recent": false,
+          "is_watch": true,
+          "rank": 5
+        },
+        {
+          "symbol": "DLR",
+          "name": "Digital Realty Trust, Inc.",
+          "composite": 0.566,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": true,
+          "rank": 6
+        },
+        {
+          "symbol": "MSFT",
+          "name": "微軟",
+          "composite": 0.489,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 7
+        },
+        {
+          "symbol": "GOOG",
+          "name": "Alphabet",
+          "composite": 0.396,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": true,
+          "rank": 8
+        },
+        {
+          "symbol": "PSTG",
+          "name": "PSTG",
+          "composite": null,
+          "score_kind": null,
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "theme": "Biotech — Oncology",
+      "n": 8,
+      "rs_1m": 7.99,
+      "rs_3m": 3.51,
+      "news_7d": 52,
+      "stocks": [
+        {
+          "symbol": "AMGN",
+          "name": "Amgen Inc.",
+          "composite": 0.865,
+          "score_kind": "base",
+          "is_recent": true,
+          "is_watch": false,
+          "rank": 1
+        },
+        {
+          "symbol": "EXEL",
+          "name": "Exelixis, Inc.",
+          "composite": 0.851,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 2
+        },
+        {
+          "symbol": "REGN",
+          "name": "REGN",
+          "composite": 0.75,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 3
+        },
+        {
+          "symbol": "VRTX",
+          "name": "VRTX",
+          "composite": 0.67,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 4
+        },
+        {
+          "symbol": "GILD",
+          "name": "Gilead Sciences, Inc.",
+          "composite": 0.668,
+          "score_kind": "base",
+          "is_recent": true,
           "is_watch": false,
           "rank": 5
         },
         {
           "symbol": "BMRN",
           "name": "BioMarin Pharmaceutical Inc.",
-          "composite": 0.585,
+          "composite": 0.509,
           "score_kind": "base",
           "is_recent": true,
           "is_watch": false,
@@ -66,7 +156,7 @@
         {
           "symbol": "DNLI",
           "name": "Denali Therapeutics Inc.",
-          "composite": 0.461,
+          "composite": 0.409,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": true,
@@ -75,169 +165,7 @@
         {
           "symbol": "IMCR",
           "name": "Immunocore Holdings plc",
-          "composite": 0.307,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 8
-        }
-      ]
-    },
-    {
-      "theme": "Cybersecurity",
-      "n": 8,
-      "rs_1m": 16.88,
-      "rs_3m": 11.74,
-      "news_7d": 124,
-      "stocks": [
-        {
-          "symbol": "FTNT",
-          "name": "Fortinet",
-          "composite": 0.721,
-          "score_kind": "base",
-          "is_recent": true,
-          "is_watch": false,
-          "rank": 1
-        },
-        {
-          "symbol": "TENB",
-          "name": "Tenable Holdings, Inc.",
-          "composite": 0.716,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 2
-        },
-        {
-          "symbol": "S",
-          "name": "SentinelOne",
-          "composite": 0.616,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 3
-        },
-        {
-          "symbol": "PANW",
-          "name": "派拓網路",
-          "composite": 0.583,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 4
-        },
-        {
-          "symbol": "OKTA",
-          "name": "Okta, Inc.",
-          "composite": 0.554,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 5
-        },
-        {
-          "symbol": "ZS",
-          "name": "Zscaler",
-          "composite": 0.522,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 6
-        },
-        {
-          "symbol": "CRWD",
-          "name": "CrowdStrike",
-          "composite": 0.32,
-          "score_kind": "base",
-          "is_recent": true,
-          "is_watch": false,
-          "rank": 7
-        },
-        {
-          "symbol": "CYBR",
-          "name": "CYBR",
-          "composite": null,
-          "score_kind": null,
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 8
-        }
-      ]
-    },
-    {
-      "theme": "Medical Devices",
-      "n": 8,
-      "rs_1m": 3.56,
-      "rs_3m": 13.97,
-      "news_7d": 37,
-      "stocks": [
-        {
-          "symbol": "EW",
-          "name": "Edwards Lifesciences Corporatio",
-          "composite": 0.706,
-          "score_kind": "base",
-          "is_recent": true,
-          "is_watch": false,
-          "rank": 1
-        },
-        {
-          "symbol": "DXCM",
-          "name": "DexCom, Inc.",
-          "composite": 0.6,
-          "score_kind": "base",
-          "is_recent": true,
-          "is_watch": false,
-          "rank": 2
-        },
-        {
-          "symbol": "BSX",
-          "name": "Boston Scientific Corporation",
-          "composite": 0.571,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 3
-        },
-        {
-          "symbol": "ISRG",
-          "name": "Intuitive Surgical",
-          "composite": 0.492,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 4
-        },
-        {
-          "symbol": "MDT",
-          "name": "MDT",
-          "composite": 0.438,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 5
-        },
-        {
-          "symbol": "ABT",
-          "name": "Abbott Laboratories",
-          "composite": 0.394,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 6
-        },
-        {
-          "symbol": "PODD",
-          "name": "PODD",
-          "composite": 0.254,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 7
-        },
-        {
-          "symbol": "TNDM",
-          "name": "TNDM",
-          "composite": 0.169,
+          "composite": 0.297,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -248,23 +176,23 @@
     {
       "theme": "Healthcare AI / Digital Health",
       "n": 10,
-      "rs_1m": 3.56,
-      "rs_3m": 13.97,
-      "news_7d": 59,
+      "rs_1m": -1.65,
+      "rs_3m": 13.09,
+      "news_7d": 69,
       "stocks": [
         {
-          "symbol": "GEHC",
-          "name": "GE HealthCare Technologies Inc.",
-          "composite": 0.622,
+          "symbol": "GH",
+          "name": "Guardant Health, Inc.",
+          "composite": 0.625,
           "score_kind": "base",
           "is_recent": true,
           "is_watch": false,
           "rank": 1
         },
         {
-          "symbol": "DOCS",
-          "name": "Doximity, Inc.",
-          "composite": 0.529,
+          "symbol": "TEM",
+          "name": "TEM",
+          "composite": 0.587,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -273,43 +201,43 @@
         {
           "symbol": "ISRG",
           "name": "Intuitive Surgical",
-          "composite": 0.492,
+          "composite": 0.53,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 3
         },
         {
-          "symbol": "VEEV",
-          "name": "Veeva Systems Inc.",
-          "composite": 0.464,
+          "symbol": "DOCS",
+          "name": "Doximity, Inc.",
+          "composite": 0.529,
           "score_kind": "base",
           "is_recent": false,
-          "is_watch": true,
+          "is_watch": false,
           "rank": 4
         },
         {
-          "symbol": "GH",
-          "name": "Guardant Health, Inc.",
-          "composite": 0.46,
+          "symbol": "VEEV",
+          "name": "Veeva Systems Inc.",
+          "composite": 0.513,
           "score_kind": "base",
           "is_recent": true,
           "is_watch": false,
           "rank": 5
         },
         {
-          "symbol": "TEM",
-          "name": "TEM",
-          "composite": 0.399,
+          "symbol": "GEHC",
+          "name": "GE HealthCare Technologies Inc.",
+          "composite": 0.512,
           "score_kind": "base",
-          "is_recent": false,
+          "is_recent": true,
           "is_watch": false,
           "rank": 6
         },
         {
           "symbol": "NTRA",
           "name": "NTRA",
-          "composite": 0.359,
+          "composite": 0.397,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -318,7 +246,7 @@
         {
           "symbol": "RXRX",
           "name": "RXRX",
-          "composite": 0.327,
+          "composite": 0.297,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -339,7 +267,187 @@
           "composite": null,
           "score_kind": null,
           "is_recent": false,
+          "is_watch": false,
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "theme": "Cybersecurity",
+      "n": 8,
+      "rs_1m": 18.89,
+      "rs_3m": 19.15,
+      "news_7d": 123,
+      "stocks": [
+        {
+          "symbol": "FTNT",
+          "name": "Fortinet",
+          "composite": 0.813,
+          "score_kind": "base",
+          "is_recent": true,
+          "is_watch": false,
+          "rank": 1
+        },
+        {
+          "symbol": "OKTA",
+          "name": "Okta, Inc.",
+          "composite": 0.789,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 2
+        },
+        {
+          "symbol": "TENB",
+          "name": "Tenable Holdings, Inc.",
+          "composite": 0.722,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 3
+        },
+        {
+          "symbol": "PANW",
+          "name": "派拓網路",
+          "composite": 0.658,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 4
+        },
+        {
+          "symbol": "S",
+          "name": "SentinelOne",
+          "composite": 0.658,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 5
+        },
+        {
+          "symbol": "ZS",
+          "name": "Zscaler",
+          "composite": 0.625,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 6
+        },
+        {
+          "symbol": "CRWD",
+          "name": "CrowdStrike",
+          "composite": 0.529,
+          "score_kind": "base",
+          "is_recent": true,
+          "is_watch": false,
+          "rank": 7
+        },
+        {
+          "symbol": "CYBR",
+          "name": "CYBR",
+          "composite": null,
+          "score_kind": null,
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "theme": "AI Software",
+      "n": 15,
+      "rs_1m": 6.73,
+      "rs_3m": 3.47,
+      "news_7d": 124,
+      "stocks": [
+        {
+          "symbol": "PLTR",
+          "name": "Palantir",
+          "composite": 0.863,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 1
+        },
+        {
+          "symbol": "NET",
+          "name": "NET",
+          "composite": 0.603,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 2
+        },
+        {
+          "symbol": "SNPS",
+          "name": "SNPS",
+          "composite": 0.601,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 3
+        },
+        {
+          "symbol": "CDNS",
+          "name": "Cadence Design Systems, Inc.",
+          "composite": 0.565,
+          "score_kind": "base",
+          "is_recent": true,
+          "is_watch": false,
+          "rank": 4
+        },
+        {
+          "symbol": "MSFT",
+          "name": "微軟",
+          "composite": 0.489,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 5
+        },
+        {
+          "symbol": "ESTC",
+          "name": "Elastic N.V.",
+          "composite": 0.465,
+          "score_kind": "base",
+          "is_recent": false,
           "is_watch": true,
+          "rank": 6
+        },
+        {
+          "symbol": "CRM",
+          "name": "Salesforce, Inc.",
+          "composite": 0.42,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 7
+        },
+        {
+          "symbol": "ADBE",
+          "name": "Adobe Inc.",
+          "composite": 0.412,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 8
+        },
+        {
+          "symbol": "GOOG",
+          "name": "Alphabet",
+          "composite": 0.396,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": true,
+          "rank": 9
+        },
+        {
+          "symbol": "SNOW",
+          "name": "SNOW",
+          "composite": 0.388,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
           "rank": 10
         }
       ]
@@ -347,14 +455,14 @@
     {
       "theme": "Biotech — Obesity / GLP-1",
       "n": 5,
-      "rs_1m": 10.24,
-      "rs_3m": 8.14,
-      "news_7d": 100,
+      "rs_1m": 7.99,
+      "rs_3m": 3.51,
+      "news_7d": 107,
       "stocks": [
         {
           "symbol": "AMGN",
           "name": "Amgen Inc.",
-          "composite": 0.845,
+          "composite": 0.865,
           "score_kind": "base",
           "is_recent": true,
           "is_watch": false,
@@ -363,7 +471,7 @@
         {
           "symbol": "LLY",
           "name": "Eli Lilly",
-          "composite": 0.833,
+          "composite": 0.665,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -372,7 +480,7 @@
         {
           "symbol": "VKTX",
           "name": "VKTX",
-          "composite": 0.506,
+          "composite": 0.393,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -381,7 +489,7 @@
         {
           "symbol": "NVO",
           "name": "NVO",
-          "composite": 0.474,
+          "composite": 0.367,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -393,31 +501,571 @@
           "composite": 0.299,
           "score_kind": "base",
           "is_recent": false,
-          "is_watch": false,
+          "is_watch": true,
           "rank": 5
         }
       ]
     },
     {
-      "theme": "Gaming",
-      "n": 7,
-      "rs_1m": 8.18,
-      "rs_3m": 13.14,
-      "news_7d": 36,
+      "theme": "AI Compute",
+      "n": 24,
+      "rs_1m": null,
+      "rs_3m": null,
+      "news_7d": null,
       "stocks": [
         {
-          "symbol": "U",
-          "name": "U",
-          "composite": 0.792,
+          "symbol": "AMZN",
+          "name": "亞馬遜",
+          "composite": 0.691,
+          "score_kind": "base",
+          "is_recent": true,
+          "is_watch": false,
+          "rank": 1
+        },
+        {
+          "symbol": "AVGO",
+          "name": "博通",
+          "composite": 0.688,
+          "score_kind": "base",
+          "is_recent": true,
+          "is_watch": false,
+          "rank": 2
+        },
+        {
+          "symbol": "META",
+          "name": "Meta",
+          "composite": 0.644,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 3
+        },
+        {
+          "symbol": "AMD",
+          "name": "超微",
+          "composite": 0.615,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 4
+        },
+        {
+          "symbol": "WDC",
+          "name": "威騰電子",
+          "composite": 0.614,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 5
+        },
+        {
+          "symbol": "MU",
+          "name": "美光",
+          "composite": 0.595,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 6
+        },
+        {
+          "symbol": "ENTG",
+          "name": "英特格",
+          "composite": 0.581,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 7
+        },
+        {
+          "symbol": "KLAC",
+          "name": "科磊",
+          "composite": 0.519,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 8
+        },
+        {
+          "symbol": "ASML",
+          "name": "艾司摩爾",
+          "composite": 0.505,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 9
+        },
+        {
+          "symbol": "ORCL",
+          "name": "Oracle",
+          "composite": 0.493,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "theme": "AI Robotics / Automation",
+      "n": 9,
+      "rs_1m": null,
+      "rs_3m": null,
+      "news_7d": null,
+      "stocks": [
+        {
+          "symbol": "AMZN",
+          "name": "亞馬遜",
+          "composite": 0.691,
+          "score_kind": "base",
+          "is_recent": true,
+          "is_watch": false,
+          "rank": 1
+        },
+        {
+          "symbol": "ISRG",
+          "name": "Intuitive Surgical",
+          "composite": 0.53,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 2
+        },
+        {
+          "symbol": "ROK",
+          "name": "羅克韋爾自動化",
+          "composite": 0.488,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 3
+        },
+        {
+          "symbol": "FANUY",
+          "name": "發那科",
+          "composite": 0.466,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 4
+        },
+        {
+          "symbol": "TSLA",
+          "name": "特斯拉",
+          "composite": 0.437,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 5
+        },
+        {
+          "symbol": "ZBRA",
+          "name": "ZBRA",
+          "composite": 0.402,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 6
+        },
+        {
+          "symbol": "SYM",
+          "name": "SYM",
+          "composite": 0.387,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 7
+        },
+        {
+          "symbol": "TER",
+          "name": "泰瑞達",
+          "composite": 0.369,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 8
+        },
+        {
+          "symbol": "ABBNY",
+          "name": "ABB",
+          "composite": 0.36,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "theme": "Edge Computing / IoT",
+      "n": 9,
+      "rs_1m": null,
+      "rs_3m": null,
+      "news_7d": null,
+      "stocks": [
+        {
+          "symbol": "TXN",
+          "name": "TXN",
+          "composite": 0.778,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 1
         },
         {
+          "symbol": "AMZN",
+          "name": "亞馬遜",
+          "composite": 0.691,
+          "score_kind": "base",
+          "is_recent": true,
+          "is_watch": false,
+          "rank": 2
+        },
+        {
+          "symbol": "AAPL",
+          "name": "蘋果",
+          "composite": 0.606,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 3
+        },
+        {
+          "symbol": "ADI",
+          "name": "ADI",
+          "composite": 0.549,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 4
+        },
+        {
+          "symbol": "QCOM",
+          "name": "Qualcomm",
+          "composite": 0.523,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 5
+        },
+        {
+          "symbol": "NVDA",
+          "name": "輝達",
+          "composite": 0.49,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 6
+        },
+        {
+          "symbol": "MSFT",
+          "name": "微軟",
+          "composite": 0.489,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 7
+        },
+        {
+          "symbol": "ZBRA",
+          "name": "ZBRA",
+          "composite": 0.402,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 8
+        },
+        {
+          "symbol": "TRMB",
+          "name": "TRMB",
+          "composite": 0.266,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "theme": "Electrification / Power",
+      "n": 10,
+      "rs_1m": null,
+      "rs_3m": null,
+      "news_7d": null,
+      "stocks": [
+        {
+          "symbol": "WMB",
+          "name": "WMB",
+          "composite": 0.607,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 1
+        },
+        {
+          "symbol": "GEV",
+          "name": "GE Vernova",
+          "composite": 0.601,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 2
+        },
+        {
+          "symbol": "MYRG",
+          "name": "MYRG",
+          "composite": 0.576,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 3
+        },
+        {
+          "symbol": "PWR",
+          "name": "Quanta Services",
+          "composite": 0.557,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 4
+        },
+        {
+          "symbol": "ENB",
+          "name": "Enbridge Inc",
+          "composite": 0.504,
+          "score_kind": "base",
+          "is_recent": true,
+          "is_watch": false,
+          "rank": 5
+        },
+        {
+          "symbol": "VRT",
+          "name": "Vertiv",
+          "composite": 0.464,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 6
+        },
+        {
+          "symbol": "ABBNY",
+          "name": "ABB",
+          "composite": 0.36,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 7
+        },
+        {
+          "symbol": "HUBB",
+          "name": "HUBB",
+          "composite": 0.354,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 8
+        },
+        {
+          "symbol": "ETN",
+          "name": "伊頓",
+          "composite": 0.333,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 9
+        },
+        {
+          "symbol": "ENS",
+          "name": "EnerSys",
+          "composite": 0.311,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "theme": "Defense",
+      "n": 8,
+      "rs_1m": null,
+      "rs_3m": null,
+      "news_7d": null,
+      "stocks": [
+        {
+          "symbol": "PLTR",
+          "name": "Palantir",
+          "composite": 0.863,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 1
+        },
+        {
+          "symbol": "LMT",
+          "name": "LMT",
+          "composite": 0.643,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 2
+        },
+        {
+          "symbol": "GD",
+          "name": "General Dynamics Corporation",
+          "composite": 0.632,
+          "score_kind": "base",
+          "is_recent": true,
+          "is_watch": false,
+          "rank": 3
+        },
+        {
+          "symbol": "RTX",
+          "name": "RTX",
+          "composite": 0.613,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 4
+        },
+        {
+          "symbol": "HII",
+          "name": "Huntington Ingalls Industries, ",
+          "composite": 0.517,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 5
+        },
+        {
+          "symbol": "NOC",
+          "name": "NOC",
+          "composite": 0.426,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 6
+        },
+        {
+          "symbol": "AVAV",
+          "name": "AeroVironment, Inc.",
+          "composite": 0.299,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 7
+        },
+        {
+          "symbol": "KTOS",
+          "name": "KTOS",
+          "composite": 0.297,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "theme": "Medical Devices",
+      "n": 8,
+      "rs_1m": null,
+      "rs_3m": null,
+      "news_7d": null,
+      "stocks": [
+        {
+          "symbol": "EW",
+          "name": "Edwards Lifesciences Corporatio",
+          "composite": 0.668,
+          "score_kind": "base",
+          "is_recent": true,
+          "is_watch": false,
+          "rank": 1
+        },
+        {
+          "symbol": "DXCM",
+          "name": "DexCom, Inc.",
+          "composite": 0.609,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 2
+        },
+        {
+          "symbol": "BSX",
+          "name": "Boston Scientific Corporation",
+          "composite": 0.571,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 3
+        },
+        {
+          "symbol": "ISRG",
+          "name": "Intuitive Surgical",
+          "composite": 0.53,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 4
+        },
+        {
+          "symbol": "MDT",
+          "name": "MDT",
+          "composite": 0.487,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 5
+        },
+        {
+          "symbol": "ABT",
+          "name": "Abbott Laboratories",
+          "composite": 0.401,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 6
+        },
+        {
+          "symbol": "PODD",
+          "name": "PODD",
+          "composite": 0.292,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 7
+        },
+        {
+          "symbol": "TNDM",
+          "name": "TNDM",
+          "composite": 0.169,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "theme": "Gaming",
+      "n": 7,
+      "rs_1m": null,
+      "rs_3m": null,
+      "news_7d": null,
+      "stocks": [
+        {
           "symbol": "RBLX",
           "name": "RBLX",
-          "composite": 0.665,
+          "composite": 0.673,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 1
+        },
+        {
+          "symbol": "U",
+          "name": "U",
+          "composite": 0.67,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -426,7 +1074,7 @@
         {
           "symbol": "TTWO",
           "name": "TTWO",
-          "composite": 0.602,
+          "composite": 0.404,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -435,7 +1083,7 @@
         {
           "symbol": "LVS",
           "name": "LVS",
-          "composite": 0.432,
+          "composite": 0.394,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -471,470 +1119,74 @@
       ]
     },
     {
-      "theme": "Defensive Compounders",
-      "n": 6,
-      "rs_1m": 4.89,
-      "rs_3m": 13.98,
-      "news_7d": 39,
-      "stocks": [
-        {
-          "symbol": "PG",
-          "name": "PG",
-          "composite": 0.715,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 1
-        },
-        {
-          "symbol": "BRK.B",
-          "name": "波克夏",
-          "composite": 0.706,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 2
-        },
-        {
-          "symbol": "COST",
-          "name": "Costco Wholesale Corporation",
-          "composite": 0.694,
-          "score_kind": "base",
-          "is_recent": true,
-          "is_watch": false,
-          "rank": 3
-        },
-        {
-          "symbol": "WMT",
-          "name": "沃爾瑪",
-          "composite": 0.629,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 4
-        },
-        {
-          "symbol": "PGR",
-          "name": "PGR",
-          "composite": 0.628,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 5
-        },
-        {
-          "symbol": "TRV",
-          "name": "TRV",
-          "composite": 0.6,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 6
-        }
-      ]
-    },
-    {
-      "theme": "Cloud Infrastructure",
-      "n": 9,
+      "theme": "E-commerce / Marketplaces",
+      "n": 7,
       "rs_1m": null,
       "rs_3m": null,
       "news_7d": null,
       "stocks": [
-        {
-          "symbol": "CSCO",
-          "name": "Cisco Systems, Inc.",
-          "composite": 0.743,
-          "score_kind": "base",
-          "is_recent": true,
-          "is_watch": false,
-          "rank": 1
-        },
-        {
-          "symbol": "ANET",
-          "name": "Arista Networks, Inc.",
-          "composite": 0.656,
-          "score_kind": "base",
-          "is_recent": true,
-          "is_watch": false,
-          "rank": 2
-        },
         {
           "symbol": "AMZN",
           "name": "亞馬遜",
-          "composite": 0.544,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 3
-        },
-        {
-          "symbol": "EQIX",
-          "name": "Equinix, Inc.",
-          "composite": 0.456,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 4
-        },
-        {
-          "symbol": "MSFT",
-          "name": "微軟",
-          "composite": 0.444,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 5
-        },
-        {
-          "symbol": "NTAP",
-          "name": "NTAP",
-          "composite": 0.435,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 6
-        },
-        {
-          "symbol": "DLR",
-          "name": "Digital Realty Trust, Inc.",
-          "composite": 0.371,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 7
-        },
-        {
-          "symbol": "GOOG",
-          "name": "Alphabet",
-          "composite": 0.358,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 8
-        },
-        {
-          "symbol": "PSTG",
-          "name": "PSTG",
-          "composite": null,
-          "score_kind": null,
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 9
-        }
-      ]
-    },
-    {
-      "theme": "REIT — Telecom Infra",
-      "n": 3,
-      "rs_1m": null,
-      "rs_3m": null,
-      "news_7d": null,
-      "stocks": [
-        {
-          "symbol": "CCI",
-          "name": "Crown Castle Inc.",
-          "composite": 0.755,
+          "composite": 0.691,
           "score_kind": "base",
           "is_recent": true,
           "is_watch": false,
           "rank": 1
         },
         {
-          "symbol": "AMT",
-          "name": "美國電塔",
-          "composite": 0.713,
+          "symbol": "SHOP",
+          "name": "SHOP",
+          "composite": 0.619,
           "score_kind": "base",
-          "is_recent": true,
+          "is_recent": false,
           "is_watch": false,
           "rank": 2
         },
         {
-          "symbol": "SBAC",
-          "name": "SBAC",
-          "composite": 0.54,
+          "symbol": "UPS",
+          "name": "UPS",
+          "composite": 0.576,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 3
-        }
-      ]
-    },
-    {
-      "theme": "REIT / Real Estate",
-      "n": 11,
-      "rs_1m": null,
-      "rs_3m": null,
-      "news_7d": null,
-      "stocks": [
-        {
-          "symbol": "SPG",
-          "name": "SPG",
-          "composite": 0.782,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 1
         },
         {
-          "symbol": "CCI",
-          "name": "Crown Castle Inc.",
-          "composite": 0.755,
-          "score_kind": "base",
-          "is_recent": true,
-          "is_watch": false,
-          "rank": 2
-        },
-        {
-          "symbol": "AMT",
-          "name": "美國電塔",
-          "composite": 0.713,
-          "score_kind": "base",
-          "is_recent": true,
-          "is_watch": false,
-          "rank": 3
-        },
-        {
-          "symbol": "VNQ",
-          "name": "VNQ",
-          "composite": 0.573,
+          "symbol": "FDX",
+          "name": "FedEx Corporation",
+          "composite": 0.493,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 4
         },
         {
-          "symbol": "O",
-          "name": "Realty Income",
-          "composite": 0.567,
+          "symbol": "EBAY",
+          "name": "eBay Inc.",
+          "composite": 0.477,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 5
         },
         {
-          "symbol": "SBAC",
-          "name": "SBAC",
-          "composite": 0.54,
+          "symbol": "SE",
+          "name": "SE",
+          "composite": 0.436,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 6
         },
         {
-          "symbol": "EQIX",
-          "name": "Equinix, Inc.",
-          "composite": 0.456,
+          "symbol": "MELI",
+          "name": "MELI",
+          "composite": 0.396,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 7
-        },
-        {
-          "symbol": "DLR",
-          "name": "Digital Realty Trust, Inc.",
-          "composite": 0.371,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 8
-        },
-        {
-          "symbol": "VICI",
-          "name": "VICI",
-          "composite": 0.355,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 9
-        },
-        {
-          "symbol": "PLD",
-          "name": "PLD",
-          "composite": 0.264,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 10
-        }
-      ]
-    },
-    {
-      "theme": "Electrification / Power",
-      "n": 10,
-      "rs_1m": null,
-      "rs_3m": null,
-      "news_7d": null,
-      "stocks": [
-        {
-          "symbol": "MYRG",
-          "name": "MYRG",
-          "composite": 0.452,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 1
-        },
-        {
-          "symbol": "GEV",
-          "name": "GE Vernova",
-          "composite": 0.439,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 2
-        },
-        {
-          "symbol": "VRT",
-          "name": "Vertiv",
-          "composite": 0.425,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 3
-        },
-        {
-          "symbol": "WMB",
-          "name": "WMB",
-          "composite": 0.42,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 4
-        },
-        {
-          "symbol": "PWR",
-          "name": "Quanta Services",
-          "composite": 0.351,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 5
-        },
-        {
-          "symbol": "ENB",
-          "name": "Enbridge Inc",
-          "composite": 0.35,
-          "score_kind": "base",
-          "is_recent": true,
-          "is_watch": false,
-          "rank": 6
-        },
-        {
-          "symbol": "HUBB",
-          "name": "HUBB",
-          "composite": 0.348,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 7
-        },
-        {
-          "symbol": "ABBNY",
-          "name": "ABB",
-          "composite": 0.322,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 8
-        },
-        {
-          "symbol": "ETN",
-          "name": "伊頓",
-          "composite": 0.295,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 9
-        },
-        {
-          "symbol": "ENS",
-          "name": "EnerSys",
-          "composite": 0.272,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 10
-        }
-      ]
-    },
-    {
-      "theme": "Defense",
-      "n": 8,
-      "rs_1m": null,
-      "rs_3m": null,
-      "news_7d": null,
-      "stocks": [
-        {
-          "symbol": "GD",
-          "name": "General Dynamics Corporation",
-          "composite": 0.694,
-          "score_kind": "base",
-          "is_recent": true,
-          "is_watch": false,
-          "rank": 1
-        },
-        {
-          "symbol": "RTX",
-          "name": "RTX",
-          "composite": 0.678,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 2
-        },
-        {
-          "symbol": "LMT",
-          "name": "LMT",
-          "composite": 0.65,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 3
-        },
-        {
-          "symbol": "PLTR",
-          "name": "Palantir",
-          "composite": 0.631,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 4
-        },
-        {
-          "symbol": "HII",
-          "name": "Huntington Ingalls Industries, ",
-          "composite": 0.517,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 5
-        },
-        {
-          "symbol": "NOC",
-          "name": "NOC",
-          "composite": 0.437,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 6
-        },
-        {
-          "symbol": "AVAV",
-          "name": "AeroVironment, Inc.",
-          "composite": 0.299,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 7
-        },
-        {
-          "symbol": "KTOS",
-          "name": "KTOS",
-          "composite": 0.297,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 8
         }
       ]
     },
@@ -948,7 +1200,7 @@
         {
           "symbol": "DLTR",
           "name": "DLTR",
-          "composite": 0.899,
+          "composite": 0.911,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -957,7 +1209,7 @@
         {
           "symbol": "DG",
           "name": "DG",
-          "composite": 0.752,
+          "composite": 0.763,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -966,52 +1218,52 @@
         {
           "symbol": "PG",
           "name": "PG",
-          "composite": 0.715,
+          "composite": 0.719,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 3
         },
         {
-          "symbol": "COST",
-          "name": "Costco Wholesale Corporation",
-          "composite": 0.694,
+          "symbol": "SBUX",
+          "name": "SBUX",
+          "composite": 0.692,
           "score_kind": "base",
-          "is_recent": true,
+          "is_recent": false,
           "is_watch": false,
           "rank": 4
         },
         {
-          "symbol": "KO",
-          "name": "KO",
-          "composite": 0.674,
+          "symbol": "COST",
+          "name": "Costco Wholesale Corporation",
+          "composite": 0.69,
           "score_kind": "base",
-          "is_recent": false,
+          "is_recent": true,
           "is_watch": false,
           "rank": 5
         },
         {
-          "symbol": "WMT",
-          "name": "沃爾瑪",
-          "composite": 0.629,
+          "symbol": "MCD",
+          "name": "MCD",
+          "composite": 0.604,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 6
         },
         {
-          "symbol": "MCD",
-          "name": "MCD",
-          "composite": 0.605,
+          "symbol": "KO",
+          "name": "KO",
+          "composite": 0.562,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 7
         },
         {
-          "symbol": "SBUX",
-          "name": "SBUX",
-          "composite": 0.53,
+          "symbol": "WMT",
+          "name": "沃爾瑪",
+          "composite": 0.512,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -1029,7 +1281,7 @@
         {
           "symbol": "LNG",
           "name": "LNG",
-          "composite": 0.805,
+          "composite": 0.801,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -1038,34 +1290,34 @@
         {
           "symbol": "TRGP",
           "name": "TRGP",
-          "composite": 0.571,
+          "composite": 0.765,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 2
         },
         {
-          "symbol": "OKE",
-          "name": "OKE",
-          "composite": 0.512,
+          "symbol": "KMI",
+          "name": "KMI",
+          "composite": 0.625,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 3
         },
         {
-          "symbol": "KMI",
-          "name": "KMI",
-          "composite": 0.494,
+          "symbol": "WMB",
+          "name": "WMB",
+          "composite": 0.607,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 4
         },
         {
-          "symbol": "WMB",
-          "name": "WMB",
-          "composite": 0.42,
+          "symbol": "OKE",
+          "name": "OKE",
+          "composite": 0.603,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -1074,9 +1326,72 @@
         {
           "symbol": "ENB",
           "name": "Enbridge Inc",
-          "composite": 0.35,
+          "composite": 0.504,
           "score_kind": "base",
           "is_recent": true,
+          "is_watch": false,
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "theme": "Defensive Compounders",
+      "n": 6,
+      "rs_1m": null,
+      "rs_3m": null,
+      "news_7d": null,
+      "stocks": [
+        {
+          "symbol": "BRK.B",
+          "name": "波克夏",
+          "composite": 0.902,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 1
+        },
+        {
+          "symbol": "PG",
+          "name": "PG",
+          "composite": 0.719,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 2
+        },
+        {
+          "symbol": "COST",
+          "name": "Costco Wholesale Corporation",
+          "composite": 0.69,
+          "score_kind": "base",
+          "is_recent": true,
+          "is_watch": false,
+          "rank": 3
+        },
+        {
+          "symbol": "PGR",
+          "name": "PGR",
+          "composite": 0.663,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 4
+        },
+        {
+          "symbol": "TRV",
+          "name": "TRV",
+          "composite": 0.601,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 5
+        },
+        {
+          "symbol": "WMT",
+          "name": "沃爾瑪",
+          "composite": 0.512,
+          "score_kind": "base",
+          "is_recent": false,
           "is_watch": false,
           "rank": 6
         }
@@ -1092,16 +1407,16 @@
         {
           "symbol": "ANET",
           "name": "Arista Networks, Inc.",
-          "composite": 0.656,
+          "composite": 0.836,
           "score_kind": "base",
           "is_recent": true,
           "is_watch": false,
           "rank": 1
         },
         {
-          "symbol": "COHR",
-          "name": "Coherent Corp.",
-          "composite": 0.506,
+          "symbol": "ALAB",
+          "name": "Astera Labs, Inc.",
+          "composite": 0.56,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -1110,362 +1425,74 @@
         {
           "symbol": "MTSI",
           "name": "MTSI",
-          "composite": 0.428,
+          "composite": 0.551,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 3
-        },
-        {
-          "symbol": "NVDA",
-          "name": "輝達",
-          "composite": 0.419,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 4
-        },
-        {
-          "symbol": "ALAB",
-          "name": "Astera Labs, Inc.",
-          "composite": 0.398,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 5
-        },
-        {
-          "symbol": "CIEN",
-          "name": "Ciena Corporation",
-          "composite": 0.398,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 6
         },
         {
           "symbol": "FN",
           "name": "Fabrinet",
-          "composite": 0.396,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 7
-        },
-        {
-          "symbol": "CRDO",
-          "name": "Credo Technology Group Holding ",
-          "composite": 0.392,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 8
-        },
-        {
-          "symbol": "MRVL",
-          "name": "美滿科技",
-          "composite": 0.362,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 9
-        },
-        {
-          "symbol": "POET",
-          "name": "POET",
-          "composite": 0.299,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 10
-        }
-      ]
-    },
-    {
-      "theme": "AI Compute",
-      "n": 24,
-      "rs_1m": null,
-      "rs_3m": null,
-      "news_7d": null,
-      "stocks": [
-        {
-          "symbol": "META",
-          "name": "Meta",
-          "composite": 0.665,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 1
-        },
-        {
-          "symbol": "AVGO",
-          "name": "博通",
-          "composite": 0.653,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 2
-        },
-        {
-          "symbol": "MU",
-          "name": "美光",
-          "composite": 0.595,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 3
-        },
-        {
-          "symbol": "AMZN",
-          "name": "亞馬遜",
-          "composite": 0.544,
+          "composite": 0.52,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 4
         },
         {
-          "symbol": "WDC",
-          "name": "威騰電子",
+          "symbol": "COHR",
+          "name": "Coherent Corp.",
+          "composite": 0.506,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 5
+        },
+        {
+          "symbol": "NVDA",
+          "name": "輝達",
           "composite": 0.49,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
-          "rank": 5
-        },
-        {
-          "symbol": "AMAT",
-          "name": "應用材料",
-          "composite": 0.452,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
           "rank": 6
         },
         {
-          "symbol": "LRCX",
-          "name": "科林研發",
-          "composite": 0.452,
+          "symbol": "CRDO",
+          "name": "Credo Technology Group Holding ",
+          "composite": 0.464,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 7
         },
         {
-          "symbol": "TSM",
-          "name": "台積電",
-          "composite": 0.452,
+          "symbol": "MRVL",
+          "name": "美滿科技",
+          "composite": 0.456,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 8
         },
         {
-          "symbol": "KLAC",
-          "name": "科磊",
-          "composite": 0.45,
+          "symbol": "CIEN",
+          "name": "Ciena Corporation",
+          "composite": 0.41,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 9
         },
         {
-          "symbol": "ENTG",
-          "name": "英特格",
-          "composite": 0.446,
+          "symbol": "LITE",
+          "name": "LITE",
+          "composite": 0.371,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 10
-        }
-      ]
-    },
-    {
-      "theme": "AI Software",
-      "n": 15,
-      "rs_1m": null,
-      "rs_3m": null,
-      "news_7d": null,
-      "stocks": [
-        {
-          "symbol": "PLTR",
-          "name": "Palantir",
-          "composite": 0.631,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 1
-        },
-        {
-          "symbol": "CDNS",
-          "name": "Cadence Design Systems, Inc.",
-          "composite": 0.47,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 2
-        },
-        {
-          "symbol": "MSFT",
-          "name": "微軟",
-          "composite": 0.444,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 3
-        },
-        {
-          "symbol": "SNPS",
-          "name": "SNPS",
-          "composite": 0.429,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 4
-        },
-        {
-          "symbol": "ESTC",
-          "name": "Elastic N.V.",
-          "composite": 0.426,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 5
-        },
-        {
-          "symbol": "CRM",
-          "name": "Salesforce, Inc.",
-          "composite": 0.42,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 6
-        },
-        {
-          "symbol": "ADBE",
-          "name": "Adobe Inc.",
-          "composite": 0.412,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 7
-        },
-        {
-          "symbol": "MDB",
-          "name": "MDB",
-          "composite": 0.393,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 8
-        },
-        {
-          "symbol": "NOW",
-          "name": "ServiceNow",
-          "composite": 0.389,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 9
-        },
-        {
-          "symbol": "GOOG",
-          "name": "Alphabet",
-          "composite": 0.358,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 10
-        }
-      ]
-    },
-    {
-      "theme": "AI Robotics / Automation",
-      "n": 9,
-      "rs_1m": null,
-      "rs_3m": null,
-      "news_7d": null,
-      "stocks": [
-        {
-          "symbol": "AMZN",
-          "name": "亞馬遜",
-          "composite": 0.544,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 1
-        },
-        {
-          "symbol": "ISRG",
-          "name": "Intuitive Surgical",
-          "composite": 0.492,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 2
-        },
-        {
-          "symbol": "ROK",
-          "name": "羅克韋爾自動化",
-          "composite": 0.435,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 3
-        },
-        {
-          "symbol": "FANUY",
-          "name": "發那科",
-          "composite": 0.342,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 4
-        },
-        {
-          "symbol": "ZBRA",
-          "name": "ZBRA",
-          "composite": 0.334,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 5
-        },
-        {
-          "symbol": "TER",
-          "name": "泰瑞達",
-          "composite": 0.33,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 6
-        },
-        {
-          "symbol": "ABBNY",
-          "name": "ABB",
-          "composite": 0.322,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 7
-        },
-        {
-          "symbol": "SYM",
-          "name": "SYM",
-          "composite": 0.316,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 8
-        },
-        {
-          "symbol": "TSLA",
-          "name": "特斯拉",
-          "composite": 0.206,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 9
         }
       ]
     },
@@ -1479,16 +1506,16 @@
         {
           "symbol": "IBM",
           "name": "IBM",
-          "composite": 0.792,
+          "composite": 0.833,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 1
         },
         {
-          "symbol": "HON",
-          "name": "霍尼韋爾",
-          "composite": 0.447,
+          "symbol": "QBTS",
+          "name": "D-Wave Quantum Inc.",
+          "composite": 0.493,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -1497,146 +1524,56 @@
         {
           "symbol": "MSFT",
           "name": "微軟",
-          "composite": 0.444,
+          "composite": 0.489,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 3
         },
         {
-          "symbol": "GOOG",
-          "name": "Alphabet",
-          "composite": 0.358,
+          "symbol": "IONQ",
+          "name": "IonQ, Inc.",
+          "composite": 0.461,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 4
         },
         {
-          "symbol": "IONQ",
-          "name": "IonQ, Inc.",
-          "composite": 0.338,
+          "symbol": "QUBT",
+          "name": "Quantum Computing Inc.",
+          "composite": 0.461,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 5
         },
         {
-          "symbol": "QUBT",
-          "name": "Quantum Computing Inc.",
-          "composite": 0.338,
+          "symbol": "HON",
+          "name": "霍尼韋爾",
+          "composite": 0.402,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 6
         },
         {
-          "symbol": "QBTS",
-          "name": "D-Wave Quantum Inc.",
-          "composite": 0.33,
+          "symbol": "GOOG",
+          "name": "Alphabet",
+          "composite": 0.396,
           "score_kind": "base",
           "is_recent": false,
-          "is_watch": false,
+          "is_watch": true,
           "rank": 7
         },
         {
           "symbol": "RGTI",
           "name": "RGTI",
-          "composite": 0.216,
+          "composite": 0.34,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 8
-        }
-      ]
-    },
-    {
-      "theme": "Edge Computing / IoT",
-      "n": 9,
-      "rs_1m": null,
-      "rs_3m": null,
-      "news_7d": null,
-      "stocks": [
-        {
-          "symbol": "AAPL",
-          "name": "蘋果",
-          "composite": 0.608,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 1
-        },
-        {
-          "symbol": "TXN",
-          "name": "TXN",
-          "composite": 0.57,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 2
-        },
-        {
-          "symbol": "AMZN",
-          "name": "亞馬遜",
-          "composite": 0.544,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 3
-        },
-        {
-          "symbol": "ADI",
-          "name": "ADI",
-          "composite": 0.475,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 4
-        },
-        {
-          "symbol": "QCOM",
-          "name": "Qualcomm",
-          "composite": 0.452,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 5
-        },
-        {
-          "symbol": "MSFT",
-          "name": "微軟",
-          "composite": 0.444,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 6
-        },
-        {
-          "symbol": "NVDA",
-          "name": "輝達",
-          "composite": 0.419,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 7
-        },
-        {
-          "symbol": "ZBRA",
-          "name": "ZBRA",
-          "composite": 0.334,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 8
-        },
-        {
-          "symbol": "TRMB",
-          "name": "TRMB",
-          "composite": 0.227,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 9
         }
       ]
     },
@@ -1648,45 +1585,45 @@
       "news_7d": null,
       "stocks": [
         {
-          "symbol": "AMAT",
-          "name": "應用材料",
-          "composite": 0.452,
+          "symbol": "KLAC",
+          "name": "科磊",
+          "composite": 0.519,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 1
         },
         {
-          "symbol": "LRCX",
-          "name": "科林研發",
-          "composite": 0.452,
+          "symbol": "AEIS",
+          "name": "先進能源",
+          "composite": 0.506,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 2
         },
         {
-          "symbol": "KLAC",
-          "name": "科磊",
-          "composite": 0.45,
+          "symbol": "ASML",
+          "name": "艾司摩爾",
+          "composite": 0.505,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 3
         },
         {
-          "symbol": "ASML",
-          "name": "艾司摩爾",
-          "composite": 0.412,
+          "symbol": "AMAT",
+          "name": "應用材料",
+          "composite": 0.49,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 4
         },
         {
-          "symbol": "AEIS",
-          "name": "先進能源",
-          "composite": 0.382,
+          "symbol": "LRCX",
+          "name": "科林研發",
+          "composite": 0.49,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -1695,7 +1632,7 @@
         {
           "symbol": "KLIC",
           "name": "庫力索法",
-          "composite": 0.371,
+          "composite": 0.41,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -1704,34 +1641,34 @@
         {
           "symbol": "TER",
           "name": "泰瑞達",
-          "composite": 0.33,
+          "composite": 0.369,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 7
         },
         {
-          "symbol": "ACLS",
-          "name": "艾克塞利",
-          "composite": 0.221,
+          "symbol": "AEHR",
+          "name": "Aehr Test",
+          "composite": 0.313,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 8
         },
         {
-          "symbol": "ONTO",
-          "name": "Onto Innovation",
-          "composite": 0.205,
+          "symbol": "ACLS",
+          "name": "艾克塞利",
+          "composite": 0.289,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 9
         },
         {
-          "symbol": "AEHR",
-          "name": "Aehr Test",
-          "composite": 0.151,
+          "symbol": "ONTO",
+          "name": "Onto Innovation",
+          "composite": 0.243,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -1747,9 +1684,9 @@
       "news_7d": null,
       "stocks": [
         {
-          "symbol": "MU",
-          "name": "美光",
-          "composite": 0.595,
+          "symbol": "STX",
+          "name": "希捷",
+          "composite": 0.614,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -1758,25 +1695,25 @@
         {
           "symbol": "WDC",
           "name": "威騰電子",
-          "composite": 0.49,
+          "composite": 0.614,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 2
         },
         {
-          "symbol": "SNDK",
-          "name": "SanDisk",
-          "composite": 0.488,
+          "symbol": "MU",
+          "name": "美光",
+          "composite": 0.595,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 3
         },
         {
-          "symbol": "STX",
-          "name": "希捷",
-          "composite": 0.452,
+          "symbol": "SNDK",
+          "name": "SanDisk",
+          "composite": 0.526,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -1785,7 +1722,7 @@
         {
           "symbol": "MRVL",
           "name": "美滿科技",
-          "composite": 0.362,
+          "composite": 0.456,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -1794,7 +1731,7 @@
         {
           "symbol": "SIMO",
           "name": "慧榮科技",
-          "composite": 0.322,
+          "composite": 0.36,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -1812,43 +1749,43 @@
         {
           "symbol": "BWXT",
           "name": "BWX Technologies, Inc.",
-          "composite": 0.356,
+          "composite": 0.479,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 1
         },
         {
-          "symbol": "CCJ",
-          "name": "Cameco",
-          "composite": 0.308,
+          "symbol": "VST",
+          "name": "Vistra",
+          "composite": 0.388,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 2
         },
         {
-          "symbol": "VST",
-          "name": "Vistra",
-          "composite": 0.209,
+          "symbol": "CEG",
+          "name": "Constellation Energy",
+          "composite": 0.361,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 3
         },
         {
-          "symbol": "NNE",
-          "name": "Nano Nuclear Energy",
-          "composite": 0.189,
+          "symbol": "CCJ",
+          "name": "Cameco",
+          "composite": 0.346,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 4
         },
         {
-          "symbol": "CEG",
-          "name": "Constellation Energy",
-          "composite": 0.16,
+          "symbol": "NNE",
+          "name": "Nano Nuclear Energy",
+          "composite": 0.222,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -1857,7 +1794,7 @@
         {
           "symbol": "OKLO",
           "name": "Oklo",
-          "composite": 0.151,
+          "composite": 0.189,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -1866,7 +1803,7 @@
         {
           "symbol": "URA",
           "name": "URA",
-          "composite": 0.11,
+          "composite": 0.18,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -1875,7 +1812,7 @@
         {
           "symbol": "URNM",
           "name": "URNM",
-          "composite": 0.11,
+          "composite": 0.18,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -1884,7 +1821,7 @@
         {
           "symbol": "SMR",
           "name": "NuScale Power",
-          "composite": 0.104,
+          "composite": 0.137,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -1900,54 +1837,54 @@
       "news_7d": null,
       "stocks": [
         {
-          "symbol": "GE",
-          "name": "GE",
-          "composite": 0.663,
+          "symbol": "GEV",
+          "name": "GE Vernova",
+          "composite": 0.601,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 1
         },
         {
-          "symbol": "BEPC",
-          "name": "Brookfield Renewable Corporatio",
-          "composite": 0.458,
+          "symbol": "GE",
+          "name": "GE",
+          "composite": 0.554,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 2
         },
         {
-          "symbol": "GEV",
-          "name": "GE Vernova",
-          "composite": 0.439,
+          "symbol": "BEPC",
+          "name": "Brookfield Renewable Corporatio",
+          "composite": 0.533,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 3
         },
         {
-          "symbol": "ENPH",
-          "name": "Enphase Energy, Inc.",
-          "composite": 0.375,
+          "symbol": "SEDG",
+          "name": "SEDG",
+          "composite": 0.401,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 4
         },
         {
-          "symbol": "FSLR",
-          "name": "First Solar, Inc.",
-          "composite": 0.34,
+          "symbol": "ENPH",
+          "name": "Enphase Energy, Inc.",
+          "composite": 0.378,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 5
         },
         {
-          "symbol": "SEDG",
-          "name": "SEDG",
-          "composite": 0.329,
+          "symbol": "FSLR",
+          "name": "First Solar, Inc.",
+          "composite": 0.378,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -1981,18 +1918,18 @@
           "rank": 1
         },
         {
-          "symbol": "STEM",
-          "name": "STEM",
-          "composite": 0.312,
+          "symbol": "ALB",
+          "name": "Albemarle Corporation",
+          "composite": 0.33,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 2
         },
         {
-          "symbol": "ALB",
-          "name": "Albemarle Corporation",
-          "composite": 0.298,
+          "symbol": "STEM",
+          "name": "STEM",
+          "composite": 0.312,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2001,7 +1938,7 @@
         {
           "symbol": "FLNC",
           "name": "FLNC",
-          "composite": 0.176,
+          "composite": 0.299,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2037,7 +1974,7 @@
         {
           "symbol": "EMR",
           "name": "艾默生電氣",
-          "composite": 0.506,
+          "composite": 0.64,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2046,7 +1983,7 @@
         {
           "symbol": "ISRG",
           "name": "Intuitive Surgical",
-          "composite": 0.492,
+          "composite": 0.53,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2055,34 +1992,34 @@
         {
           "symbol": "ROK",
           "name": "羅克韋爾自動化",
-          "composite": 0.435,
+          "composite": 0.488,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 3
         },
         {
-          "symbol": "PH",
-          "name": "派克漢尼汾",
-          "composite": 0.395,
+          "symbol": "FANUY",
+          "name": "發那科",
+          "composite": 0.466,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 4
         },
         {
-          "symbol": "DE",
-          "name": "強鹿",
-          "composite": 0.368,
+          "symbol": "PH",
+          "name": "派克漢尼汾",
+          "composite": 0.428,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 5
         },
         {
-          "symbol": "FANUY",
-          "name": "發那科",
-          "composite": 0.342,
+          "symbol": "DE",
+          "name": "強鹿",
+          "composite": 0.363,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2091,7 +2028,7 @@
         {
           "symbol": "ABBNY",
           "name": "ABB",
-          "composite": 0.322,
+          "composite": 0.36,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2100,7 +2037,7 @@
         {
           "symbol": "CAT",
           "name": "開拓重工",
-          "composite": 0.236,
+          "composite": 0.275,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2118,16 +2055,16 @@
         {
           "symbol": "LMT",
           "name": "LMT",
-          "composite": 0.65,
+          "composite": 0.643,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 1
         },
         {
-          "symbol": "IRDM",
-          "name": "IRDM",
-          "composite": 0.542,
+          "symbol": "RKLB",
+          "name": "Rocket Lab",
+          "composite": 0.434,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2136,7 +2073,7 @@
         {
           "symbol": "VSAT",
           "name": "VSAT",
-          "composite": 0.444,
+          "composite": 0.414,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2152,19 +2089,19 @@
           "rank": 4
         },
         {
-          "symbol": "RKLB",
-          "name": "Rocket Lab",
-          "composite": 0.311,
+          "symbol": "ASTS",
+          "name": "ASTS",
+          "composite": 0.338,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 5
         },
         {
-          "symbol": "ASTS",
-          "name": "ASTS",
-          "composite": 0.266,
-          "score_kind": "base",
+          "symbol": "IRDM",
+          "name": "IRDM",
+          "composite": null,
+          "score_kind": null,
           "is_recent": false,
           "is_watch": false,
           "rank": 6
@@ -2179,54 +2116,54 @@
       "news_7d": null,
       "stocks": [
         {
-          "symbol": "J",
-          "name": "J",
-          "composite": 0.643,
+          "symbol": "VMC",
+          "name": "VMC",
+          "composite": 0.591,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 1
         },
         {
-          "symbol": "VMC",
-          "name": "VMC",
-          "composite": 0.542,
+          "symbol": "PWR",
+          "name": "Quanta Services",
+          "composite": 0.557,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 2
         },
         {
-          "symbol": "ACM",
-          "name": "ACM",
-          "composite": 0.493,
+          "symbol": "URI",
+          "name": "URI",
+          "composite": 0.541,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 3
         },
         {
-          "symbol": "URI",
-          "name": "URI",
-          "composite": 0.45,
+          "symbol": "J",
+          "name": "J",
+          "composite": 0.522,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 4
         },
         {
-          "symbol": "MLM",
-          "name": "MLM",
-          "composite": 0.444,
+          "symbol": "ACM",
+          "name": "ACM",
+          "composite": 0.5,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 5
         },
         {
-          "symbol": "PWR",
-          "name": "Quanta Services",
-          "composite": 0.351,
+          "symbol": "MLM",
+          "name": "MLM",
+          "composite": 0.376,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2235,7 +2172,7 @@
         {
           "symbol": "CAT",
           "name": "開拓重工",
-          "composite": 0.236,
+          "composite": 0.275,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2262,7 +2199,7 @@
         {
           "symbol": "TECK",
           "name": "TECK",
-          "composite": 0.417,
+          "composite": 0.416,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2280,7 +2217,7 @@
         {
           "symbol": "CCJ",
           "name": "Cameco",
-          "composite": 0.308,
+          "composite": 0.346,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2289,7 +2226,7 @@
         {
           "symbol": "ALB",
           "name": "Albemarle Corporation",
-          "composite": 0.298,
+          "composite": 0.33,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2307,7 +2244,7 @@
         {
           "symbol": "MP",
           "name": "MP",
-          "composite": 0.222,
+          "composite": 0.261,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2316,7 +2253,7 @@
         {
           "symbol": "DNN",
           "name": "DNN",
-          "composite": 0.137,
+          "composite": 0.176,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2334,7 +2271,7 @@
         {
           "symbol": "HCA",
           "name": "HCA",
-          "composite": 0.714,
+          "composite": 0.779,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2343,25 +2280,25 @@
         {
           "symbol": "UHS",
           "name": "UHS",
-          "composite": 0.536,
+          "composite": 0.682,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 2
         },
         {
-          "symbol": "CI",
-          "name": "CI",
-          "composite": 0.461,
+          "symbol": "HUM",
+          "name": "HUM",
+          "composite": 0.593,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 3
         },
         {
-          "symbol": "HUM",
-          "name": "HUM",
-          "composite": 0.405,
+          "symbol": "CI",
+          "name": "CI",
+          "composite": 0.487,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2370,7 +2307,7 @@
         {
           "symbol": "ELV",
           "name": "ELV",
-          "composite": 0.39,
+          "composite": 0.392,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2379,7 +2316,7 @@
         {
           "symbol": "UNH",
           "name": "UNH",
-          "composite": 0.315,
+          "composite": 0.322,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2397,7 +2334,7 @@
         {
           "symbol": "MGNI",
           "name": "MGNI",
-          "composite": 0.915,
+          "composite": 0.913,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2406,7 +2343,7 @@
         {
           "symbol": "SPOT",
           "name": "SPOT",
-          "composite": 0.864,
+          "composite": 0.779,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2415,7 +2352,7 @@
         {
           "symbol": "DIS",
           "name": "Walt Disney Company (The)",
-          "composite": 0.692,
+          "composite": 0.686,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2424,7 +2361,7 @@
         {
           "symbol": "TTD",
           "name": "TTD",
-          "composite": 0.492,
+          "composite": 0.629,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2460,7 +2397,7 @@
         {
           "symbol": "V",
           "name": "Visa",
-          "composite": 0.85,
+          "composite": 0.793,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2469,7 +2406,7 @@
         {
           "symbol": "MA",
           "name": "MA",
-          "composite": 0.794,
+          "composite": 0.789,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2478,7 +2415,7 @@
         {
           "symbol": "AFRM",
           "name": "Affirm Holdings, Inc.",
-          "composite": 0.485,
+          "composite": 0.554,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2496,7 +2433,7 @@
         {
           "symbol": "GPN",
           "name": "Global Payments Inc.",
-          "composite": 0.296,
+          "composite": 0.379,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2505,7 +2442,7 @@
         {
           "symbol": "SOFI",
           "name": "SOFI",
-          "composite": 0.263,
+          "composite": 0.301,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2514,7 +2451,7 @@
         {
           "symbol": "FIS",
           "name": "Fidelity National Information S",
-          "composite": 0.189,
+          "composite": 0.222,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2541,11 +2478,20 @@
         {
           "symbol": "WFC",
           "name": "WFC",
-          "composite": 0.39,
+          "composite": 0.41,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 1
+        },
+        {
+          "symbol": "BAC",
+          "name": "Bank of America Corporation",
+          "composite": 0.402,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 2
         },
         {
           "symbol": "KEY",
@@ -2554,30 +2500,21 @@
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
-          "rank": 2
-        },
-        {
-          "symbol": "BAC",
-          "name": "Bank of America Corporation",
-          "composite": 0.37,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
           "rank": 3
         },
         {
           "symbol": "JPM",
           "name": "JP Morgan Chase & Co.",
-          "composite": 0.309,
+          "composite": 0.344,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 4
         },
         {
-          "symbol": "RF",
-          "name": "RF",
-          "composite": 0.299,
+          "symbol": "MS",
+          "name": "MS",
+          "composite": 0.338,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2586,16 +2523,16 @@
         {
           "symbol": "GS",
           "name": "Goldman Sachs Group, Inc. (The)",
-          "composite": 0.272,
+          "composite": 0.311,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 6
         },
         {
-          "symbol": "MS",
-          "name": "MS",
-          "composite": 0.266,
+          "symbol": "RF",
+          "name": "RF",
+          "composite": 0.295,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2604,7 +2541,7 @@
         {
           "symbol": "C",
           "name": "Citigroup, Inc.",
-          "composite": 0.212,
+          "composite": 0.254,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2631,7 +2568,7 @@
         {
           "symbol": "BLK",
           "name": "BLK",
-          "composite": 0.439,
+          "composite": 0.486,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2640,7 +2577,7 @@
         {
           "symbol": "HOOD",
           "name": "HOOD",
-          "composite": 0.434,
+          "composite": 0.472,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2649,7 +2586,7 @@
         {
           "symbol": "BX",
           "name": "BX",
-          "composite": 0.349,
+          "composite": 0.387,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2658,7 +2595,7 @@
         {
           "symbol": "APO",
           "name": "APO",
-          "composite": 0.241,
+          "composite": 0.285,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2676,7 +2613,7 @@
         {
           "symbol": "KKR",
           "name": "KKR",
-          "composite": 0.173,
+          "composite": 0.211,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2694,11 +2631,20 @@
         {
           "symbol": "HOOD",
           "name": "HOOD",
-          "composite": 0.434,
+          "composite": 0.472,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 1
+        },
+        {
+          "symbol": "RIOT",
+          "name": "RIOT",
+          "composite": 0.244,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 2
         },
         {
           "symbol": "COIN",
@@ -2707,21 +2653,12 @@
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
-          "rank": 2
-        },
-        {
-          "symbol": "RIOT",
-          "name": "RIOT",
-          "composite": 0.176,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
           "rank": 3
         },
         {
           "symbol": "CLSK",
           "name": "CleanSpark, Inc.",
-          "composite": 0.151,
+          "composite": 0.189,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2773,22 +2710,49 @@
       "news_7d": null,
       "stocks": [
         {
-          "symbol": "GM",
-          "name": "General Motors Company",
-          "composite": 0.465,
+          "symbol": "CHPT",
+          "name": "ChargePoint Holdings, Inc.",
+          "composite": 0.697,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 1
         },
         {
-          "symbol": "CHPT",
-          "name": "ChargePoint Holdings, Inc.",
-          "composite": 0.343,
+          "symbol": "GM",
+          "name": "General Motors Company",
+          "composite": 0.51,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 2
+        },
+        {
+          "symbol": "XPEV",
+          "name": "XPEV",
+          "composite": 0.461,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 3
+        },
+        {
+          "symbol": "TSLA",
+          "name": "特斯拉",
+          "composite": 0.437,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 4
+        },
+        {
+          "symbol": "RIVN",
+          "name": "RIVN",
+          "composite": 0.421,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 5
         },
         {
           "symbol": "NIO",
@@ -2797,66 +2761,39 @@
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
-          "rank": 3
-        },
-        {
-          "symbol": "XPEV",
-          "name": "XPEV",
-          "composite": 0.338,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 4
+          "rank": 6
         },
         {
           "symbol": "ALB",
           "name": "Albemarle Corporation",
-          "composite": 0.298,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 5
-        },
-        {
-          "symbol": "RIVN",
-          "name": "RIVN",
-          "composite": 0.297,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 6
-        },
-        {
-          "symbol": "EVGO",
-          "name": "EVgo Inc.",
-          "composite": 0.266,
+          "composite": 0.33,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 7
         },
         {
-          "symbol": "LI",
-          "name": "LI",
-          "composite": 0.244,
+          "symbol": "EVGO",
+          "name": "EVgo Inc.",
+          "composite": 0.299,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 8
         },
         {
-          "symbol": "F",
-          "name": "Ford Motor Company",
-          "composite": 0.239,
+          "symbol": "LI",
+          "name": "LI",
+          "composite": 0.283,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 9
         },
         {
-          "symbol": "TSLA",
-          "name": "特斯拉",
-          "composite": 0.206,
+          "symbol": "F",
+          "name": "Ford Motor Company",
+          "composite": 0.239,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2874,25 +2811,25 @@
         {
           "symbol": "RCL",
           "name": "RCL",
-          "composite": 0.811,
+          "composite": 0.747,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 1
         },
         {
-          "symbol": "ABNB",
-          "name": "Airbnb, Inc.",
-          "composite": 0.77,
+          "symbol": "CCL",
+          "name": "Carnival Corporation Ltd.",
+          "composite": 0.741,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 2
         },
         {
-          "symbol": "CCL",
-          "name": "Carnival Corporation Ltd.",
-          "composite": 0.738,
+          "symbol": "ABNB",
+          "name": "Airbnb, Inc.",
+          "composite": 0.7,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2901,25 +2838,25 @@
         {
           "symbol": "MAR",
           "name": "MAR",
-          "composite": 0.697,
+          "composite": 0.533,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 4
         },
         {
-          "symbol": "DAL",
-          "name": "Delta Air Lines, Inc.",
-          "composite": 0.695,
+          "symbol": "HLT",
+          "name": "HLT",
+          "composite": 0.523,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 5
         },
         {
-          "symbol": "HLT",
-          "name": "HLT",
-          "composite": 0.652,
+          "symbol": "DAL",
+          "name": "Delta Air Lines, Inc.",
+          "composite": 0.521,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -2928,110 +2865,38 @@
         {
           "symbol": "H",
           "name": "H",
-          "composite": 0.602,
+          "composite": 0.486,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 7
         },
         {
-          "symbol": "UAL",
-          "name": "UAL",
-          "composite": 0.504,
+          "symbol": "BKNG",
+          "name": "Booking Holdings Inc. Common St",
+          "composite": 0.405,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 8
         },
         {
-          "symbol": "LUV",
-          "name": "LUV",
-          "composite": 0.5,
+          "symbol": "UAL",
+          "name": "UAL",
+          "composite": 0.385,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 9
         },
         {
-          "symbol": "BKNG",
-          "name": "Booking Holdings Inc. Common St",
-          "composite": 0.474,
+          "symbol": "LUV",
+          "name": "LUV",
+          "composite": 0.334,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 10
-        }
-      ]
-    },
-    {
-      "theme": "E-commerce / Marketplaces",
-      "n": 7,
-      "rs_1m": null,
-      "rs_3m": null,
-      "news_7d": null,
-      "stocks": [
-        {
-          "symbol": "SHOP",
-          "name": "SHOP",
-          "composite": 0.644,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 1
-        },
-        {
-          "symbol": "UPS",
-          "name": "UPS",
-          "composite": 0.575,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 2
-        },
-        {
-          "symbol": "AMZN",
-          "name": "亞馬遜",
-          "composite": 0.544,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 3
-        },
-        {
-          "symbol": "EBAY",
-          "name": "eBay Inc.",
-          "composite": 0.497,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 4
-        },
-        {
-          "symbol": "SE",
-          "name": "SE",
-          "composite": 0.436,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 5
-        },
-        {
-          "symbol": "FDX",
-          "name": "FedEx Corporation",
-          "composite": 0.38,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 6
-        },
-        {
-          "symbol": "MELI",
-          "name": "MELI",
-          "composite": 0.358,
-          "score_kind": "base",
-          "is_recent": false,
-          "is_watch": false,
-          "rank": 7
         }
       ]
     },
@@ -3045,25 +2910,25 @@
         {
           "symbol": "RL",
           "name": "RL",
-          "composite": 0.779,
+          "composite": 0.78,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 1
         },
         {
-          "symbol": "RACE",
-          "name": "RACE",
-          "composite": 0.621,
+          "symbol": "TPR",
+          "name": "TPR",
+          "composite": 0.556,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 2
         },
         {
-          "symbol": "TPR",
-          "name": "TPR",
-          "composite": 0.518,
+          "symbol": "RACE",
+          "name": "RACE",
+          "composite": 0.497,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -3072,7 +2937,7 @@
         {
           "symbol": "LVMUY",
           "name": "LVMUY",
-          "composite": 0.263,
+          "composite": 0.23,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -3090,25 +2955,25 @@
         {
           "symbol": "EQIX",
           "name": "Equinix, Inc.",
-          "composite": 0.456,
+          "composite": 0.652,
           "score_kind": "base",
           "is_recent": false,
-          "is_watch": false,
+          "is_watch": true,
           "rank": 1
         },
         {
           "symbol": "DLR",
           "name": "Digital Realty Trust, Inc.",
-          "composite": 0.371,
+          "composite": 0.566,
           "score_kind": "base",
           "is_recent": false,
-          "is_watch": false,
+          "is_watch": true,
           "rank": 2
         },
         {
           "symbol": "IRM",
           "name": "IRM",
-          "composite": 0.214,
+          "composite": 0.421,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -3126,7 +2991,7 @@
         {
           "symbol": "O",
           "name": "Realty Income",
-          "composite": 0.567,
+          "composite": 0.561,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -3135,7 +3000,7 @@
         {
           "symbol": "WPC",
           "name": "WPC",
-          "composite": 0.46,
+          "composite": 0.341,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -3144,7 +3009,43 @@
         {
           "symbol": "NNN",
           "name": "NNN",
-          "composite": 0.298,
+          "composite": 0.293,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "theme": "REIT — Telecom Infra",
+      "n": 3,
+      "rs_1m": null,
+      "rs_3m": null,
+      "news_7d": null,
+      "stocks": [
+        {
+          "symbol": "CCI",
+          "name": "Crown Castle Inc.",
+          "composite": 0.881,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 1
+        },
+        {
+          "symbol": "AMT",
+          "name": "美國電塔",
+          "composite": 0.772,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 2
+        },
+        {
+          "symbol": "SBAC",
+          "name": "SBAC",
+          "composite": 0.654,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -3160,27 +3061,27 @@
       "news_7d": null,
       "stocks": [
         {
-          "symbol": "STAG",
-          "name": "STAG",
-          "composite": 0.435,
+          "symbol": "PLD",
+          "name": "PLD",
+          "composite": 0.443,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 1
         },
         {
-          "symbol": "REXR",
-          "name": "REXR",
-          "composite": 0.358,
+          "symbol": "STAG",
+          "name": "STAG",
+          "composite": 0.44,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 2
         },
         {
-          "symbol": "PLD",
-          "name": "PLD",
-          "composite": 0.264,
+          "symbol": "REXR",
+          "name": "REXR",
+          "composite": 0.404,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -3198,25 +3099,25 @@
         {
           "symbol": "EOG",
           "name": "EOG Resources, Inc.",
-          "composite": 0.388,
+          "composite": 0.463,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 1
         },
         {
-          "symbol": "CVX",
-          "name": "Chevron Corporation",
-          "composite": 0.336,
+          "symbol": "COP",
+          "name": "ConocoPhillips",
+          "composite": 0.406,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 2
         },
         {
-          "symbol": "COP",
-          "name": "ConocoPhillips",
-          "composite": 0.33,
+          "symbol": "CVX",
+          "name": "Chevron Corporation",
+          "composite": 0.374,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -3225,7 +3126,7 @@
         {
           "symbol": "XOM",
           "name": "XOM",
-          "composite": 0.306,
+          "composite": 0.344,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
@@ -3234,29 +3135,128 @@
         {
           "symbol": "FANG",
           "name": "Diamondback Energy, Inc.",
-          "composite": 0.221,
+          "composite": 0.253,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 5
         },
         {
-          "symbol": "HAL",
-          "name": "Halliburton Company",
-          "composite": 0.199,
+          "symbol": "SLB",
+          "name": "SLB",
+          "composite": 0.234,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 6
         },
         {
-          "symbol": "SLB",
-          "name": "SLB",
-          "composite": 0.199,
+          "symbol": "HAL",
+          "name": "Halliburton Company",
+          "composite": 0.232,
           "score_kind": "base",
           "is_recent": false,
           "is_watch": false,
           "rank": 7
+        }
+      ]
+    },
+    {
+      "theme": "REIT / Real Estate",
+      "n": 11,
+      "rs_1m": null,
+      "rs_3m": null,
+      "news_7d": null,
+      "stocks": [
+        {
+          "symbol": "CCI",
+          "name": "Crown Castle Inc.",
+          "composite": 0.881,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 1
+        },
+        {
+          "symbol": "VNQ",
+          "name": "VNQ",
+          "composite": 0.809,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 2
+        },
+        {
+          "symbol": "AMT",
+          "name": "美國電塔",
+          "composite": 0.772,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 3
+        },
+        {
+          "symbol": "SPG",
+          "name": "SPG",
+          "composite": 0.729,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 4
+        },
+        {
+          "symbol": "SBAC",
+          "name": "SBAC",
+          "composite": 0.654,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 5
+        },
+        {
+          "symbol": "EQIX",
+          "name": "Equinix, Inc.",
+          "composite": 0.652,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": true,
+          "rank": 6
+        },
+        {
+          "symbol": "DLR",
+          "name": "Digital Realty Trust, Inc.",
+          "composite": 0.566,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": true,
+          "rank": 7
+        },
+        {
+          "symbol": "O",
+          "name": "Realty Income",
+          "composite": 0.561,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 8
+        },
+        {
+          "symbol": "PLD",
+          "name": "PLD",
+          "composite": 0.443,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 9
+        },
+        {
+          "symbol": "IRM",
+          "name": "IRM",
+          "composite": 0.421,
+          "score_kind": "base",
+          "is_recent": false,
+          "is_watch": false,
+          "rank": 10
         }
       ]
     }
