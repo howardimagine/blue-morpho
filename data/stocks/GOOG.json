@@ -1,16 +1,56 @@
 {
   "symbol": "GOOG",
   "name": "Alphabet",
-  "tier": "watch",
+  "tier": "ready",
   "regime": "neutral",
   "theme": "AI Compute",
   "business": "Google 廣告/雲/搜尋;Gemini AI 模型 + TPU 自研晶片。",
-  "why": null,
-  "rsi": 49.1,
-  "sma50": 294.4418,
-  "sma200": 331.69745,
-  "factors": [],
-  "tracking": [],
+  "why": "INDUSTRY_EXPANSION",
+  "rsi": 56.1,
+  "sma50": 289.41,
+  "sma200": 330.89,
+  "factors": [
+    {
+      "key": "theme_tailwind",
+      "label": "主題順風",
+      "score": 6.0
+    },
+    {
+      "key": "technical_setup",
+      "label": "技術形態",
+      "score": 4.4
+    },
+    {
+      "key": "macro_context",
+      "label": "總經環境",
+      "score": 4.7
+    },
+    {
+      "key": "business_quality",
+      "label": "基本面品質",
+      "score": 6.4
+    },
+    {
+      "key": "news_catalyst",
+      "label": "新聞催化",
+      "score": 1.5
+    },
+    {
+      "key": "risk_reward",
+      "label": "風險回報",
+      "score": null
+    }
+  ],
+  "tracking": [
+    {
+      "date": "2026-12-28",
+      "theme": "AI Software",
+      "tier": "ready",
+      "entry": null,
+      "alpha_4w": null,
+      "vol": null
+    }
+  ],
   "links": [
     {
       "label": "Finviz",

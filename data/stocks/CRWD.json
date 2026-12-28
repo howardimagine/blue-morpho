@@ -5,20 +5,20 @@
   "regime": "neutral",
   "theme": "Cybersecurity",
   "business": "雲原生端點防護(Falcon)龍頭;AI 驅動威脅偵測。",
-  "why": "THEME_TAILWIND",
-  "rsi": null,
-  "sma50": null,
-  "sma200": null,
+  "why": "WATCHLIST_CONVICTION",
+  "rsi": 58.8,
+  "sma50": 238.98,
+  "sma200": 192.21,
   "factors": [
     {
       "key": "theme_tailwind",
       "label": "主題順風",
-      "score": 9.1
+      "score": 7.8
     },
     {
       "key": "technical_setup",
       "label": "技術形態",
-      "score": 7.5
+      "score": 8.4
     },
     {
       "key": "macro_context",
@@ -28,20 +28,28 @@
     {
       "key": "business_quality",
       "label": "基本面品質",
-      "score": 7.4
+      "score": 7.8
     },
     {
       "key": "news_catalyst",
       "label": "新聞催化",
-      "score": 7.8
+      "score": null
     },
     {
       "key": "risk_reward",
       "label": "風險回報",
-      "score": null
+      "score": 5.0
     }
   ],
   "tracking": [
+    {
+      "date": "2026-12-28",
+      "theme": "Cybersecurity",
+      "tier": "ready",
+      "entry": null,
+      "alpha_4w": null,
+      "vol": null
+    },
     {
       "date": "2026-12-07",
       "theme": "Cybersecurity",

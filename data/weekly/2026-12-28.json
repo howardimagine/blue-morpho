@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-28",
+  "headline": "跨國資料外洩接連傳出,網路安全平台廠的需求訊號最直接",
+  "theme": "Cybersecurity",
+  "regime": "neutral",
+  "picks": [
+    {
+      "symbol": "CRWD",
+      "name": "CrowdStrike",
+      "tier": "ready",
+      "theme": "Cybersecurity",
+      "rsi": 58.8,
+      "ma_stack": "bullish",
+      "price": 259.64,
+      "business": "雲原生端點防護(Falcon)龍頭;AI 驅動威脅偵測。",
+      "why": "主題面，Cybersecurity 本週相對 SPY 的 1 個月強度排名靠前，市場資金持續流入。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。 技術面呈現「uptrend, near highs」，MA 結構為 <strong>bullish</strong>，RSI 46.2。",
+      "rr": null
+    },
+    {
+      "symbol": "ANET",
+      "name": "Arista Networks, Inc.",
+      "tier": "ready",
+      "theme": "Cloud Infrastructure",
+      "rsi": 69.4,
+      "ma_stack": "bullish",
+      "price": 234.54,
+      "business": "Arista Networks, Inc. engages in the development, marketing, and sale of data-driven, client to cloud networking solutions for AI, data center, campus, and routing environments in the Americas, Europe, the Middle East, Africa, and the Asia…",
+      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。 技術面 MA 結構為 <strong>bullish</strong>，整體偏多。",
+      "rr": null
+    },
+    {
+      "symbol": "CSCO",
+      "name": "Cisco Systems, Inc.",
+      "tier": "ready",
+      "theme": "Cloud Infrastructure",
+      "rsi": 76.5,
+      "ma_stack": "bullish",
+      "price": 133.23,
+      "business": "Cisco Systems, Inc. designs, develops, and sells technologies that help to power, secure, and draw insights from the internet in the Americas, Europe, the Middle East, Africa, the Asia Pacific, Japan, and China. The company offers data cen…",
+      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。 技術面 MA 結構為 <strong>mixed</strong>，整體偏多。",
+      "rr": null
+    },
+    {
+      "symbol": "LMT",
+      "name": "Lockheed Martin Corporation",
+      "tier": "ready",
+      "theme": "Defense",
+      "rsi": 59.7,
+      "ma_stack": "bullish",
+      "price": 624.79,
+      "business": "Lockheed Martin Corporation, an aerospace and defense company, engages in the research, design, development, manufacture, integration, and sustainment of technology systems, products, and services in the United States, Europe, Asia, the Mi…",
+      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 基本面通過 Screener 多項條件（營收成長、毛利率、機構持股），屬高品質名單。",
+      "rr": null
+    },
+    {
+      "symbol": "GOOG",
+      "name": "Alphabet",
+      "tier": "ready",
+      "theme": "AI Software",
+      "rsi": 56.1,
+      "ma_stack": "bearish",
+      "price": 289.2,
+      "business": "Google 廣告/雲/搜尋;Gemini AI 模型 + TPU 自研晶片。",
+      "why": "主題面雖非最強，但仍處於資金不離場的中段位置。 基本面通過半數以上 Screener 條件。",
+      "rr": null
+    },
+    {
+      "symbol": "CYBR",
+      "name": "CYBR",
+      "tier": "ready",
+      "theme": "Cybersecurity",
+      "rsi": 38.9,
+      "ma_stack": "mixed",
+      "price": null,
+      "business": "",
+      "why": "主題面，Cybersecurity 本週相對 SPY 的 1 個月強度排名靠前，市場資金持續流入。",
+      "rr": null
+    }
+  ],
+  "sell_signals": {},
+  "policy": [
+    {
+      "topic": "川普 × 個股機會",
+      "title": "Trump Walks Back Support For AI Chip Control Bill—Says He Will Not Sign It",
+      "summary_zh": "川普收回對 AI 晶片出口管制法案的支持,明言不會簽署。出口限制的不確定性暫時降溫,對 AI 基建相關出貨能見度偏正面,但政策立場仍可能再變。",
+      "source": "Forbes"
+    },
+    {
+      "topic": "政策 / 立法",
+      "title": "Amazon presses judge to cut Prime claims from March FTC trial",
+      "summary_zh": "亞馬遜向法官爭取,要求在三月的聯邦貿易委員會審判中排除與 Prime 相關的指控。大型平台的訴訟與法遵成本仍在累積。",
+      "source": "Techi"
+    },
+    {
+      "topic": "地緣 / 國際 / 能源",
+      "title": "The AI Trade Is De-Rating, but TSMC Still Owns the Bottleneck",
+      "summary_zh": "市場討論 AI 交易的評價正在下修,但關鍵晶圓代工環節仍掌握產能瓶頸。資金在 AI 鏈內部更挑有議價力的位置。",
+      "source": "The Dark Side Of The Boom"
+    },
+    {
+      "topic": "地緣 / 國際 / 能源",
+      "title": "Fujitsu President Tokita Vows Support for Rapidus, Warns of TSMC Dependence Risk in Semiconductor Procurement",
+      "summary_zh": "富士通社長表態支持日本本土晶圓計畫,並示警半導體採購過度依賴單一代工廠的風險。供應鏈分散化是中期趨勢。",
+      "source": "BigGo Finance"
+    }
+  ],
+  "themes": [
+    "Cybersecurity",
+    "Defense",
+    "AI Software",
+    "Gaming",
+    "Cloud Infrastructure",
+    "Space / Satellites",
+    "REIT / Real Estate",
+    "E-commerce / Marketplaces"
+  ],
+  "themes_detail": [
+    {
+      "theme": "Cybersecurity",
+      "score": 18.17,
+      "heat": 1.0,
+      "as_of": "2026-12-28",
+      "stale": false,
+      "label": "1.00（2026-12-28）"
+    },
+    {
+      "theme": "Defense",
+      "score": 7.8,
+      "heat": 0.429,
+      "as_of": "2026-12-28",
+      "stale": false,
+      "label": "0.43（2026-12-28）"
+    },
+    {
+      "theme": "AI Software",
+      "score": 4.87,
+      "heat": 0.268,
+      "as_of": "2026-12-28",
+      "stale": false,
+      "label": "0.27（2026-12-28）"
+    },
+    {
+      "theme": "Gaming",
+      "score": 4.73,
+      "heat": 0.26,
+      "as_of": "2026-12-28",
+      "stale": false,
+      "label": "0.26（2026-12-28）"
+    },
+    {
+      "theme": "Cloud Infrastructure",
+      "score": 4.34,
+      "heat": 0.239,
+      "as_of": "2026-12-28",
+      "stale": false,
+      "label": "0.24（2026-12-28）"
+    },
+    {
+      "theme": "Space / Satellites",
+      "score": 4.22,
+      "heat": 0.232,
+      "as_of": "2026-12-28",
+      "stale": false,
+      "label": "0.23（2026-12-28）"
+    },
+    {
+      "theme": "REIT / Real Estate",
+      "score": 3.66,
+      "heat": 0.201,
+      "as_of": "2026-12-28",
+      "stale": false,
+      "label": "0.20（2026-12-28）"
+    },
+    {
+      "theme": "E-commerce / Marketplaces",
+      "score": 3.49,
+      "heat": 0.192,
+      "as_of": "2026-12-28",
+      "stale": false,
+      "label": "0.19（2026-12-28）"
+    }
+  ],
+  "stats": {
+    "n_picks": 6,
+    "n_themes": 8,
+    "journal_total": 663
+  },
+  "_note": "entry/alpha/vol 未提供(歷史不足)。"
+}
