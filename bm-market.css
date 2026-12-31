@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap');
+
+/* Shared shell for the home, stock and industry pages only. */
+html.bm-redesign:is([data-page="index"], [data-page="stocks"], [data-page="stock"], [data-page="industries"], [data-page="industry"]) {
+  & :focus-visible { outline: 2px solid var(--accent) !important; outline-offset: 3px; }
+  & a:hover { opacity: 1; }
+  & .deep-report a { vertical-align: middle; max-width: 100%; }
+  & .deep-report figure img { background: #e1e6ed; }
+  & .deep-report .lead { padding-inline-start: 0; }
+  & .nav-links { margin-left: auto; }
+  & .theme-btn { margin-left: var(--space-inset); }
+  & :is(.modal, .modal-name-input) { box-shadow: none; }
+  & :is(.nav-inner, .nav-links, .nav-logo) { gap: var(--space-stack); }
+  & .nav-inner { min-height: 64px; }
+  & :is(.nav a, .footer a, .theme-btn, .mobile-tabbar a, .stock-breadcrumb a, main .mono-xs > a, main p > a.mono-xs, .deep-report a) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  & :is(a, button, input, select, .sr-row) {
+    min-height: var(--tap-min);
+    min-width: var(--tap-min);
+  }
+  & :is(.nav-links a, .nav-logo-text, .theme-btn, .mobile-tabbar a, .nav-cta, .section-header, .pool-title) {
+    font-family: var(--font-mixed);
+    font-size: var(--text-small);
+    letter-spacing: .08em;
+  }
+  & :is(.nav-links a, .nav-cta) { padding: 8px; }
+  & :is(.nav-logo-sub, .footer-copy, .footer-links a, .hiatus-notice, .footer-follow div) {
+    font: var(--text-label)/1.7 var(--font-mixed) !important;
+    letter-spacing: 0 !important;
+  }
+  & :is(.theme-btn, select, .subscribe-input) {
+    border: 1px solid var(--text-muted) !important;
+    color: var(--text-primary);
+    background: var(--surface-page);
+    box-shadow: none;
+  }
+  & .subscribe-input::placeholder { color: var(--text-muted); opacity: 1; }
+  & :is(button, select, input, .nav-cta, .sc-tag, .footer-follow a) { border-radius: var(--radius-control) !important; }
+  & .nav-cta { color: var(--accent); background: transparent; box-shadow: var(--glow-nav); }
+  & :is(.nav-cta:hover, .subscribe-btn, .footer-follow a[href$="#subscribe"], .modal-confirm-btn) {
+    color: var(--on-accent) !important;
+    background: var(--accent) !important;
+    box-shadow: var(--glow-nav);
+  }
+  & :is(.nav-logo-text, .nav-links a.active, .mobile-tabbar a.active, h1, .stock-ticker) {
+    text-shadow: var(--glow-text);
+  }
+  & :is(.nav-links a.active, .mobile-tabbar a.active) { box-shadow: var(--glow-nav); }
+  & :is(.footer, .pool-head, .stock-hero) { background: var(--surface-section); }
+  & .footer-links { gap: 12px; flex-wrap: wrap; }
+  & .footer-follow a { font-size: var(--text-small) !important; }
+  & .subscribe-btn { font: 700 14px var(--font-mixed) !important; }
+  & :is(.subscribe-btn, .modal-confirm-btn):hover { opacity: 1; }
+  & :is(.stat-label, .form-note, .lrc-label, .stock-card-theme, .sr-dot) { font-size: var(--text-label); }
+  & :is(.card, .theme-card, .stock-card, .latest-report-card, .subscribe-section, .related-card) {
+    border-radius: var(--radius-card);
+    box-shadow: none;
+  }
+  & :is(.card, .theme-card) { padding: var(--space-inset); }
+  & :is(.hero-sub, .stock-card-why, .subscribe-section-sub, .pool-method, .theme-desc, .stock-business,
+         .deep-report, .deep-report .lead, .sticky-aside p.text-secondary, main .container > p, #whale-section p) {
+    font: var(--text-body)/var(--leading-body) var(--font-body) !important;
+    letter-spacing: normal !important;
+  }
+  & :is(.deep-report, .pool-method) { max-width: var(--measure-body); overflow-wrap: anywhere; }
+  & .deep-report h3 { font-size: var(--text-h3); line-height: var(--leading-heading); }
+  & .deep-report h4 { font-size: var(--text-body); }
+  & :is(.deep-report .disc, .deep-report figcaption) { font-size: var(--text-small); }
+  & :is(.stock-price, .pool-date, .sr-sym, .tc-meta, .stock-card-ticker, .mono-xs, .stat-value, .val-grid b, select) {
+    font-family: var(--font-mixed);
+    font-variant-numeric: tabular-nums;
+  }
+  & main h1 { font-size: clamp(var(--text-h2), 3vw, var(--text-h1)) !important; line-height: var(--leading-heading); }
+  @media (max-width: 700px) {
+    & .container { padding-inline: 12px; }
+    & .nav-links { display: none; }
+    & .theme-btn { margin-left: auto; }
+    & :is(.nav-cta, .nav-logo-text, .theme-btn, .mobile-tabbar a) { font-size: var(--text-label); letter-spacing: .04em; }
+    & .mobile-tabbar, &[data-page="stocks"] .nav-links {
+      display: flex;
+      position: fixed;
+      inset: auto 0 0;
+      z-index: 200;
+      background: var(--surface-card);
+      border-top: 1px solid var(--border-subtle);
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+    & .mobile-tabbar a { flex: 1; color: var(--text-secondary); }
+    & .mobile-tabbar a.active { color: var(--accent); background: var(--accent-dim); }
+    & body { padding-bottom: calc(56px + env(safe-area-inset-bottom)); }
+    & :is(.subscribe-input, .subscribe-btn, select) { font-size: var(--text-body) !important; }
+    & select { width: 100%; max-width: 100% !important; }
+  }
+}
+
+html.bm-redesign[data-page="index"] {
+  /* Keep the legacy inherited palette and font stack above the hero copy. */
+  & .hero {
+    font-family: -apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
+    --font-mono: 'JetBrains Mono', 'SF Mono', 'Fira Code', monospace;
+  }
+  &[data-theme="dark"] .hero {
+    --bg: #02020A;
+    --bg-card: #0B0B1A;
+    --border: #1A2238;
+    --on-accent: #02020A;
+  }
+  & .hero .container {
+    font-family: var(--font-body);
+    --bg: var(--surface-page);
+    --bg-card: var(--surface-card);
+    --border: var(--border-subtle);
+    --on-accent: var(--surface-page);
+    --font-mono: var(--font-data);
+  }
+  & .hero-eyebrow::before { box-shadow: var(--glow-line); }
+  & .hero-sub { color: var(--text-primary); }
+  @media (min-width: 701px) {
+    & .hero-title { font-size: min(3.25vw, 3.5rem); }
+    & .hero-sub { max-width: min(62vw, 560px); }
+  }
+  & .hero-cadence { font-family: var(--font-mixed) !important; }
+  & .hero-cadence div, & .hero .form-note { color: var(--text-primary) !important; }
+  & .hero .form-note { font-size: var(--text-small); }
+  @media (max-width: 700px) {
+    /* Leave the crossing diagonals in the space between title and subtitle. */
+    & .hero-title { text-wrap: balance; }
+    & .hero-sub { margin-top: calc(112vw + 78px); }
+    & .hero-sub::before {
+      content: "";
+      float: right;
+      width: 48%;
+      height: 70vw;
+      shape-outside: polygon(0 0, 100% 0, 100% 100%);
+    }
+    & .hero-cadence { clear: both; }
+  }
+  @media (641px <= width <= 700px) {
+    /* The form switches to one row at 641px, shortening the hero. */
+    & .hero-sub { margin-top: calc(112vw + 190px); }
+  }
+}
+
+html.bm-redesign[data-page="stocks"] {
+  /* This list has no separate mobile bar. Reuse its existing navigation. */
+  @media (max-width: 700px) {
+    & .nav-links { gap: 0; }
+    & .nav { backdrop-filter: none; }
+    & .nav-links li { flex: 1; }
+    & .nav-links a { width: 100%; font-size: var(--text-label); padding-inline: 2px; letter-spacing: 0; }
+  }
+  & .pool-date { margin-top: var(--space-inset); }
+  & .pool-wrap { max-width: 1120px; }
+  & .pool-grid { gap: var(--space-inset); }
+  & .sr-watch { background: var(--surface-section); }
+  & .sc-tag { display: inline-flex; align-items: center; justify-content: center; }
+  & .tc-head { padding: 0 0 var(--space-stack); }
+  & .tc-name { font: 700 var(--text-body)/1.5 var(--font-mixed); }
+  & :is(.tc-meta, .sr-name, .pool-date) { font-size: var(--text-small); }
+  & .sr-row { opacity: 1 !important; }
+  & a.sr-row:hover { background: var(--accent-dim); }
+}
+
+html.bm-redesign[data-page="stock"] {
+  & .stock-breadcrumb { display: flex; align-items: center; flex-wrap: wrap; font-size: var(--text-small); }
+  & .stock-ticker-block { min-width: 0; }
+  & .stock-name { font-size: var(--text-h3); }
+}
+
+html.bm-redesign[data-page="industries"] {
+  & main a[href^="/research/"] {
+    background: var(--surface-card) !important;
+    border: 1px solid var(--border-subtle) !important;
+    border-radius: var(--radius-card) !important;
+    padding: var(--space-inset) !important;
+  }
+  & main a[href^="/research/"] div { font: 700 var(--text-body)/var(--leading-body) var(--font-mixed) !important; }
+  & main a[href^="/research/"] .text-secondary { font: 14px/1.7 var(--font-mixed) !important; }
+  & main a:hover { border-color: var(--accent) !important; }
+  &[data-theme="light"] #ind-grid a { background: var(--surface-page); }
+  & #ind-grid a { overflow-wrap: anywhere; }
+}
+
+html.bm-redesign[data-page="industry"] {
+  & .deep-chart svg { min-width: 680px; font-family: var(--font-mixed) !important; }
+  & .deep-chart rect[fill="#06061a"], & .deep-chart rect[fill="#0b0b1a"] { fill: var(--surface-section); }
+  & .deep-chart text { fill: var(--text-primary); }
+  & .deep-chart text[fill="#9fb4c4"] { fill: var(--text-secondary); }
+  & .deep-chart :is(text, rect)[fill="#00ff9d"] { fill: var(--positive); }
+  & .deep-chart :is([fill="#00f3ff"], [fill="#39d3ff"]) { fill: var(--accent); }
+  & .deep-chart :is([stroke="#00f3ff"], [stroke="#39d3ff"]) { stroke: var(--accent); }
+  & .deep-chart [stroke="#00ff9d"] { stroke: var(--positive); }
+  & .deep-chart text[fill="#7a5cff"] { fill: #ad9cff; }
+  &[data-theme="light"] .deep-chart text[fill="#7a5cff"] { fill: #6342c2; }
+}
