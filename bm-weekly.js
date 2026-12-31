@@ -1,3 +1,11 @@
+// theme.js 先更新主題，再用週報自己的頁面色同步瀏覽器工具列。
+function syncWeeklyColor() {
+  const page = getComputedStyle(document.documentElement).getPropertyValue('--surface-page');
+  document.querySelector('meta[name="theme-color"]').content = page.trim();
+}
+document.addEventListener('DOMContentLoaded', syncWeeklyColor);
+window.addEventListener('bm-theme', syncWeeklyColor);
+
 // 僅在同源週報 iframe 標記排版角色。保留原始文章、連結與寄信用 HTML。
 function styleWeeklyFrame(frame) {
   const doc = frame.contentDocument;
@@ -5,7 +13,11 @@ function styleWeeklyFrame(frame) {
   root.lang = 'zh-Hant-TW';
   root.classList.add('bm-redesign');
   root.dataset.page = 'weekly-frame';
-  const syncTheme = () => { root.dataset.theme = document.documentElement.dataset.theme; };
+  const syncTheme = () => {
+    const { theme, mkt } = document.documentElement.dataset;
+    root.dataset.theme = theme;
+    if (mkt) root.dataset.mkt = mkt;
+  };
   syncTheme();
   window.addEventListener('bm-theme', syncTheme);
 
@@ -34,6 +46,8 @@ function styleWeeklyFrame(frame) {
   })) {
     for (const color of colors) tones.set(rgb(color), tone);
   }
+  // 封存信件的背景色僅用來辨識卡片語意。
+  const featured = rgb('0a1612');
   const report = doc.body.firstElementChild;
   report.classList.add('report');
   report.firstElementChild.classList.add('masthead');
@@ -52,7 +66,10 @@ function styleWeeklyFrame(frame) {
     if (bg && bg !== 'transparent' && el !== report) {
       if (bg === rgb('00f3ff')) el.classList.add('filled');
       else if (bg === rgb('02020a')) el.classList.add('inset');
-      else el.classList.add('panel');
+      else {
+        el.classList.add('panel');
+        if (bg === featured) el.classList.add('featured');
+      }
     }
     if (/^(GENERATED |\/\/ \d{4}-W|1M 相對)/.test(value)) el.classList.add('data-label');
     if (size < 12) el.classList.add('small');
@@ -80,19 +97,33 @@ function styleWeeklyFrame(frame) {
   }
   for (const [node, prefix] of prefixes) {
     const mark = doc.createElement('span');
-    mark.hidden = true;
+    if (node.parentElement.matches('.section-title')) mark.className = 'section-prefix';
+    else mark.hidden = true;
     mark.textContent = prefix;
     node.splitText(prefix.length);
     node.replaceWith(mark);
+  }
+
+  // 將分隔點與前一個字或英文單字綁在一起，保留原始文字。
+  for (const title of report.querySelectorAll('.section-title')) {
+    for (const node of Array.from(title.childNodes)) {
+      if (node.nodeType !== Node.TEXT_NODE) continue;
+      const parts = node.data.split(/([A-Za-z0-9]+\s*·|\S\s*·)/u);
+      if (parts.length === 1) continue;
+      node.replaceWith(...parts.map((text, i) => {
+        if (i % 2 === 0) return text;
+        const group = doc.createElement('span');
+        group.className = 'keep-dot';
+        group.textContent = text;
+        return group;
+      }));
+    }
   }
 
   for (const table of report.querySelectorAll('table:not([role="presentation"])')) {
     const labels = Array.from(table.rows[0]?.cells || [], cell => cell.firstElementChild?.textContent.trim() || cell.textContent.trim());
     if (labels.includes('LAST') && labels.includes('RSI 14')) {
       table.classList.add('metrics');
-      for (const cell of table.rows[0].cells) {
-        if (cell.textContent.includes('共識價')) cell.classList.add('wide');
-      }
     } else if (!table.matches('.quick-stats')) {
       const scroll = doc.createElement('div');
       scroll.className = 'table-scroll';

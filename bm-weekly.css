@@ -81,6 +81,17 @@ html.bm-redesign[data-page="weekly"] .nav-cta:hover, html.bm-redesign[data-page=
 html.bm-redesign[data-page="weekly"] .footer-follow a { font-size: var(--text-small) !important; letter-spacing: 0 !important; }
 html.bm-redesign[data-page="weekly"] .footer-links { gap: 12px; }
 html.bm-redesign[data-page="weekly"] .footer { background: var(--surface-section); }
+html.bm-redesign[data-page="weekly"] :is(.nav-logo-text, .nav-links a.active, .mobile-tabbar a.active) {
+  text-shadow: var(--glow-text);
+}
+html.bm-redesign[data-page="weekly"][data-theme="dark"] :is(.nav-cta, .nav-links a.active, .mobile-tabbar a.active) {
+  background: var(--accent-dim);
+  box-shadow: var(--glow-nav);
+}
+@media (min-width: 701px) {
+  html.bm-redesign[data-page="weekly"] .nav .container { max-width: 1040px; }
+  html.bm-redesign[data-page="weekly"] :is(.nav-logo-text, .nav-links a) { font-size: var(--text-small); }
+}
 @media (max-width: 700px) {
   html.bm-redesign[data-page="weekly"] :is(.container, .weekly-frame-wrap) { padding-inline: 12px; }
   html.bm-redesign[data-page="weekly"] .weekly-frame-wrap { padding-block: 24px 32px; }
@@ -152,6 +163,7 @@ html.bm-redesign[data-page="weekly-frame"] :is(div, p, li, h1) { font-family: va
 html.bm-redesign[data-page="weekly-frame"] :is(.latin, .data-label, .topic, .masthead span, [data-bm-symbol], table) { font-family: var(--font-data) !important; }
 html.bm-redesign[data-page="weekly-frame"] .latin[style*="letter-spacing"] { letter-spacing: .06em !important; }
 html.bm-redesign[data-page="weekly-frame"] .masthead {
+  position: relative;
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -160,7 +172,14 @@ html.bm-redesign[data-page="weekly-frame"] .masthead {
   border-bottom: 1px solid var(--accent) !important;
   padding-bottom: 16px !important;
 }
-html.bm-redesign[data-page="weekly-frame"] .masthead span:first-child { white-space: nowrap; font-size: clamp(14px, 4.4vw, 18px) !important; }
+html.bm-redesign[data-page="weekly-frame"] .masthead::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -1px;
+  height: 1px;
+  box-shadow: var(--glow-line);
+}
+html.bm-redesign[data-page="weekly-frame"] .masthead span:first-child { text-shadow: var(--glow-text) !important; white-space: nowrap; font-size: clamp(14px, 4.4vw, 18px) !important; }
 html.bm-redesign[data-page="weekly-frame"] .masthead span + span { float: none !important; padding: 0 !important; }
 html.bm-redesign[data-page="weekly-frame"] .masthead div:empty { display: none; }
 html.bm-redesign[data-page="weekly-frame"] h1 {
@@ -215,6 +234,25 @@ html.bm-redesign[data-page="weekly-frame"] .metrics td > span + span span { disp
   html.bm-redesign[data-page="weekly-frame"] .sub-title { font-size: var(--text-body) !important; }
   html.bm-redesign[data-page="weekly-frame"] .report div.panel { padding: 12px !important; }
   html.bm-redesign[data-page="weekly-frame"] :is(.metrics, .quick-stats) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  html.bm-redesign[data-page="weekly-frame"] .metrics .wide { grid-column: 1 / -1; }
+  html.bm-redesign[data-page="weekly-frame"] .metrics td:last-child:nth-child(odd) { grid-column: 1 / -1; }
   html.bm-redesign[data-page="weekly-frame"] .table-scroll :is(th, td) { padding-inline: 4px !important; }
+}
+
+html.bm-redesign[data-page="weekly-frame"] .keep-dot { white-space: nowrap; }
+html.bm-redesign[data-page="weekly-frame"][data-theme="dark"] .section-title {
+  border-bottom-color: var(--accent) !important;
+}
+html.bm-redesign[data-page="weekly-frame"][data-theme="light"] .section-prefix { display: none; }
+html.bm-redesign[data-page="weekly-frame"][data-theme="dark"] .section-prefix {
+  color: var(--accent) !important;
+}
+html.bm-redesign[data-page="weekly-frame"][data-theme="dark"] .report div.panel:has([data-bm-symbol]) {
+  --stock-tone: var(--accent);
+  background: color-mix(in srgb, var(--stock-tone) 4%, var(--surface-section)) !important;
+}
+html.bm-redesign[data-page="weekly-frame"][data-theme="dark"] .report div.panel.featured:has([data-bm-symbol]) {
+  --stock-tone: var(--positive);
+}
+html.bm-redesign[data-page="weekly-frame"] :is(a.filled, .table-scroll, a.filled *, .table-scroll *) {
+  font-family: var(--font-mixed) !important;
 }

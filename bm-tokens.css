@@ -1,18 +1,19 @@
 html.bm-redesign[data-theme] {
-  --surface-page: #0E1116;
-  --surface-section: #151A21;
-  --surface-card: #1B212A;
-  --border-subtle: #2A323D;
-  --text-primary: #E6EDF2;
-  --text-secondary: #A3AFBC;
-  --text-muted: #7F8C9A;
-  --accent: #4FC3D9;
-  --up: #5CC08A;
-  --down: #F08A80;
+  --surface-page: #05050F;
+  --surface-section: #0A0B1C;
+  --surface-card: #10122A;
+  --border-subtle: #232A4A;
+  --text-primary: #E0F7FA;
+  --text-secondary: #A9BCD0;
+  --text-muted: #8496B0;
+  --accent: #00F3FF;
+  --up: var(--positive);
+  --down: var(--negative);
 
   --font-display: "Noto Sans TC", "PingFang TC", sans-serif;
   --font-body: "Noto Sans TC", "PingFang TC", sans-serif;
   --font-data: "JetBrains Mono", "SF Mono", monospace;
+  --font-mixed: "JetBrains Mono", "SF Mono", var(--font-body);
   --text-label: 11px;
   --text-small: 12px;
   --text-body: 16px;
@@ -33,9 +34,9 @@ html.bm-redesign[data-theme] {
   --radius-badge: 2px;
   --tap-min: 44px;
 
-  --positive: #5CC08A;
-  --negative: #F08A80;
-  --warning: #E0BE6A;
+  --positive: #00FF9D;
+  --negative: #FF4D7A;
+  --warning: #FFD000;
   --bg: var(--surface-page);
   --bg-card: var(--surface-card);
   --bg-hover: var(--surface-section);
@@ -46,6 +47,9 @@ html.bm-redesign[data-theme] {
   --on-accent: var(--surface-page);
   --accent-dim: color-mix(in srgb, var(--accent) 8%, transparent);
   --positive-dim: color-mix(in srgb, var(--positive) 6%, transparent);
+  --glow-text: 0 0 12px color-mix(in srgb, var(--accent) 45%, transparent);
+  --glow-line: 0 0 8px color-mix(in srgb, var(--accent) 55%, transparent);
+  --glow-nav: 0 0 14px color-mix(in srgb, var(--accent) 16%, transparent);
   color-scheme: dark;
 }
 
@@ -63,12 +67,15 @@ html.bm-redesign[data-theme="light"] {
   --negative: #1D4ED8;
   --up: #147A3A;
   --down: #D02020;
+  --glow-text: none;
+  --glow-line: none;
+  --glow-nav: none;
   color-scheme: light;
 }
 
 html.bm-redesign[data-theme="dark"][data-mkt="tw"] {
-  --up: #F08A80;
-  --down: #5CC08A;
+  --up: var(--negative);
+  --down: var(--positive);
 }
 html.bm-redesign[data-theme="light"][data-mkt="tw"] {
   --up: #D02020;
