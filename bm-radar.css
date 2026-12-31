@@ -135,6 +135,7 @@ html.bm-redesign.bm-cake :is(.crumb a,.eyebrow a,.sub a,.box a) {
   align-self: flex-start;
 }
 @media (max-width: 900px) {
+  html.bm-redesign.bm-ride select#race-y0sel { min-height: 44px; }
   html.bm-redesign.bm-ride main {
     height: calc(100dvh - 78px - env(safe-area-inset-bottom,0px));
     padding-bottom: 0;

@@ -4,6 +4,10 @@
 html.bm-redesign:is([data-page="index"], [data-page="stocks"], [data-page="stock"], [data-page="industries"], [data-page="industry"]) {
   & :focus-visible { outline: 2px solid var(--accent) !important; outline-offset: 3px; }
   & a:hover { opacity: 1; }
+  & p[data-market-regime] {
+    font-family: var(--font-mixed) !important;
+    font-size: 14px !important;
+  }
   & .deep-report a { vertical-align: middle; max-width: 100%; }
   & .deep-report figure img { background: #e1e6ed; }
   & .deep-report .lead { padding-inline-start: 0; }
@@ -126,21 +130,28 @@ html.bm-redesign[data-page="index"] {
   & .hero-cadence div, & .hero .form-note { color: var(--text-primary) !important; }
   & .hero .form-note { font-size: var(--text-small); }
   @media (max-width: 700px) {
-    /* Leave the crossing diagonals in the space between title and subtitle. */
-    & .hero-title { text-wrap: balance; }
-    & .hero-sub { margin-top: calc(112vw + 78px); }
-    & .hero-sub::before {
-      content: "";
-      float: right;
-      width: 48%;
-      height: 70vw;
-      shape-outside: polygon(0 0, 100% 0, 100% 100%);
+    /* Leave the crossing visible between the two panels. */
+    & .hero { padding-block: 16px; }
+    & :is(.hero-eyebrow, .hero-title, .hero-sub, .hero-cadence, #hero-form) {
+      background: color-mix(in srgb, var(--surface-page) 97%, transparent);
+      padding-inline: 14px;
+      margin: 0;
     }
-    & .hero-cadence { clear: both; }
-  }
-  @media (641px <= width <= 700px) {
-    /* The form switches to one row at 641px, shortening the hero. */
-    & .hero-sub { margin-top: calc(112vw + 190px); }
+    & :is(.hero-eyebrow, .hero-cadence) {
+      padding-block: 12px 8px;
+      border-radius: 14px 14px 0 0;
+    }
+    & .hero-title { font-size: clamp(21px, 5.6vw, 30px); text-wrap: balance; }
+    & .hero-sub {
+      padding-block: 10px 12px;
+      max-width: none;
+      font-size: 15px !important;
+      line-height: 1.5 !important;
+      border-radius: 0 0 14px 14px;
+    }
+    & .hero-cadence { margin: clamp(120px, 34vw, 205px) 0 0 !important; }
+    & #hero-form { padding-bottom: 14px; border-radius: 0 0 14px 14px; max-width: 100%; gap: 8px; }
+    & #hero-form :is(input, button) { padding-block: 11px; }
   }
 }
 
