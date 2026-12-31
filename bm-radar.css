@@ -1,0 +1,157 @@
+/* Standalone exports use their own palette names. Keep signal colors local. */
+html.bm-redesign:is(.bm-ride,.bm-paper,.bm-cake)[data-theme] {
+  --paper: var(--surface-page);
+  --sheet: var(--surface-section);
+  --panel: var(--surface-card);
+  --ink: var(--text-primary);
+  --ink2: var(--text-secondary);
+  --ink-2: var(--text-secondary);
+  --mute: var(--text-muted);
+  --line: var(--border-subtle);
+  --accent-ink: var(--accent);
+  --accent-soft: var(--accent-dim);
+  --sans: var(--font-body);
+  --serif: var(--font-body);
+  --mono: var(--font-mixed);
+}
+html.bm-redesign:is(.bm-ride,.bm-paper,.bm-cake)[data-theme="light"] {
+  --mute: #526176;
+}
+html.bm-redesign:is(.bm-ride,.bm-paper,.bm-cake) body,
+html.bm-redesign.bm-paper :is(.box,.warnbox,.note,.refs,.cap),
+html.bm-redesign.bm-ride :is(.scene .sub,.qd,.rc p,.cap,details p) {
+  font: var(--text-body)/var(--leading-body) var(--font-body);
+}
+html.bm-redesign:is(.bm-ride,.bm-paper,.bm-cake) :is(button,summary,#lang-btn,#back,.top a,.pill a,input,.btn,.nav-cta) {
+  box-sizing: border-box;
+  min-height: var(--tap-min);
+  min-width: var(--tap-min);
+}
+html.bm-redesign:is(.bm-ride,.bm-paper,.bm-cake) :is(#theme-btn,#lang-btn,#back,#pg,.theme-btn) {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--panel);
+  color: var(--ink2);
+  font: 500 12px var(--mono);
+  padding: 0 12px;
+  justify-content: center;
+}
+html.bm-redesign:is(.bm-ride,.bm-paper,.bm-cake) :is(button,#lang-btn,#back):hover {
+  border-color: var(--accent);
+  cursor: pointer;
+}
+html.bm-redesign:is(.bm-ride,.bm-paper,.bm-cake) :is(.nav-cta,.btn.on,.pill a.on,button.on:not(.pb-wave),#race-play,.paper-cta) {
+  background: var(--accent);
+  color: var(--on-accent) !important;
+}
+html.bm-redesign.bm-ride :is(.pill a.on,#race-play,.paper-cta) {
+  box-shadow: var(--glow-nav);
+}
+html.bm-redesign.bm-ride #s-today .eyebrow,
+html.bm-redesign.bm-paper h1,
+html.bm-redesign.bm-cake :is(.top a.on,.eyebrow) {
+  color: var(--accent);
+  text-shadow: var(--glow-text);
+}
+html.bm-redesign.bm-ride .pill a,
+html.bm-redesign.bm-cake :is(.top a,td a,.btn) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--tap-min);
+  min-width: var(--tap-min);
+}
+html.bm-redesign.bm-ride :is(.glass,nav.pill) {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  box-shadow: none;
+}
+html.bm-redesign.bm-ride :is(.rc,.gc,.grp,.paper-cta),
+html.bm-redesign.bm-cake :is(.card,.box,.kpi,.tbl,.hm,.btn,input) {
+  border-radius: var(--radius-card);
+}
+html.bm-redesign.bm-ride .scene { padding-top: 76px; }
+html.bm-redesign.bm-ride #s-today .sub { font-family: var(--mono); }
+html.bm-redesign.bm-ride summary { align-content: center; }
+html.bm-redesign.bm-paper .sheet {
+  border: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+html.bm-redesign.bm-paper #hdr-tools {
+  position: fixed;
+  top: calc(14px + env(safe-area-inset-top,0px));
+  right: 184px;
+  z-index: 15;
+}
+html.bm-redesign.bm-paper #pg { height: 42px; }
+html.bm-redesign.bm-paper :is(.meta,.num) { font-family: var(--mono); }
+html.bm-redesign.bm-cake :is(.sf,#hdr-tools) { margin-block: 0; display: flex; }
+html.bm-redesign.bm-cake .top { gap: 6px 14px; }
+html.bm-redesign.bm-cake .top a.on { box-shadow: inset 0 -2px var(--accent); }
+html.bm-redesign.bm-cake .eyebrow { margin: 32px 0 12px; }
+html.bm-redesign.bm-cake h1 {
+  font-size: clamp(24px,3vw,var(--text-h1));
+  line-height: var(--leading-heading);
+  margin-bottom: 12px;
+}
+html.bm-redesign.bm-cake h2 { font-size: var(--text-h3); }
+html.bm-redesign.bm-cake input::placeholder { color: var(--mute); opacity: 1; }
+html.bm-redesign.bm-cake .card:hover { border-color: var(--accent); }
+@media (max-width: 600px) {
+  html.bm-redesign.bm-cake .sf { margin-left: 0; flex: 1 1 60%; }
+  html.bm-redesign.bm-cake .sf input { width: 100%; }
+  html.bm-redesign.bm-cake .crumb { order: 1; width: 100%; }
+  html.bm-redesign.bm-ride .pill a { padding-inline: 9px; }
+  html.bm-redesign.bm-paper #hdr-tools { right: 164px; }
+  html.bm-redesign.bm-paper :is(#back,#pg,#lang-btn,.theme-btn) { padding-inline: 7px; }
+}
+
+/* The print-oriented report forces a light palette with !important at EOF.
+   These overrides load only on screen, leaving the print stylesheet intact. */
+html.bm-redesign.bm-paper[data-theme] {
+  --paper: var(--surface-page) !important;
+  --sheet: var(--surface-section) !important;
+  --ink: var(--text-primary) !important;
+  --ink2: var(--text-secondary) !important;
+  --mute: var(--text-secondary) !important;
+  --line: var(--border-subtle) !important;
+  --accent-soft: var(--accent-dim) !important;
+}
+html.bm-redesign.bm-paper[data-theme="dark"] {
+  color-scheme: dark !important;
+  --accent: #00F3FF !important;
+  --warn: #F0A060 !important;
+  --warn-soft: #2E2016 !important;
+}
+html.bm-redesign.bm-cake .kpi { flex: 1 1 auto; }
+html.bm-redesign.bm-ride #s-today::before { inset-inline: max(-30%,calc(50% - 49vw)); }
+html.bm-redesign.bm-ride :is(.down,#health a),
+html.bm-redesign.bm-cake :is(.crumb a,.eyebrow a,.sub a,.box a) {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: var(--tap-min);
+  min-width: var(--tap-min);
+  align-self: flex-start;
+}
+@media (max-width: 900px) {
+  html.bm-redesign.bm-ride select#race-y0sel { min-height: 44px; }
+  html.bm-redesign.bm-ride main {
+    height: calc(100dvh - 78px - env(safe-area-inset-bottom,0px));
+    padding-bottom: 0;
+  }
+  html.bm-redesign.bm-ride .scene {
+    min-height: 100%;
+    padding-block: 70px 14px;
+  }
+  html.bm-redesign.bm-ride #s-today .sub { font-size: 14px; margin-bottom: 8px; }
+  html.bm-redesign.bm-ride #s-today .hx { font-size: 46px; }
+  html.bm-redesign.bm-ride #s-today .hrow { padding-block: 5px 3px; }
+  html.bm-redesign.bm-ride #s-today .eyebrow { margin-bottom: 6px; }
+  html.bm-redesign.bm-ride #s-today .down { margin-top: 0; }
+}
+@media (max-width: 600px) {
+  html.bm-redesign.bm-cake .kpis { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+  html.bm-redesign.bm-cake .kpi { min-width: 0; overflow-wrap: anywhere; }
+  html.bm-redesign.bm-cake .kpi:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}

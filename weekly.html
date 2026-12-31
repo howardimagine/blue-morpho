@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant-TW" class="bm-redesign" data-page="weekly">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,22 +8,11 @@
   <meta name="description" content="Blue Morpho 每週一發刊的美股精選週報 —引擎選股、Bloomberg 風分析、賣出訊號與政策觀察。">
   <meta property="og:title" content="BLUE MORPHO · 本週週報">
   <meta property="og:type" content="article">
-  <meta name="theme-color" content="#02020A">
+  <meta name="theme-color">
   <link rel="stylesheet" href="style.css?v=20261010a">
-  <style>
-    .weekly-bar { border-bottom: 1px solid var(--border); padding: var(--space-6) 0; }
-    .weekly-bar-row { display: flex; align-items: center; gap: var(--space-4); flex-wrap: wrap; }
-    .weekly-bar-title { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.18em; color: var(--accent); text-transform: uppercase; }
-    #weekly-switcher { flex: 1; min-width: 0; background: var(--bg-card); border: 1px solid var(--border); color: var(--text-primary); font-family: var(--font-mono); font-size: 0.95rem; letter-spacing: .04em; padding: 12px 16px; border-radius: 4px; outline: none; cursor: pointer; }
-    #weekly-switcher:hover { border-color: var(--accent); }
-    .weekly-frame-wrap { width: 100%; max-width: 760px; margin: 0 auto; padding: var(--space-6) var(--space-4) var(--space-12); }
-    #weekly-frame { width: 100%; border: 0; background: transparent; display: block; min-height: 70vh; }
-    .weekly-loading { font-family: var(--font-mono); font-size: .75rem; color: var(--text-dim); padding: var(--space-10) var(--space-4); text-align: center; letter-spacing: .08em; }
-    @media (max-width: 640px) {
-      #weekly-switcher { margin-left: 0; width: 100%; }
-      .weekly-frame-wrap { padding: var(--space-4) var(--space-2) var(--space-10); }
-    }
-  </style>
+  <link rel="stylesheet" href="bm-tokens.css">
+  <link rel="stylesheet" href="bm-weekly.css">
+  <script src="bm-weekly.js"></script>
 </head>
 <body>
 
@@ -126,24 +115,13 @@ function regimeBadge(r) {
   const frame = document.getElementById('weekly-frame');
   const loading = document.getElementById('weekly-loading');
   if (!useDate) { loading.textContent = '尚無週報'; frame.style.display = 'none'; return; }
-  frame.src = `/data/weekly/${useDate}.html`;
   frame.addEventListener('load', () => {
     loading.style.display = 'none';
     try {
-      const doc = frame.contentWindow.document;
-      // 手機禁止左右滑:報告是 ~600px 表格版面,在窄螢幕會撐出橫向捲動 → 限制到視窗寬。
-      const fix = doc.createElement('style');
-      fix.textContent = 'html,body{overflow-x:hidden!important;max-width:100%!important}'
-        + 'table{max-width:100%!important}'
-        + 'img,svg{max-width:100%!important;height:auto}'
-        + 'body{word-break:break-word}';
-      doc.head.appendChild(fix);
-      const resize = () => { frame.style.height = doc.body.scrollHeight + 'px'; };
-      resize(); setTimeout(resize, 300); setTimeout(resize, 1200);
-      doc.querySelectorAll('img').forEach(img => { if (!img.complete) img.addEventListener('load', resize); });
-      window.addEventListener('resize', resize);
+      styleWeeklyFrame(frame);
     } catch (e) { frame.style.height = '4000px'; }
   });
+  frame.src = `/data/weekly/${useDate}.html`;
   frame.addEventListener('error', () => { loading.textContent = '載入失敗'; });
 })();
 </script>
